@@ -1,0 +1,67 @@
+{
+  "weights": "yolo26n.pt",
+  "imgsz": 640,
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "torch": "2.14.1+cu130",
+  "torch_peak_mib": 59,
+  "gpu_used_mib": 1343,
+  "frames": [
+    {
+      "image": "0000001_05249_d_0000009.jpg",
+      "ms": 27.9,
+      "counts": {
+        "car": 20,
+        "bus": 1
+      }
+    },
+    {
+      "image": "0000074_10218_d_0000020.jpg",
+      "ms": 25.9,
+      "counts": {
+        "person": 12
+      }
+    },
+    {
+      "image": "0000133_00846_d_0000143.jpg",
+      "ms": 25.2,
+      "counts": {}
+    },
+    {
+      "image": "0000182_01653_d_0000040.jpg",
+      "ms": 19.3,
+      "counts": {
+        "car": 4,
+        "person": 1
+      }
+    },
+    {
+      "image": "0000235_00932_d_0000003.jpg",
+      "ms": 19.6,
+      "counts": {
+        "car": 2
+      }
+    },
+    {
+      "image": "0000282_04000_d_0000009.jpg",
+      "ms": 26.0,
+      "counts": {
+        "train": 2,
+        "bus": 1,
+        "truck": 1
+      }
+    },
+    {
+      "image": "0000330_02001_d_0000810.jpg",
+      "ms": 22.3,
+      "counts": {
+        "car": 19,
+        "person": 3
+      }
+    },
+    {
+      "image": "9999947_00000_d_0000015.jpg",
+      "ms": 39.6,
+      "counts": {}
+    }
+  ]
+}

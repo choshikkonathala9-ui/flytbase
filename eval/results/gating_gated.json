@@ -1,0 +1,14 @@
+{
+ "mode": "gated",
+ "frames": 369,
+ "events": 76,
+ "alerts": 10,
+ "video_seconds": 179,
+ "wall_seconds": 79.4,
+ "seconds_of_video_per_second_of_work": 2.26,
+ "captions": 25,
+ "caption_failures": 0,
+ "caption_seconds": 46.4,
+ "detector_seconds": 13.0,
+ "share_of_frames_captioned": 0.068
+}

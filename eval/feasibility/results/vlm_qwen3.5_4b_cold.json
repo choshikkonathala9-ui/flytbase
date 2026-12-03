@@ -1,0 +1,55 @@
+{
+  "model": "qwen3.5:4b",
+  "num_ctx": 8192,
+  "gpu_used_mib_before": 856,
+  "gpu_used_mib_after": 4854,
+  "loaded_models": [
+    {
+      "model": "qwen3.5:4b",
+      "size_mib": 3209,
+      "size_vram_mib": 3209
+    }
+  ],
+  "frames": [
+    {
+      "image": "0000235_00932_d_0000003.jpg",
+      "seconds": 11.47,
+      "load_seconds": 5.02,
+      "prompt_seconds": 1.15,
+      "output_seconds": 5.26,
+      "prompt_tokens": 586,
+      "output_tokens": 194,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a street lined with trees and buildings, showing vehicles and a cyclist.",
+        "objects": [
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 3,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "beige",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "person",
+            "colour": "purple",
+            "count": 1,
+            "action": "cycling"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    }
+  ]
+}

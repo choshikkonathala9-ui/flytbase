@@ -1,0 +1,69 @@
+{
+ "baseline": {
+  "events": 76,
+  "alerts": {
+   "R1": 1,
+   "R3": 9
+  },
+  "villa_objects_logged": 9,
+  "carpark_vehicle_objects_logged": 58,
+  "objects_per_clip": {
+   "meva-0805": 24,
+   "meva-0820": 3,
+   "meva-1200": 19,
+   "meva-1730": 12,
+   "meva-1745": 3,
+   "meva-door": 1,
+   "villa-2250": 1,
+   "villa-2305": 2,
+   "villa-2320": 2,
+   "villa-2335": 2,
+   "villa-2350": 2
+  }
+ },
+ "reid_0.80": {
+  "events": 76,
+  "alerts": {
+   "R1": 1,
+   "R3": 3
+  },
+  "villa_objects_logged": 3,
+  "carpark_vehicle_objects_logged": 23,
+  "objects_per_clip": {
+   "meva-0805": 19,
+   "meva-0820": 3,
+   "meva-1200": 19,
+   "meva-1730": 12,
+   "meva-1745": 3,
+   "meva-door": 1,
+   "villa-2250": 1,
+   "villa-2305": 1,
+   "villa-2320": 2,
+   "villa-2335": 2,
+   "villa-2350": 2
+  }
+ },
+ "reid_0.88": {
+  "events": 76,
+  "alerts": {
+   "R1": 1,
+   "R3": 5,
+   "R4": 1
+  },
+  "villa_objects_logged": 5,
+  "carpark_vehicle_objects_logged": 35,
+  "objects_per_clip": {
+   "meva-0805": 21,
+   "meva-0820": 3,
+   "meva-1200": 19,
+   "meva-1730": 12,
+   "meva-1745": 3,
+   "meva-door": 1,
+   "villa-2250": 1,
+   "villa-2305": 1,
+   "villa-2320": 2,
+   "villa-2335": 2,
+   "villa-2350": 2
+  }
+ }
+}

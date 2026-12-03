@@ -1,0 +1,13 @@
+[
+  [["What objects were in the video?", ["truck|F150", "van", "car|sedan|Camry", "person|people"], ["motorcycle|bicycle"], null]],
+  [["Show all truck events.", ["08:15", "12:00", "13:05", "17:40"], [], [7, 9, 11, 12]]],
+  [["How many times did the blue Ford F150 enter today?", ["\\btwice\\b|\\b2\\b|\\btwo\\b"], [], [7, 9, 11, 12]], ["When did it leave?", ["13:05"], [], [7, 11, 12]]],
+  [["Was anyone loitering? Where and when?", ["main gate", "00:01"], [], [2, 3, 13]]],
+  [["What happened at the garage?", ["07:30", "12:00"], [], [6, 9]], ["Is the silver car there a known vehicle?", ["resident|\\bknown\\b|\\byes\\b"], ["unknown vehicle|not (a )?known"], [6]]],
+  [["Which unknown vehicle showed up during the night?", ["van", "02:10"], [], [5]]],
+  [["Was a motorcycle seen?", ["\\bno\\b|\\bnot\\b|\\bnone\\b"], ["\\byes\\b"], []]],
+  [["Was there any fire?", ["\\bno\\b|\\bnot\\b|\\bnone\\b"], ["\\byes\\b"], []]],
+  [["What was the most serious alert?", ["loitering", "00:01"], [], [3]]],
+  [["Did anything happen at the perimeter fence?", ["22:30", "climb"], [], [13]]],
+  [["What did the drone see between 12:00 and 13:30?", ["12:00", "12:30", "13:05"], ["17:40", "08:15"], [9, 10, 11]]]
+]

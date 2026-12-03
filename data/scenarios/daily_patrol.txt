@@ -1,0 +1,44 @@
+# One night and the following day at the demo property.
+
+Date: 2026-11-30
+
+Frame 1: Main gate closed, no activity
+Time: 23:58, Location: Main Gate
+
+Frame 2: Person standing at main gate
+Time: 23:59, Location: Main Gate
+
+Date: 2026-12-01
+
+Frame 3: Person loitering at main gate
+Time: 00:01, Location: Main Gate
+
+Frame 4: Empty driveway, no vehicles
+Time: 00:05, Location: Driveway
+
+Frame 5: White van parked on the driveway
+Time: 02:10, Location: Driveway
+
+Frame 6: Silver Toyota Camry parked in the garage
+Time: 07:30, Location: Garage
+
+Frame 7: Blue Ford F150 entering through the main gate
+Time: 08:15, Location: Main Gate
+
+Frame 8: Gardener walking in the backyard
+Time: 09:00, Location: Backyard
+
+Frame 9: Blue Ford F150 at garage
+Time: 12:00, Location: Garage
+
+Frame 10: Red sedan and a courier walking on the driveway
+Time: 12:30, Location: Driveway
+
+Frame 11: Blue Ford F150 leaving through the main gate
+Time: 13:05, Location: Main Gate
+
+Frame 12: Blue Ford F150 entering through the main gate
+Time: 17:40, Location: Main Gate
+
+Frame 13: Person climbing the perimeter fence
+Time: 22:30, Location: Perimeter Fence

@@ -1,0 +1,217 @@
+{
+  "model": "qwen3.5:4b",
+  "scenario": "daily_patrol",
+  "entity_memory": false,
+  "questions": "daily_b.json",
+  "passed": 7,
+  "total": 9,
+  "with_citations": 5,
+  "with_unverified_citations": 0,
+  "median_seconds": 1.9,
+  "cases": [
+    {
+      "question": "Did any vehicle arrive after 17:00?",
+      "passed": false,
+      "seconds": 3.2,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "date": "2026-11-30",
+            "from_time": "17:00",
+            "to_time": "23:59"
+          }
+        }
+      ],
+      "cited": [
+        2
+      ],
+      "unverified": [],
+      "irrelevant_citations": [
+        2
+      ],
+      "missing": [
+        "17:40",
+        "F150|truck"
+      ],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "No vehicles arrived after 17:00 on 2026-11-30. Only one person was recorded at 23:59 [F2]."
+    },
+    {
+      "question": "Who was in the backyard?",
+      "passed": true,
+      "seconds": 1.8,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "zone": "backyard"
+          }
+        }
+      ],
+      "cited": [
+        8
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "One person was in the backyard at 09:00 on 2026-12-01 [F8]."
+    },
+    {
+      "question": "Did that raise an alert?",
+      "passed": true,
+      "seconds": 1.5,
+      "tool_calls": [
+        {
+          "name": "list_alerts",
+          "args": {
+            "zone": "backyard",
+            "date": "2026-12-01"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "No, that did not raise an alert."
+    },
+    {
+      "question": "How many vehicles were seen on 2026-12-01?",
+      "passed": false,
+      "seconds": 1.9,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "date": "2026-12-01"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [
+        "\\bfour\\b|\\b4\\b"
+      ],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "On 2026-12-01, 7 vehicles were seen."
+    },
+    {
+      "question": "What happened overnight?",
+      "passed": true,
+      "seconds": 4.1,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "date": "2026-11-30",
+            "from_time": "22:00",
+            "to_time": "06:00"
+          }
+        }
+      ],
+      "cited": [
+        5,
+        2,
+        3
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Overnight, a white van (E3) visited at 02:10 on 2026-12-01 [F5], and two people were seen: E1 at 23:59 on 2026-11-30 [F2] and E2 at 00:01 on 2026-12-01 [F3]."
+    },
+    {
+      "question": "Was a dog seen on the property?",
+      "passed": true,
+      "seconds": 1.3,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "animal"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "No, a dog was not seen on the property."
+    },
+    {
+      "question": "When was the red car there?",
+      "passed": true,
+      "seconds": 2.0,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "colour": "red",
+            "object_type": "car"
+          }
+        }
+      ],
+      "cited": [
+        10
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "The red car was there on 2026-12-01 at 12:30 [F10]."
+    },
+    {
+      "question": "Did the drone ever run low on battery?",
+      "passed": true,
+      "seconds": 1.9,
+      "tool_calls": [
+        {
+          "name": "drone_status",
+          "args": {}
+        }
+      ],
+      "cited": [
+        1
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "No, the drone did not run low on battery. The lowest battery level recorded was 90% at 2026-11-30 23:58 [F1]."
+    },
+    {
+      "question": "Which frames show the white van?",
+      "passed": true,
+      "seconds": 1.6,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "van",
+            "colour": "white"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Frame F5 shows the white van."
+    }
+  ]
+}

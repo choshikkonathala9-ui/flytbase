@@ -1,0 +1,7035 @@
+{
+ "video": {
+  "clips": [
+   {
+    "source": "meva-0805",
+    "title": "Car park, morning",
+    "credit": "MEVA",
+    "start": "2026-12-01T08:05:00",
+    "end": "2026-12-01T08:05:08",
+    "frames": 18,
+    "first_id": 1,
+    "last_id": 18,
+    "zone": "driveway"
+   },
+   {
+    "source": "meva-0820",
+    "title": "Car drop-off, morning",
+    "credit": "MEVA",
+    "start": "2026-12-01T08:20:00",
+    "end": "2026-12-01T08:20:11",
+    "frames": 24,
+    "first_id": 19,
+    "last_id": 42,
+    "zone": "driveway"
+   },
+   {
+    "source": "meva-1200",
+    "title": "Car park, noon",
+    "credit": "MEVA",
+    "start": "2026-12-01T12:00:00",
+    "end": "2026-12-01T12:00:07",
+    "frames": 16,
+    "first_id": 43,
+    "last_id": 58,
+    "zone": "driveway"
+   },
+   {
+    "source": "meva-1730",
+    "title": "Car park, evening",
+    "credit": "MEVA",
+    "start": "2026-12-01T17:30:00",
+    "end": "2026-12-01T17:30:08",
+    "frames": 17,
+    "first_id": 59,
+    "last_id": 75,
+    "zone": "driveway"
+   },
+   {
+    "source": "meva-1745",
+    "title": "Distant road, evening",
+    "credit": "MEVA",
+    "start": "2026-12-01T17:45:00",
+    "end": "2026-12-01T17:45:15",
+    "frames": 32,
+    "first_id": 76,
+    "last_id": 107,
+    "zone": "driveway"
+   },
+   {
+    "source": "meva-door",
+    "title": "Person at a door (images withheld)",
+    "credit": "MEVA",
+    "start": "2026-12-01T22:30:00",
+    "end": "2026-12-01T22:30:07",
+    "frames": 16,
+    "first_id": 108,
+    "last_id": 123,
+    "zone": "main_gate"
+   },
+   {
+    "source": "villa-2250",
+    "title": "Villa driveway, night (simulated)",
+    "credit": "Pexels",
+    "start": "2026-12-01T22:50:00",
+    "end": "2026-12-01T22:50:24",
+    "frames": 50,
+    "first_id": 124,
+    "last_id": 173,
+    "zone": "driveway"
+   },
+   {
+    "source": "villa-2305",
+    "title": "Villa driveway, night (simulated)",
+    "credit": "Pexels",
+    "start": "2026-12-01T23:05:00",
+    "end": "2026-12-01T23:05:18",
+    "frames": 37,
+    "first_id": 174,
+    "last_id": 210,
+    "zone": "driveway"
+   },
+   {
+    "source": "villa-2320",
+    "title": "Villa driveway, night (simulated)",
+    "credit": "Pexels",
+    "start": "2026-12-01T23:20:00",
+    "end": "2026-12-01T23:20:26",
+    "frames": 53,
+    "first_id": 211,
+    "last_id": 263,
+    "zone": "driveway"
+   },
+   {
+    "source": "villa-2335",
+    "title": "Villa driveway, night (simulated)",
+    "credit": "Pexels",
+    "start": "2026-12-01T23:35:00",
+    "end": "2026-12-01T23:35:28",
+    "frames": 58,
+    "first_id": 264,
+    "last_id": 321,
+    "zone": "driveway"
+   },
+   {
+    "source": "villa-2350",
+    "title": "Villa driveway, night (simulated)",
+    "credit": "Pexels",
+    "start": "2026-12-01T23:50:00",
+    "end": "2026-12-01T23:50:23",
+    "frames": 48,
+    "first_id": 322,
+    "last_id": 369,
+    "zone": "driveway"
+   }
+  ],
+  "frames": [
+   {
+    "id": 1,
+    "source": "meva-0805",
+    "frame_no": 1,
+    "ts": "2026-12-01T08:05:00",
+    "description": "14 cars, 2 people, 5 trucks",
+    "image_path": "data/frames/meva-0805/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 2,
+    "source": "meva-0805",
+    "frame_no": 2,
+    "ts": "2026-12-01T08:05:00",
+    "description": "Several cars and trucks are parked or moving slowly in the paved lot and driveway area of the school property, with some vehicles positioned near grassy patches and others closer to buildings. The visible vehicles include sedans, SUVs, and a white van, mostly in neutral or muted colors like silver, gray, and red, while one truck appears dark-colored; they appear stationary or moving at low speed, likely waiting or parked. Detector: 14 cars, 4 trucks.",
+    "image_path": "data/frames/meva-0805/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 3,
+    "source": "meva-0805",
+    "frame_no": 3,
+    "ts": "2026-12-01T08:05:01",
+    "description": "13 cars, 5 trucks",
+    "image_path": "data/frames/meva-0805/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 4,
+    "source": "meva-0805",
+    "frame_no": 4,
+    "ts": "2026-12-01T08:05:01",
+    "description": "Several cars and trucks are parked or moving slowly in the paved lot and driveway area of the school property, with some vehicles positioned near grassy patches and others closer to buildings. The visible vehicles include sedans, SUVs, and a white van, mostly in neutral or muted colors like silver, gray, and red, while one truck appears dark-colored; they appear stationary or moving at low speed, likely waiting or parked. Detector: 13 cars, 5 trucks. (caption from 1 s earlier)",
+    "image_path": "data/frames/meva-0805/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 5,
+    "source": "meva-0805",
+    "frame_no": 5,
+    "ts": "2026-12-01T08:05:02",
+    "description": "Several cars and trucks are parked or moving slowly in the paved lot and driveway area of the school property, with some vehicles positioned near grassy patches and others closer to buildings. The visible vehicles include sedans, SUVs, and a white van, mostly in neutral or muted colors like silver, gray, and red, while one truck appears dark-colored; they appear stationary or moving at low speed, likely waiting or parked. Detector: 12 cars, 6 trucks. (caption from 1 s earlier)",
+    "image_path": "data/frames/meva-0805/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 6,
+    "source": "meva-0805",
+    "frame_no": 6,
+    "ts": "2026-12-01T08:05:02",
+    "description": "12 cars, 1 person, 3 trucks",
+    "image_path": "data/frames/meva-0805/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 7,
+    "source": "meva-0805",
+    "frame_no": 7,
+    "ts": "2026-12-01T08:05:03",
+    "description": "Several cars and trucks are parked or moving slowly in the paved lot and driveway area of the school property, with some vehicles positioned near grassy patches and others closer to buildings. The visible vehicles include sedans, SUVs, and a white van, mostly in neutral or muted colors like silver, gray, and red, while one truck appears dark-colored; they appear stationary or moving at low speed, likely waiting or parked. Detector: 11 cars, 1 person, 3 trucks. (caption from 2 s earlier)",
+    "image_path": "data/frames/meva-0805/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 8,
+    "source": "meva-0805",
+    "frame_no": 8,
+    "ts": "2026-12-01T08:05:03",
+    "description": "Several cars and trucks are parked or moving slowly in the paved lot and driveway area of the school property, with some vehicles positioned near grassy patches and others closer to buildings. The visible vehicles include sedans, SUVs, and a white van, mostly in neutral or muted colors like silver, gray, and red, while one truck appears dark-colored; they appear stationary or moving at low speed, likely waiting or parked. Detector: 10 cars, 3 trucks. (caption from 3 s earlier)",
+    "image_path": "data/frames/meva-0805/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 9,
+    "source": "meva-0805",
+    "frame_no": 9,
+    "ts": "2026-12-01T08:05:04",
+    "description": "10 cars, 4 trucks",
+    "image_path": "data/frames/meva-0805/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 10,
+    "source": "meva-0805",
+    "frame_no": 10,
+    "ts": "2026-12-01T08:05:04",
+    "description": "8 cars, 4 trucks",
+    "image_path": "data/frames/meva-0805/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 11,
+    "source": "meva-0805",
+    "frame_no": 11,
+    "ts": "2026-12-01T08:05:05",
+    "description": "9 cars, 4 trucks",
+    "image_path": "data/frames/meva-0805/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 12,
+    "source": "meva-0805",
+    "frame_no": 12,
+    "ts": "2026-12-01T08:05:05",
+    "description": "In the foreground, five cars are parked along a paved area \u2014 including a beige van, two dark sedans, a white sedan, and a silver SUV \u2014 while two trucks (one red, one black) are positioned nearby. In the midground, a white van is driving on a road, and another vehicle is being detected as \u201cEnter_Vehicle:4\u201d near a building entrance; both appear to be moving through the property\u2019s access point. The scene is set in an open, grassy campus-like environment with brick buildings in the background under a cloudy sky. Detector: 12 cars, 2 trucks.",
+    "image_path": "data/frames/meva-0805/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 13,
+    "source": "meva-0805",
+    "frame_no": 13,
+    "ts": "2026-12-01T08:05:06",
+    "description": "In the foreground, five cars are parked along a paved area \u2014 including a beige van, two dark sedans, a white sedan, and a silver SUV \u2014 while two trucks (one red, one black) are positioned nearby. In the midground, a white van is driving on a road, and another vehicle is being detected as \u201cEnter_Vehicle:4\u201d near a building entrance; both appear to be moving through the property\u2019s access point. The scene is set in an open, grassy campus-like environment with brick buildings in the background under a cloudy sky. Detector: 11 cars, 4 trucks. (caption from 0 s earlier)",
+    "image_path": "data/frames/meva-0805/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 14,
+    "source": "meva-0805",
+    "frame_no": 14,
+    "ts": "2026-12-01T08:05:06",
+    "description": "10 cars, 3 trucks",
+    "image_path": "data/frames/meva-0805/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 15,
+    "source": "meva-0805",
+    "frame_no": 15,
+    "ts": "2026-12-01T08:05:07",
+    "description": "14 cars, 3 trucks",
+    "image_path": "data/frames/meva-0805/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 16,
+    "source": "meva-0805",
+    "frame_no": 16,
+    "ts": "2026-12-01T08:05:07",
+    "description": "14 cars, 5 trucks",
+    "image_path": "data/frames/meva-0805/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 17,
+    "source": "meva-0805",
+    "frame_no": 17,
+    "ts": "2026-12-01T08:05:08",
+    "description": "In the foreground, five cars are parked along a paved area \u2014 including a beige van, two dark sedans, a white sedan, and a silver SUV \u2014 while two trucks (one red, one black) are positioned nearby. In the midground, a white van is driving on a road, and another vehicle is being detected as \u201cEnter_Vehicle:4\u201d near a building entrance; both appear to be moving through the property\u2019s access point. The scene is set in an open, grassy campus-like environment with brick buildings in the background under a cloudy sky. Detector: 13 cars, 3 trucks. (caption from 2 s earlier)",
+    "image_path": "data/frames/meva-0805/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 18,
+    "source": "meva-0805",
+    "frame_no": 18,
+    "ts": "2026-12-01T08:05:08",
+    "description": "13 cars, 4 trucks",
+    "image_path": "data/frames/meva-0805/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 19,
+    "source": "meva-0820",
+    "frame_no": 1,
+    "ts": "2026-12-01T08:20:00",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 20,
+    "source": "meva-0820",
+    "frame_no": 2,
+    "ts": "2026-12-01T08:20:00",
+    "description": "A red pickup truck is parked on the left side of the driveway, while a gray sedan is positioned on the paved road nearby; both vehicles are stationary and appear to be part of a residential property scene. Detector: 1 car, 1 truck.",
+    "image_path": "data/frames/meva-0820/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 21,
+    "source": "meva-0820",
+    "frame_no": 3,
+    "ts": "2026-12-01T08:20:01",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 22,
+    "source": "meva-0820",
+    "frame_no": 4,
+    "ts": "2026-12-01T08:20:01",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 23,
+    "source": "meva-0820",
+    "frame_no": 5,
+    "ts": "2026-12-01T08:20:02",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 24,
+    "source": "meva-0820",
+    "frame_no": 6,
+    "ts": "2026-12-01T08:20:02",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 25,
+    "source": "meva-0820",
+    "frame_no": 7,
+    "ts": "2026-12-01T08:20:03",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 26,
+    "source": "meva-0820",
+    "frame_no": 8,
+    "ts": "2026-12-01T08:20:03",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 27,
+    "source": "meva-0820",
+    "frame_no": 9,
+    "ts": "2026-12-01T08:20:04",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 28,
+    "source": "meva-0820",
+    "frame_no": 10,
+    "ts": "2026-12-01T08:20:04",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 29,
+    "source": "meva-0820",
+    "frame_no": 11,
+    "ts": "2026-12-01T08:20:05",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 30,
+    "source": "meva-0820",
+    "frame_no": 12,
+    "ts": "2026-12-01T08:20:05",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 31,
+    "source": "meva-0820",
+    "frame_no": 13,
+    "ts": "2026-12-01T08:20:06",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 32,
+    "source": "meva-0820",
+    "frame_no": 14,
+    "ts": "2026-12-01T08:20:06",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 33,
+    "source": "meva-0820",
+    "frame_no": 15,
+    "ts": "2026-12-01T08:20:07",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 34,
+    "source": "meva-0820",
+    "frame_no": 16,
+    "ts": "2026-12-01T08:20:07",
+    "description": "1 car, 1 person, 1 truck",
+    "image_path": "data/frames/meva-0820/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 35,
+    "source": "meva-0820",
+    "frame_no": 17,
+    "ts": "2026-12-01T08:20:08",
+    "description": "A gray sedan is parked on the paved driveway where a person in dark clothing is stepping out of the driver\u2019s side door, while a red pickup truck is parked nearby on the left side of the scene. Detector: 1 car, 1 person, 1 truck.",
+    "image_path": "data/frames/meva-0820/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 36,
+    "source": "meva-0820",
+    "frame_no": 18,
+    "ts": "2026-12-01T08:20:08",
+    "description": "1 car, 1 person, 1 truck",
+    "image_path": "data/frames/meva-0820/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 37,
+    "source": "meva-0820",
+    "frame_no": 19,
+    "ts": "2026-12-01T08:20:09",
+    "description": "1 car, 1 person, 1 truck",
+    "image_path": "data/frames/meva-0820/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 38,
+    "source": "meva-0820",
+    "frame_no": 20,
+    "ts": "2026-12-01T08:20:09",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 39,
+    "source": "meva-0820",
+    "frame_no": 21,
+    "ts": "2026-12-01T08:20:10",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 40,
+    "source": "meva-0820",
+    "frame_no": 22,
+    "ts": "2026-12-01T08:20:10",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 41,
+    "source": "meva-0820",
+    "frame_no": 23,
+    "ts": "2026-12-01T08:20:11",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 42,
+    "source": "meva-0820",
+    "frame_no": 24,
+    "ts": "2026-12-01T08:20:11",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/meva-0820/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 43,
+    "source": "meva-1200",
+    "frame_no": 1,
+    "ts": "2026-12-01T12:00:00",
+    "description": "18 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 44,
+    "source": "meva-1200",
+    "frame_no": 2,
+    "ts": "2026-12-01T12:00:00",
+    "description": "In the foreground, seven cars and two trucks are parked in a row along the left side of the parking lot; they appear to be sedans and SUVs in various colors including red, silver, and black. Further back in the middle ground, additional vehicles are scattered across the lot, some parked and others possibly moving, while no people are clearly visible in this frame. Detector: 16 cars, 2 trucks.",
+    "image_path": "data/frames/meva-1200/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 45,
+    "source": "meva-1200",
+    "frame_no": 3,
+    "ts": "2026-12-01T12:00:01",
+    "description": "In the foreground, seven cars and two trucks are parked in a row along the left side of the parking lot; they appear to be sedans and SUVs in various colors including red, silver, and black. Further back in the middle ground, additional vehicles are scattered across the lot, some parked and others possibly moving, while no people are clearly visible in this frame. Detector: 17 cars, 2 trucks. (caption from 0 s earlier)",
+    "image_path": "data/frames/meva-1200/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 46,
+    "source": "meva-1200",
+    "frame_no": 4,
+    "ts": "2026-12-01T12:00:01",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 47,
+    "source": "meva-1200",
+    "frame_no": 5,
+    "ts": "2026-12-01T12:00:02",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 48,
+    "source": "meva-1200",
+    "frame_no": 6,
+    "ts": "2026-12-01T12:00:02",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 49,
+    "source": "meva-1200",
+    "frame_no": 7,
+    "ts": "2026-12-01T12:00:03",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 50,
+    "source": "meva-1200",
+    "frame_no": 8,
+    "ts": "2026-12-01T12:00:03",
+    "description": "16 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 51,
+    "source": "meva-1200",
+    "frame_no": 9,
+    "ts": "2026-12-01T12:00:04",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 52,
+    "source": "meva-1200",
+    "frame_no": 10,
+    "ts": "2026-12-01T12:00:04",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 53,
+    "source": "meva-1200",
+    "frame_no": 11,
+    "ts": "2026-12-01T12:00:05",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 54,
+    "source": "meva-1200",
+    "frame_no": 12,
+    "ts": "2026-12-01T12:00:05",
+    "description": "In the foreground, seven cars and two trucks are parked in a row along the left side of the paved area; they appear to be sedans and SUVs in various colors including red, silver, and black. Further back on the right, three more vehicles \u2014 likely cars or small trucks \u2014 are parked near a building entrance, while additional cars are visible in a distant lot under an overcast sky. Detector: 17 cars, 2 trucks.",
+    "image_path": "data/frames/meva-1200/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 55,
+    "source": "meva-1200",
+    "frame_no": 13,
+    "ts": "2026-12-01T12:00:06",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 56,
+    "source": "meva-1200",
+    "frame_no": 14,
+    "ts": "2026-12-01T12:00:06",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 57,
+    "source": "meva-1200",
+    "frame_no": 15,
+    "ts": "2026-12-01T12:00:07",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 58,
+    "source": "meva-1200",
+    "frame_no": 16,
+    "ts": "2026-12-01T12:00:07",
+    "description": "17 cars, 2 trucks",
+    "image_path": "data/frames/meva-1200/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 59,
+    "source": "meva-1730",
+    "frame_no": 1,
+    "ts": "2026-12-01T17:30:00",
+    "description": "11 cars, 1 person",
+    "image_path": "data/frames/meva-1730/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 60,
+    "source": "meva-1730",
+    "frame_no": 2,
+    "ts": "2026-12-01T17:30:00",
+    "description": "A person in a red jacket is walking near parked cars on the paved area, while several vehicles \u2014 including a white pickup truck, a maroon SUV, and others \u2014 are either parked or moving slowly in the foreground and midground. The scene includes multiple buildings and trees under an overcast sky, with the person positioned between the parked cars and the open grassy field. Detector: 11 cars, 1 person.",
+    "image_path": "data/frames/meva-1730/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 61,
+    "source": "meva-1730",
+    "frame_no": 3,
+    "ts": "2026-12-01T17:30:01",
+    "description": "11 cars, 1 person",
+    "image_path": "data/frames/meva-1730/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 62,
+    "source": "meva-1730",
+    "frame_no": 4,
+    "ts": "2026-12-01T17:30:01",
+    "description": "11 cars, 1 person",
+    "image_path": "data/frames/meva-1730/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 63,
+    "source": "meva-1730",
+    "frame_no": 5,
+    "ts": "2026-12-01T17:30:02",
+    "description": "11 cars, 1 person",
+    "image_path": "data/frames/meva-1730/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 64,
+    "source": "meva-1730",
+    "frame_no": 6,
+    "ts": "2026-12-01T17:30:02",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 65,
+    "source": "meva-1730",
+    "frame_no": 7,
+    "ts": "2026-12-01T17:30:03",
+    "description": "10 cars",
+    "image_path": "data/frames/meva-1730/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 66,
+    "source": "meva-1730",
+    "frame_no": 8,
+    "ts": "2026-12-01T17:30:03",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 67,
+    "source": "meva-1730",
+    "frame_no": 9,
+    "ts": "2026-12-01T17:30:04",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 68,
+    "source": "meva-1730",
+    "frame_no": 10,
+    "ts": "2026-12-01T17:30:04",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 69,
+    "source": "meva-1730",
+    "frame_no": 11,
+    "ts": "2026-12-01T17:30:05",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 70,
+    "source": "meva-1730",
+    "frame_no": 12,
+    "ts": "2026-12-01T17:30:05",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 71,
+    "source": "meva-1730",
+    "frame_no": 13,
+    "ts": "2026-12-01T17:30:06",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 72,
+    "source": "meva-1730",
+    "frame_no": 14,
+    "ts": "2026-12-01T17:30:06",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 73,
+    "source": "meva-1730",
+    "frame_no": 15,
+    "ts": "2026-12-01T17:30:07",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 74,
+    "source": "meva-1730",
+    "frame_no": 16,
+    "ts": "2026-12-01T17:30:07",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 75,
+    "source": "meva-1730",
+    "frame_no": 17,
+    "ts": "2026-12-01T17:30:08",
+    "description": "11 cars",
+    "image_path": "data/frames/meva-1730/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 76,
+    "source": "meva-1745",
+    "frame_no": 1,
+    "ts": "2026-12-01T17:45:00",
+    "description": "3 cars",
+    "image_path": "data/frames/meva-1745/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 77,
+    "source": "meva-1745",
+    "frame_no": 2,
+    "ts": "2026-12-01T17:45:00",
+    "description": "A silver car is parked on the left side of the road, while a red vehicle is partially visible on the right near a tree; both appear stationary in an open, grassy area with winding paved paths. Detector: 3 cars.",
+    "image_path": "data/frames/meva-1745/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 78,
+    "source": "meva-1745",
+    "frame_no": 3,
+    "ts": "2026-12-01T17:45:01",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 79,
+    "source": "meva-1745",
+    "frame_no": 4,
+    "ts": "2026-12-01T17:45:01",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 80,
+    "source": "meva-1745",
+    "frame_no": 5,
+    "ts": "2026-12-01T17:45:02",
+    "description": "3 cars",
+    "image_path": "data/frames/meva-1745/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 81,
+    "source": "meva-1745",
+    "frame_no": 6,
+    "ts": "2026-12-01T17:45:02",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 82,
+    "source": "meva-1745",
+    "frame_no": 7,
+    "ts": "2026-12-01T17:45:03",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 83,
+    "source": "meva-1745",
+    "frame_no": 8,
+    "ts": "2026-12-01T17:45:03",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 84,
+    "source": "meva-1745",
+    "frame_no": 9,
+    "ts": "2026-12-01T17:45:04",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 85,
+    "source": "meva-1745",
+    "frame_no": 10,
+    "ts": "2026-12-01T17:45:04",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 86,
+    "source": "meva-1745",
+    "frame_no": 11,
+    "ts": "2026-12-01T17:45:05",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 87,
+    "source": "meva-1745",
+    "frame_no": 12,
+    "ts": "2026-12-01T17:45:05",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 88,
+    "source": "meva-1745",
+    "frame_no": 13,
+    "ts": "2026-12-01T17:45:06",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 89,
+    "source": "meva-1745",
+    "frame_no": 14,
+    "ts": "2026-12-01T17:45:06",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 90,
+    "source": "meva-1745",
+    "frame_no": 15,
+    "ts": "2026-12-01T17:45:07",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 91,
+    "source": "meva-1745",
+    "frame_no": 16,
+    "ts": "2026-12-01T17:45:07",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 92,
+    "source": "meva-1745",
+    "frame_no": 17,
+    "ts": "2026-12-01T17:45:08",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 93,
+    "source": "meva-1745",
+    "frame_no": 18,
+    "ts": "2026-12-01T17:45:08",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 94,
+    "source": "meva-1745",
+    "frame_no": 19,
+    "ts": "2026-12-01T17:45:09",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 95,
+    "source": "meva-1745",
+    "frame_no": 20,
+    "ts": "2026-12-01T17:45:09",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 96,
+    "source": "meva-1745",
+    "frame_no": 21,
+    "ts": "2026-12-01T17:45:10",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 97,
+    "source": "meva-1745",
+    "frame_no": 22,
+    "ts": "2026-12-01T17:45:10",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 98,
+    "source": "meva-1745",
+    "frame_no": 23,
+    "ts": "2026-12-01T17:45:11",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 99,
+    "source": "meva-1745",
+    "frame_no": 24,
+    "ts": "2026-12-01T17:45:11",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 100,
+    "source": "meva-1745",
+    "frame_no": 25,
+    "ts": "2026-12-01T17:45:12",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 101,
+    "source": "meva-1745",
+    "frame_no": 26,
+    "ts": "2026-12-01T17:45:12",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 102,
+    "source": "meva-1745",
+    "frame_no": 27,
+    "ts": "2026-12-01T17:45:13",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 103,
+    "source": "meva-1745",
+    "frame_no": 28,
+    "ts": "2026-12-01T17:45:13",
+    "description": "2 cars",
+    "image_path": "data/frames/meva-1745/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 104,
+    "source": "meva-1745",
+    "frame_no": 29,
+    "ts": "2026-12-01T17:45:14",
+    "description": "3 cars",
+    "image_path": "data/frames/meva-1745/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 105,
+    "source": "meva-1745",
+    "frame_no": 30,
+    "ts": "2026-12-01T17:45:14",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 106,
+    "source": "meva-1745",
+    "frame_no": 31,
+    "ts": "2026-12-01T17:45:15",
+    "description": "1 car",
+    "image_path": "data/frames/meva-1745/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 107,
+    "source": "meva-1745",
+    "frame_no": 32,
+    "ts": "2026-12-01T17:45:15",
+    "description": "Two cars are visible in the background near the building: a white sedan and a dark SUV, both parked or moving slowly along the driveway. They appear to be part of a small group, possibly waiting or preparing to enter the property. Detector: 2 cars.",
+    "image_path": "data/frames/meva-1745/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 108,
+    "source": "meva-door",
+    "frame_no": 1,
+    "ts": "2026-12-01T22:30:00",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00001.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 109,
+    "source": "meva-door",
+    "frame_no": 2,
+    "ts": "2026-12-01T22:30:00",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00002.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 110,
+    "source": "meva-door",
+    "frame_no": 3,
+    "ts": "2026-12-01T22:30:01",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00003.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 111,
+    "source": "meva-door",
+    "frame_no": 4,
+    "ts": "2026-12-01T22:30:01",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00004.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 112,
+    "source": "meva-door",
+    "frame_no": 5,
+    "ts": "2026-12-01T22:30:02",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00005.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 113,
+    "source": "meva-door",
+    "frame_no": 6,
+    "ts": "2026-12-01T22:30:02",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00006.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 114,
+    "source": "meva-door",
+    "frame_no": 7,
+    "ts": "2026-12-01T22:30:03",
+    "description": "1 person",
+    "image_path": "data/frames/meva-door/f00007.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 115,
+    "source": "meva-door",
+    "frame_no": 8,
+    "ts": "2026-12-01T22:30:03",
+    "description": "A person wearing a black jacket with neon green trim and dark pants is walking through an open doorway into a tiled hallway, positioned near the center of the frame. Detector: 1 person.",
+    "image_path": "data/frames/meva-door/f00008.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 116,
+    "source": "meva-door",
+    "frame_no": 9,
+    "ts": "2026-12-01T22:30:04",
+    "description": "1 person",
+    "image_path": "data/frames/meva-door/f00009.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 117,
+    "source": "meva-door",
+    "frame_no": 10,
+    "ts": "2026-12-01T22:30:04",
+    "description": "1 person",
+    "image_path": "data/frames/meva-door/f00010.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 118,
+    "source": "meva-door",
+    "frame_no": 11,
+    "ts": "2026-12-01T22:30:05",
+    "description": "1 person",
+    "image_path": "data/frames/meva-door/f00011.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 119,
+    "source": "meva-door",
+    "frame_no": 12,
+    "ts": "2026-12-01T22:30:05",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00012.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 120,
+    "source": "meva-door",
+    "frame_no": 13,
+    "ts": "2026-12-01T22:30:06",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00013.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 121,
+    "source": "meva-door",
+    "frame_no": 14,
+    "ts": "2026-12-01T22:30:06",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00014.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 122,
+    "source": "meva-door",
+    "frame_no": 15,
+    "ts": "2026-12-01T22:30:07",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00015.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 123,
+    "source": "meva-door",
+    "frame_no": 16,
+    "ts": "2026-12-01T22:30:07",
+    "description": "nothing detected",
+    "image_path": "data/frames/meva-door/f00016.jpg",
+    "zone": "main_gate"
+   },
+   {
+    "id": 124,
+    "source": "villa-2250",
+    "frame_no": 1,
+    "ts": "2026-12-01T22:50:00",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 125,
+    "source": "villa-2250",
+    "frame_no": 2,
+    "ts": "2026-12-01T22:50:00",
+    "description": "A gray pickup truck with an orange cargo rack is parked on a circular cobblestone driveway, positioned near a small circular garden bed with greenery and palm-like plants. The vehicle appears stationary, with no visible occupants or movement, and is surrounded by a grassy area under bright daylight. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2250/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 126,
+    "source": "villa-2250",
+    "frame_no": 3,
+    "ts": "2026-12-01T22:50:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 127,
+    "source": "villa-2250",
+    "frame_no": 4,
+    "ts": "2026-12-01T22:50:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 128,
+    "source": "villa-2250",
+    "frame_no": 5,
+    "ts": "2026-12-01T22:50:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 129,
+    "source": "villa-2250",
+    "frame_no": 6,
+    "ts": "2026-12-01T22:50:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 130,
+    "source": "villa-2250",
+    "frame_no": 7,
+    "ts": "2026-12-01T22:50:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 131,
+    "source": "villa-2250",
+    "frame_no": 8,
+    "ts": "2026-12-01T22:50:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 132,
+    "source": "villa-2250",
+    "frame_no": 9,
+    "ts": "2026-12-01T22:50:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 133,
+    "source": "villa-2250",
+    "frame_no": 10,
+    "ts": "2026-12-01T22:50:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 134,
+    "source": "villa-2250",
+    "frame_no": 11,
+    "ts": "2026-12-01T22:50:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 135,
+    "source": "villa-2250",
+    "frame_no": 12,
+    "ts": "2026-12-01T22:50:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 136,
+    "source": "villa-2250",
+    "frame_no": 13,
+    "ts": "2026-12-01T22:50:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 137,
+    "source": "villa-2250",
+    "frame_no": 14,
+    "ts": "2026-12-01T22:50:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 138,
+    "source": "villa-2250",
+    "frame_no": 15,
+    "ts": "2026-12-01T22:50:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 139,
+    "source": "villa-2250",
+    "frame_no": 16,
+    "ts": "2026-12-01T22:50:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 140,
+    "source": "villa-2250",
+    "frame_no": 17,
+    "ts": "2026-12-01T22:50:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 141,
+    "source": "villa-2250",
+    "frame_no": 18,
+    "ts": "2026-12-01T22:50:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 142,
+    "source": "villa-2250",
+    "frame_no": 19,
+    "ts": "2026-12-01T22:50:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 143,
+    "source": "villa-2250",
+    "frame_no": 20,
+    "ts": "2026-12-01T22:50:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 144,
+    "source": "villa-2250",
+    "frame_no": 21,
+    "ts": "2026-12-01T22:50:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 145,
+    "source": "villa-2250",
+    "frame_no": 22,
+    "ts": "2026-12-01T22:50:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 146,
+    "source": "villa-2250",
+    "frame_no": 23,
+    "ts": "2026-12-01T22:50:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 147,
+    "source": "villa-2250",
+    "frame_no": 24,
+    "ts": "2026-12-01T22:50:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 148,
+    "source": "villa-2250",
+    "frame_no": 25,
+    "ts": "2026-12-01T22:50:12",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 149,
+    "source": "villa-2250",
+    "frame_no": 26,
+    "ts": "2026-12-01T22:50:12",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 150,
+    "source": "villa-2250",
+    "frame_no": 27,
+    "ts": "2026-12-01T22:50:13",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 151,
+    "source": "villa-2250",
+    "frame_no": 28,
+    "ts": "2026-12-01T22:50:13",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 152,
+    "source": "villa-2250",
+    "frame_no": 29,
+    "ts": "2026-12-01T22:50:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 153,
+    "source": "villa-2250",
+    "frame_no": 30,
+    "ts": "2026-12-01T22:50:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 154,
+    "source": "villa-2250",
+    "frame_no": 31,
+    "ts": "2026-12-01T22:50:15",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 155,
+    "source": "villa-2250",
+    "frame_no": 32,
+    "ts": "2026-12-01T22:50:15",
+    "description": "A gray off-road truck with an orange roof rack is parked on a circular cobblestone driveway in front of a single-story house with blue doors and windows. The vehicle appears stationary, positioned centrally within the driveway\u2019s curved path, surrounded by green lawn and small trees. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2250/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 156,
+    "source": "villa-2250",
+    "frame_no": 33,
+    "ts": "2026-12-01T22:50:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00033.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 157,
+    "source": "villa-2250",
+    "frame_no": 34,
+    "ts": "2026-12-01T22:50:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00034.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 158,
+    "source": "villa-2250",
+    "frame_no": 35,
+    "ts": "2026-12-01T22:50:17",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00035.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 159,
+    "source": "villa-2250",
+    "frame_no": 36,
+    "ts": "2026-12-01T22:50:17",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00036.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 160,
+    "source": "villa-2250",
+    "frame_no": 37,
+    "ts": "2026-12-01T22:50:18",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00037.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 161,
+    "source": "villa-2250",
+    "frame_no": 38,
+    "ts": "2026-12-01T22:50:18",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00038.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 162,
+    "source": "villa-2250",
+    "frame_no": 39,
+    "ts": "2026-12-01T22:50:19",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00039.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 163,
+    "source": "villa-2250",
+    "frame_no": 40,
+    "ts": "2026-12-01T22:50:19",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00040.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 164,
+    "source": "villa-2250",
+    "frame_no": 41,
+    "ts": "2026-12-01T22:50:20",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00041.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 165,
+    "source": "villa-2250",
+    "frame_no": 42,
+    "ts": "2026-12-01T22:50:20",
+    "description": "A gray off-road truck with an orange roof rack is parked on a circular cobblestone driveway in front of a single-story house with blue doors and windows. The vehicle appears stationary, positioned centrally within the driveway\u2019s curved path, surrounded by green lawn and small trees. Detector: 1 truck. (caption from 5 s earlier)",
+    "image_path": "data/frames/villa-2250/f00042.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 166,
+    "source": "villa-2250",
+    "frame_no": 43,
+    "ts": "2026-12-01T22:50:21",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00043.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 167,
+    "source": "villa-2250",
+    "frame_no": 44,
+    "ts": "2026-12-01T22:50:21",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00044.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 168,
+    "source": "villa-2250",
+    "frame_no": 45,
+    "ts": "2026-12-01T22:50:22",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00045.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 169,
+    "source": "villa-2250",
+    "frame_no": 46,
+    "ts": "2026-12-01T22:50:22",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00046.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 170,
+    "source": "villa-2250",
+    "frame_no": 47,
+    "ts": "2026-12-01T22:50:23",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00047.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 171,
+    "source": "villa-2250",
+    "frame_no": 48,
+    "ts": "2026-12-01T22:50:23",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00048.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 172,
+    "source": "villa-2250",
+    "frame_no": 49,
+    "ts": "2026-12-01T22:50:24",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00049.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 173,
+    "source": "villa-2250",
+    "frame_no": 50,
+    "ts": "2026-12-01T22:50:24",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2250/f00050.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 174,
+    "source": "villa-2305",
+    "frame_no": 1,
+    "ts": "2026-12-01T23:05:00",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 175,
+    "source": "villa-2305",
+    "frame_no": 2,
+    "ts": "2026-12-01T23:05:00",
+    "description": "A gray truck with an orange cargo rack is parked on a circular cobblestone driveway, positioned near the center of the scene. The vehicle appears stationary, and its bed is empty except for the visible orange framework. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2305/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 176,
+    "source": "villa-2305",
+    "frame_no": 3,
+    "ts": "2026-12-01T23:05:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 177,
+    "source": "villa-2305",
+    "frame_no": 4,
+    "ts": "2026-12-01T23:05:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 178,
+    "source": "villa-2305",
+    "frame_no": 5,
+    "ts": "2026-12-01T23:05:02",
+    "description": "A gray truck with an orange cargo rack is parked on a circular cobblestone driveway, positioned near the center of the scene. The vehicle appears stationary, and its bed is empty except for the visible orange framework. Detector: 1 truck. (caption from 2 s earlier)",
+    "image_path": "data/frames/villa-2305/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 179,
+    "source": "villa-2305",
+    "frame_no": 6,
+    "ts": "2026-12-01T23:05:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 180,
+    "source": "villa-2305",
+    "frame_no": 7,
+    "ts": "2026-12-01T23:05:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 181,
+    "source": "villa-2305",
+    "frame_no": 8,
+    "ts": "2026-12-01T23:05:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 182,
+    "source": "villa-2305",
+    "frame_no": 9,
+    "ts": "2026-12-01T23:05:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 183,
+    "source": "villa-2305",
+    "frame_no": 10,
+    "ts": "2026-12-01T23:05:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 184,
+    "source": "villa-2305",
+    "frame_no": 11,
+    "ts": "2026-12-01T23:05:05",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2305/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 185,
+    "source": "villa-2305",
+    "frame_no": 12,
+    "ts": "2026-12-01T23:05:05",
+    "description": "A gray truck with an orange lattice structure on its bed is parked on a circular cobblestone driveway, surrounded by green grass and casting long shadows from the sun. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2305/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 186,
+    "source": "villa-2305",
+    "frame_no": 13,
+    "ts": "2026-12-01T23:05:06",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2305/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 187,
+    "source": "villa-2305",
+    "frame_no": 14,
+    "ts": "2026-12-01T23:05:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 188,
+    "source": "villa-2305",
+    "frame_no": 15,
+    "ts": "2026-12-01T23:05:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 189,
+    "source": "villa-2305",
+    "frame_no": 16,
+    "ts": "2026-12-01T23:05:07",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 190,
+    "source": "villa-2305",
+    "frame_no": 17,
+    "ts": "2026-12-01T23:05:08",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 191,
+    "source": "villa-2305",
+    "frame_no": 18,
+    "ts": "2026-12-01T23:05:08",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 192,
+    "source": "villa-2305",
+    "frame_no": 19,
+    "ts": "2026-12-01T23:05:09",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 193,
+    "source": "villa-2305",
+    "frame_no": 20,
+    "ts": "2026-12-01T23:05:09",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 194,
+    "source": "villa-2305",
+    "frame_no": 21,
+    "ts": "2026-12-01T23:05:10",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 195,
+    "source": "villa-2305",
+    "frame_no": 22,
+    "ts": "2026-12-01T23:05:10",
+    "description": "A single orange and gray truck is parked on a circular cobblestone driveway, surrounded by green grass and trees; its cargo bed appears to be open or empty, suggesting it may be unloading or has just finished delivering materials. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2305/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 196,
+    "source": "villa-2305",
+    "frame_no": 23,
+    "ts": "2026-12-01T23:05:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 197,
+    "source": "villa-2305",
+    "frame_no": 24,
+    "ts": "2026-12-01T23:05:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2305/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 198,
+    "source": "villa-2305",
+    "frame_no": 25,
+    "ts": "2026-12-01T23:05:12",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 199,
+    "source": "villa-2305",
+    "frame_no": 26,
+    "ts": "2026-12-01T23:05:12",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2305/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 200,
+    "source": "villa-2305",
+    "frame_no": 27,
+    "ts": "2026-12-01T23:05:13",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2305/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 201,
+    "source": "villa-2305",
+    "frame_no": 28,
+    "ts": "2026-12-01T23:05:13",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 202,
+    "source": "villa-2305",
+    "frame_no": 29,
+    "ts": "2026-12-01T23:05:14",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 203,
+    "source": "villa-2305",
+    "frame_no": 30,
+    "ts": "2026-12-01T23:05:14",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 204,
+    "source": "villa-2305",
+    "frame_no": 31,
+    "ts": "2026-12-01T23:05:15",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 205,
+    "source": "villa-2305",
+    "frame_no": 32,
+    "ts": "2026-12-01T23:05:15",
+    "description": "A single orange and black utility vehicle, likely a maintenance truck with an elevated work platform, is parked on the circular cobblestone driveway. It appears stationary, positioned near the center of the paved area, surrounded by green grass and trees under bright daylight. Detector: 1 car.",
+    "image_path": "data/frames/villa-2305/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 206,
+    "source": "villa-2305",
+    "frame_no": 33,
+    "ts": "2026-12-01T23:05:16",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00033.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 207,
+    "source": "villa-2305",
+    "frame_no": 34,
+    "ts": "2026-12-01T23:05:16",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00034.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 208,
+    "source": "villa-2305",
+    "frame_no": 35,
+    "ts": "2026-12-01T23:05:17",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00035.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 209,
+    "source": "villa-2305",
+    "frame_no": 36,
+    "ts": "2026-12-01T23:05:17",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00036.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 210,
+    "source": "villa-2305",
+    "frame_no": 37,
+    "ts": "2026-12-01T23:05:18",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2305/f00037.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 211,
+    "source": "villa-2320",
+    "frame_no": 1,
+    "ts": "2026-12-01T23:20:00",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 212,
+    "source": "villa-2320",
+    "frame_no": 2,
+    "ts": "2026-12-01T23:20:00",
+    "description": "A dark-colored truck with an orange roof rack is parked on the cobblestone driveway in front of a large, beige house with blue shutters. A silver car is visible further back on a dirt road to the left, near a grassy field and trees. Detector: 1 car, 1 truck.",
+    "image_path": "data/frames/villa-2320/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 213,
+    "source": "villa-2320",
+    "frame_no": 3,
+    "ts": "2026-12-01T23:20:01",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 214,
+    "source": "villa-2320",
+    "frame_no": 4,
+    "ts": "2026-12-01T23:20:01",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 215,
+    "source": "villa-2320",
+    "frame_no": 5,
+    "ts": "2026-12-01T23:20:02",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 216,
+    "source": "villa-2320",
+    "frame_no": 6,
+    "ts": "2026-12-01T23:20:02",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 217,
+    "source": "villa-2320",
+    "frame_no": 7,
+    "ts": "2026-12-01T23:20:03",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 218,
+    "source": "villa-2320",
+    "frame_no": 8,
+    "ts": "2026-12-01T23:20:03",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 219,
+    "source": "villa-2320",
+    "frame_no": 9,
+    "ts": "2026-12-01T23:20:04",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 220,
+    "source": "villa-2320",
+    "frame_no": 10,
+    "ts": "2026-12-01T23:20:04",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 221,
+    "source": "villa-2320",
+    "frame_no": 11,
+    "ts": "2026-12-01T23:20:05",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 222,
+    "source": "villa-2320",
+    "frame_no": 12,
+    "ts": "2026-12-01T23:20:05",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 223,
+    "source": "villa-2320",
+    "frame_no": 13,
+    "ts": "2026-12-01T23:20:06",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 224,
+    "source": "villa-2320",
+    "frame_no": 14,
+    "ts": "2026-12-01T23:20:06",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 225,
+    "source": "villa-2320",
+    "frame_no": 15,
+    "ts": "2026-12-01T23:20:07",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 226,
+    "source": "villa-2320",
+    "frame_no": 16,
+    "ts": "2026-12-01T23:20:07",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 227,
+    "source": "villa-2320",
+    "frame_no": 17,
+    "ts": "2026-12-01T23:20:08",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 228,
+    "source": "villa-2320",
+    "frame_no": 18,
+    "ts": "2026-12-01T23:20:08",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 229,
+    "source": "villa-2320",
+    "frame_no": 19,
+    "ts": "2026-12-01T23:20:09",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 230,
+    "source": "villa-2320",
+    "frame_no": 20,
+    "ts": "2026-12-01T23:20:09",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 231,
+    "source": "villa-2320",
+    "frame_no": 21,
+    "ts": "2026-12-01T23:20:10",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 232,
+    "source": "villa-2320",
+    "frame_no": 22,
+    "ts": "2026-12-01T23:20:10",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 233,
+    "source": "villa-2320",
+    "frame_no": 23,
+    "ts": "2026-12-01T23:20:11",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 234,
+    "source": "villa-2320",
+    "frame_no": 24,
+    "ts": "2026-12-01T23:20:11",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 235,
+    "source": "villa-2320",
+    "frame_no": 25,
+    "ts": "2026-12-01T23:20:12",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 236,
+    "source": "villa-2320",
+    "frame_no": 26,
+    "ts": "2026-12-01T23:20:12",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 237,
+    "source": "villa-2320",
+    "frame_no": 27,
+    "ts": "2026-12-01T23:20:13",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 238,
+    "source": "villa-2320",
+    "frame_no": 28,
+    "ts": "2026-12-01T23:20:13",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 239,
+    "source": "villa-2320",
+    "frame_no": 29,
+    "ts": "2026-12-01T23:20:14",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 240,
+    "source": "villa-2320",
+    "frame_no": 30,
+    "ts": "2026-12-01T23:20:14",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 241,
+    "source": "villa-2320",
+    "frame_no": 31,
+    "ts": "2026-12-01T23:20:15",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 242,
+    "source": "villa-2320",
+    "frame_no": 32,
+    "ts": "2026-12-01T23:20:15",
+    "description": "A dark-colored truck with an orange roof rack is parked on the cobblestone driveway in front of the house, while a small car is visible further back near the road. The truck appears stationary and is positioned prominently in the foreground, while the car is distant and partially obscured by trees. Detector: 1 car, 1 truck.",
+    "image_path": "data/frames/villa-2320/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 243,
+    "source": "villa-2320",
+    "frame_no": 33,
+    "ts": "2026-12-01T23:20:16",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00033.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 244,
+    "source": "villa-2320",
+    "frame_no": 34,
+    "ts": "2026-12-01T23:20:16",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00034.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 245,
+    "source": "villa-2320",
+    "frame_no": 35,
+    "ts": "2026-12-01T23:20:17",
+    "description": "2 trucks",
+    "image_path": "data/frames/villa-2320/f00035.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 246,
+    "source": "villa-2320",
+    "frame_no": 36,
+    "ts": "2026-12-01T23:20:17",
+    "description": "2 trucks",
+    "image_path": "data/frames/villa-2320/f00036.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 247,
+    "source": "villa-2320",
+    "frame_no": 37,
+    "ts": "2026-12-01T23:20:18",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2320/f00037.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 248,
+    "source": "villa-2320",
+    "frame_no": 38,
+    "ts": "2026-12-01T23:20:18",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00038.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 249,
+    "source": "villa-2320",
+    "frame_no": 39,
+    "ts": "2026-12-01T23:20:19",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00039.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 250,
+    "source": "villa-2320",
+    "frame_no": 40,
+    "ts": "2026-12-01T23:20:19",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00040.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 251,
+    "source": "villa-2320",
+    "frame_no": 41,
+    "ts": "2026-12-01T23:20:20",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00041.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 252,
+    "source": "villa-2320",
+    "frame_no": 42,
+    "ts": "2026-12-01T23:20:20",
+    "description": "A dark-colored truck with an orange roof rack is parked on the cobblestone driveway in front of the house, while a small car is visible further back near the road. The truck appears stationary and is positioned prominently in the foreground, while the car is distant and partially obscured by trees. Detector: 1 car, 1 truck. (caption from 5 s earlier)",
+    "image_path": "data/frames/villa-2320/f00042.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 253,
+    "source": "villa-2320",
+    "frame_no": 43,
+    "ts": "2026-12-01T23:20:21",
+    "description": "2 trucks",
+    "image_path": "data/frames/villa-2320/f00043.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 254,
+    "source": "villa-2320",
+    "frame_no": 44,
+    "ts": "2026-12-01T23:20:21",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00044.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 255,
+    "source": "villa-2320",
+    "frame_no": 45,
+    "ts": "2026-12-01T23:20:22",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00045.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 256,
+    "source": "villa-2320",
+    "frame_no": 46,
+    "ts": "2026-12-01T23:20:22",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00046.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 257,
+    "source": "villa-2320",
+    "frame_no": 47,
+    "ts": "2026-12-01T23:20:23",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00047.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 258,
+    "source": "villa-2320",
+    "frame_no": 48,
+    "ts": "2026-12-01T23:20:23",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00048.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 259,
+    "source": "villa-2320",
+    "frame_no": 49,
+    "ts": "2026-12-01T23:20:24",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00049.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 260,
+    "source": "villa-2320",
+    "frame_no": 50,
+    "ts": "2026-12-01T23:20:24",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00050.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 261,
+    "source": "villa-2320",
+    "frame_no": 51,
+    "ts": "2026-12-01T23:20:25",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00051.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 262,
+    "source": "villa-2320",
+    "frame_no": 52,
+    "ts": "2026-12-01T23:20:25",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00052.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 263,
+    "source": "villa-2320",
+    "frame_no": 53,
+    "ts": "2026-12-01T23:20:26",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2320/f00053.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 264,
+    "source": "villa-2335",
+    "frame_no": 1,
+    "ts": "2026-12-01T23:35:00",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 265,
+    "source": "villa-2335",
+    "frame_no": 2,
+    "ts": "2026-12-01T23:35:00",
+    "description": "A black truck with an orange lattice structure on its roof is parked on a circular cobblestone driveway, surrounded by green grass and small trees. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2335/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 266,
+    "source": "villa-2335",
+    "frame_no": 3,
+    "ts": "2026-12-01T23:35:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 267,
+    "source": "villa-2335",
+    "frame_no": 4,
+    "ts": "2026-12-01T23:35:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 268,
+    "source": "villa-2335",
+    "frame_no": 5,
+    "ts": "2026-12-01T23:35:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 269,
+    "source": "villa-2335",
+    "frame_no": 6,
+    "ts": "2026-12-01T23:35:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 270,
+    "source": "villa-2335",
+    "frame_no": 7,
+    "ts": "2026-12-01T23:35:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 271,
+    "source": "villa-2335",
+    "frame_no": 8,
+    "ts": "2026-12-01T23:35:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 272,
+    "source": "villa-2335",
+    "frame_no": 9,
+    "ts": "2026-12-01T23:35:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 273,
+    "source": "villa-2335",
+    "frame_no": 10,
+    "ts": "2026-12-01T23:35:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 274,
+    "source": "villa-2335",
+    "frame_no": 11,
+    "ts": "2026-12-01T23:35:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 275,
+    "source": "villa-2335",
+    "frame_no": 12,
+    "ts": "2026-12-01T23:35:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 276,
+    "source": "villa-2335",
+    "frame_no": 13,
+    "ts": "2026-12-01T23:35:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 277,
+    "source": "villa-2335",
+    "frame_no": 14,
+    "ts": "2026-12-01T23:35:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 278,
+    "source": "villa-2335",
+    "frame_no": 15,
+    "ts": "2026-12-01T23:35:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 279,
+    "source": "villa-2335",
+    "frame_no": 16,
+    "ts": "2026-12-01T23:35:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 280,
+    "source": "villa-2335",
+    "frame_no": 17,
+    "ts": "2026-12-01T23:35:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 281,
+    "source": "villa-2335",
+    "frame_no": 18,
+    "ts": "2026-12-01T23:35:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 282,
+    "source": "villa-2335",
+    "frame_no": 19,
+    "ts": "2026-12-01T23:35:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 283,
+    "source": "villa-2335",
+    "frame_no": 20,
+    "ts": "2026-12-01T23:35:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 284,
+    "source": "villa-2335",
+    "frame_no": 21,
+    "ts": "2026-12-01T23:35:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 285,
+    "source": "villa-2335",
+    "frame_no": 22,
+    "ts": "2026-12-01T23:35:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 286,
+    "source": "villa-2335",
+    "frame_no": 23,
+    "ts": "2026-12-01T23:35:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 287,
+    "source": "villa-2335",
+    "frame_no": 24,
+    "ts": "2026-12-01T23:35:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 288,
+    "source": "villa-2335",
+    "frame_no": 25,
+    "ts": "2026-12-01T23:35:12",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 289,
+    "source": "villa-2335",
+    "frame_no": 26,
+    "ts": "2026-12-01T23:35:12",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2335/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 290,
+    "source": "villa-2335",
+    "frame_no": 27,
+    "ts": "2026-12-01T23:35:13",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2335/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 291,
+    "source": "villa-2335",
+    "frame_no": 28,
+    "ts": "2026-12-01T23:35:13",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 292,
+    "source": "villa-2335",
+    "frame_no": 29,
+    "ts": "2026-12-01T23:35:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 293,
+    "source": "villa-2335",
+    "frame_no": 30,
+    "ts": "2026-12-01T23:35:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 294,
+    "source": "villa-2335",
+    "frame_no": 31,
+    "ts": "2026-12-01T23:35:15",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2335/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 295,
+    "source": "villa-2335",
+    "frame_no": 32,
+    "ts": "2026-12-01T23:35:15",
+    "description": "A single dark-colored car with an orange ladder rack is parked on a circular gravel driveway at the top of the frame, surrounded by green grass and trees. Detector: 1 car.",
+    "image_path": "data/frames/villa-2335/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 296,
+    "source": "villa-2335",
+    "frame_no": 33,
+    "ts": "2026-12-01T23:35:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00033.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 297,
+    "source": "villa-2335",
+    "frame_no": 34,
+    "ts": "2026-12-01T23:35:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00034.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 298,
+    "source": "villa-2335",
+    "frame_no": 35,
+    "ts": "2026-12-01T23:35:17",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2335/f00035.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 299,
+    "source": "villa-2335",
+    "frame_no": 36,
+    "ts": "2026-12-01T23:35:17",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00036.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 300,
+    "source": "villa-2335",
+    "frame_no": 37,
+    "ts": "2026-12-01T23:35:18",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00037.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 301,
+    "source": "villa-2335",
+    "frame_no": 38,
+    "ts": "2026-12-01T23:35:18",
+    "description": "1 car",
+    "image_path": "data/frames/villa-2335/f00038.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 302,
+    "source": "villa-2335",
+    "frame_no": 39,
+    "ts": "2026-12-01T23:35:19",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2335/f00039.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 303,
+    "source": "villa-2335",
+    "frame_no": 40,
+    "ts": "2026-12-01T23:35:19",
+    "description": "A single dark-colored car with an orange ladder rack is parked on a circular gravel driveway at the top of the frame, surrounded by green grass and trees. Detector: 1 car, 1 truck. (caption from 4 s earlier)",
+    "image_path": "data/frames/villa-2335/f00040.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 304,
+    "source": "villa-2335",
+    "frame_no": 41,
+    "ts": "2026-12-01T23:35:20",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00041.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 305,
+    "source": "villa-2335",
+    "frame_no": 42,
+    "ts": "2026-12-01T23:35:20",
+    "description": "A red truck with an orange cross on its bed is parked on a circular gravel driveway at the top of the scene, surrounded by green grass and trees. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2335/f00042.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 306,
+    "source": "villa-2335",
+    "frame_no": 43,
+    "ts": "2026-12-01T23:35:21",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00043.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 307,
+    "source": "villa-2335",
+    "frame_no": 44,
+    "ts": "2026-12-01T23:35:21",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00044.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 308,
+    "source": "villa-2335",
+    "frame_no": 45,
+    "ts": "2026-12-01T23:35:22",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00045.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 309,
+    "source": "villa-2335",
+    "frame_no": 46,
+    "ts": "2026-12-01T23:35:22",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00046.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 310,
+    "source": "villa-2335",
+    "frame_no": 47,
+    "ts": "2026-12-01T23:35:23",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00047.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 311,
+    "source": "villa-2335",
+    "frame_no": 48,
+    "ts": "2026-12-01T23:35:23",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00048.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 312,
+    "source": "villa-2335",
+    "frame_no": 49,
+    "ts": "2026-12-01T23:35:24",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00049.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 313,
+    "source": "villa-2335",
+    "frame_no": 50,
+    "ts": "2026-12-01T23:35:24",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00050.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 314,
+    "source": "villa-2335",
+    "frame_no": 51,
+    "ts": "2026-12-01T23:35:25",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00051.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 315,
+    "source": "villa-2335",
+    "frame_no": 52,
+    "ts": "2026-12-01T23:35:25",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00052.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 316,
+    "source": "villa-2335",
+    "frame_no": 53,
+    "ts": "2026-12-01T23:35:26",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00053.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 317,
+    "source": "villa-2335",
+    "frame_no": 54,
+    "ts": "2026-12-01T23:35:26",
+    "description": "A red truck with an orange X-shaped pattern on its side is parked on a circular gravel driveway at the rear of a large house with a brown tiled roof, surrounded by green lawn and trees. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2335/f00054.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 318,
+    "source": "villa-2335",
+    "frame_no": 55,
+    "ts": "2026-12-01T23:35:27",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00055.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 319,
+    "source": "villa-2335",
+    "frame_no": 56,
+    "ts": "2026-12-01T23:35:27",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2335/f00056.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 320,
+    "source": "villa-2335",
+    "frame_no": 57,
+    "ts": "2026-12-01T23:35:28",
+    "description": "nothing detected",
+    "image_path": "data/frames/villa-2335/f00057.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 321,
+    "source": "villa-2335",
+    "frame_no": 58,
+    "ts": "2026-12-01T23:35:28",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2335/f00058.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 322,
+    "source": "villa-2350",
+    "frame_no": 1,
+    "ts": "2026-12-01T23:50:00",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00001.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 323,
+    "source": "villa-2350",
+    "frame_no": 2,
+    "ts": "2026-12-01T23:50:00",
+    "description": "A gray truck with an orange cargo rack is parked on the cobblestone driveway in the lower-left foreground, facing away from the camera. The scene shows no people, and the vehicle appears stationary, likely unloading or secured at the property. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2350/f00002.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 324,
+    "source": "villa-2350",
+    "frame_no": 3,
+    "ts": "2026-12-01T23:50:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00003.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 325,
+    "source": "villa-2350",
+    "frame_no": 4,
+    "ts": "2026-12-01T23:50:01",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00004.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 326,
+    "source": "villa-2350",
+    "frame_no": 5,
+    "ts": "2026-12-01T23:50:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00005.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 327,
+    "source": "villa-2350",
+    "frame_no": 6,
+    "ts": "2026-12-01T23:50:02",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00006.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 328,
+    "source": "villa-2350",
+    "frame_no": 7,
+    "ts": "2026-12-01T23:50:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00007.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 329,
+    "source": "villa-2350",
+    "frame_no": 8,
+    "ts": "2026-12-01T23:50:03",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00008.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 330,
+    "source": "villa-2350",
+    "frame_no": 9,
+    "ts": "2026-12-01T23:50:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00009.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 331,
+    "source": "villa-2350",
+    "frame_no": 10,
+    "ts": "2026-12-01T23:50:04",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00010.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 332,
+    "source": "villa-2350",
+    "frame_no": 11,
+    "ts": "2026-12-01T23:50:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00011.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 333,
+    "source": "villa-2350",
+    "frame_no": 12,
+    "ts": "2026-12-01T23:50:05",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00012.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 334,
+    "source": "villa-2350",
+    "frame_no": 13,
+    "ts": "2026-12-01T23:50:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00013.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 335,
+    "source": "villa-2350",
+    "frame_no": 14,
+    "ts": "2026-12-01T23:50:06",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00014.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 336,
+    "source": "villa-2350",
+    "frame_no": 15,
+    "ts": "2026-12-01T23:50:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00015.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 337,
+    "source": "villa-2350",
+    "frame_no": 16,
+    "ts": "2026-12-01T23:50:07",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00016.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 338,
+    "source": "villa-2350",
+    "frame_no": 17,
+    "ts": "2026-12-01T23:50:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00017.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 339,
+    "source": "villa-2350",
+    "frame_no": 18,
+    "ts": "2026-12-01T23:50:08",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00018.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 340,
+    "source": "villa-2350",
+    "frame_no": 19,
+    "ts": "2026-12-01T23:50:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00019.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 341,
+    "source": "villa-2350",
+    "frame_no": 20,
+    "ts": "2026-12-01T23:50:09",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00020.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 342,
+    "source": "villa-2350",
+    "frame_no": 21,
+    "ts": "2026-12-01T23:50:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00021.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 343,
+    "source": "villa-2350",
+    "frame_no": 22,
+    "ts": "2026-12-01T23:50:10",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00022.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 344,
+    "source": "villa-2350",
+    "frame_no": 23,
+    "ts": "2026-12-01T23:50:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00023.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 345,
+    "source": "villa-2350",
+    "frame_no": 24,
+    "ts": "2026-12-01T23:50:11",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00024.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 346,
+    "source": "villa-2350",
+    "frame_no": 25,
+    "ts": "2026-12-01T23:50:12",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00025.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 347,
+    "source": "villa-2350",
+    "frame_no": 26,
+    "ts": "2026-12-01T23:50:12",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00026.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 348,
+    "source": "villa-2350",
+    "frame_no": 27,
+    "ts": "2026-12-01T23:50:13",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00027.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 349,
+    "source": "villa-2350",
+    "frame_no": 28,
+    "ts": "2026-12-01T23:50:13",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00028.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 350,
+    "source": "villa-2350",
+    "frame_no": 29,
+    "ts": "2026-12-01T23:50:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00029.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 351,
+    "source": "villa-2350",
+    "frame_no": 30,
+    "ts": "2026-12-01T23:50:14",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00030.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 352,
+    "source": "villa-2350",
+    "frame_no": 31,
+    "ts": "2026-12-01T23:50:15",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00031.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 353,
+    "source": "villa-2350",
+    "frame_no": 32,
+    "ts": "2026-12-01T23:50:15",
+    "description": "A single truck with a red cargo bed is parked on the circular cobblestone driveway in front of the house, facing away from the camera. The vehicle appears to be a utility or light-duty truck, stationary and unattended, surrounded by green lawn and trees under daylight conditions. Detector: 1 truck.",
+    "image_path": "data/frames/villa-2350/f00032.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 354,
+    "source": "villa-2350",
+    "frame_no": 33,
+    "ts": "2026-12-01T23:50:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00033.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 355,
+    "source": "villa-2350",
+    "frame_no": 34,
+    "ts": "2026-12-01T23:50:16",
+    "description": "1 truck",
+    "image_path": "data/frames/villa-2350/f00034.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 356,
+    "source": "villa-2350",
+    "frame_no": 35,
+    "ts": "2026-12-01T23:50:17",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00035.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 357,
+    "source": "villa-2350",
+    "frame_no": 36,
+    "ts": "2026-12-01T23:50:17",
+    "description": "A single truck with a red cargo bed is parked on the circular cobblestone driveway in front of the house, facing away from the camera. The vehicle appears to be a utility or light-duty truck, stationary and unattended, surrounded by green lawn and trees under daylight conditions. Detector: 1 car, 1 truck. (caption from 2 s earlier)",
+    "image_path": "data/frames/villa-2350/f00036.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 358,
+    "source": "villa-2350",
+    "frame_no": 37,
+    "ts": "2026-12-01T23:50:18",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00037.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 359,
+    "source": "villa-2350",
+    "frame_no": 38,
+    "ts": "2026-12-01T23:50:18",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00038.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 360,
+    "source": "villa-2350",
+    "frame_no": 39,
+    "ts": "2026-12-01T23:50:19",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00039.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 361,
+    "source": "villa-2350",
+    "frame_no": 40,
+    "ts": "2026-12-01T23:50:19",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00040.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 362,
+    "source": "villa-2350",
+    "frame_no": 41,
+    "ts": "2026-12-01T23:50:20",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00041.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 363,
+    "source": "villa-2350",
+    "frame_no": 42,
+    "ts": "2026-12-01T23:50:20",
+    "description": "A blue pickup truck is parked on the circular gravel driveway in front of the house, while a white car is visible further back near the road to the left. Detector: 1 car, 1 truck.",
+    "image_path": "data/frames/villa-2350/f00042.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 364,
+    "source": "villa-2350",
+    "frame_no": 43,
+    "ts": "2026-12-01T23:50:21",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00043.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 365,
+    "source": "villa-2350",
+    "frame_no": 44,
+    "ts": "2026-12-01T23:50:21",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00044.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 366,
+    "source": "villa-2350",
+    "frame_no": 45,
+    "ts": "2026-12-01T23:50:22",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00045.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 367,
+    "source": "villa-2350",
+    "frame_no": 46,
+    "ts": "2026-12-01T23:50:22",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00046.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 368,
+    "source": "villa-2350",
+    "frame_no": 47,
+    "ts": "2026-12-01T23:50:23",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00047.jpg",
+    "zone": "driveway"
+   },
+   {
+    "id": 369,
+    "source": "villa-2350",
+    "frame_no": 48,
+    "ts": "2026-12-01T23:50:23",
+    "description": "1 car, 1 truck",
+    "image_path": "data/frames/villa-2350/f00048.jpg",
+    "zone": "driveway"
+   }
+  ],
+  "events": [
+   {
+    "id": 1,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 1
+   },
+   {
+    "id": 2,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 08:05.",
+    "entity_id": 2
+   },
+   {
+    "id": 3,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue car spotted at driveway, 08:05.",
+    "entity_id": 3
+   },
+   {
+    "id": 4,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 08:05.",
+    "entity_id": 4
+   },
+   {
+    "id": 5,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 5
+   },
+   {
+    "id": 6,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 6
+   },
+   {
+    "id": 7,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 08:05.",
+    "entity_id": 7
+   },
+   {
+    "id": 8,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 8
+   },
+   {
+    "id": 9,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 08:05.",
+    "entity_id": 9
+   },
+   {
+    "id": 10,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 10
+   },
+   {
+    "id": 11,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 11
+   },
+   {
+    "id": 12,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 12
+   },
+   {
+    "id": 13,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 13
+   },
+   {
+    "id": 14,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 14
+   },
+   {
+    "id": 15,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 15
+   },
+   {
+    "id": 16,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 16
+   },
+   {
+    "id": 17,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey truck spotted at driveway, 08:05.",
+    "entity_id": 17
+   },
+   {
+    "id": 18,
+    "frame_id": 2,
+    "ts": "2026-12-01T08:05:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 18
+   },
+   {
+    "id": 19,
+    "frame_id": 4,
+    "ts": "2026-12-01T08:05:01",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 19
+   },
+   {
+    "id": 20,
+    "frame_id": 5,
+    "ts": "2026-12-01T08:05:02",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 20
+   },
+   {
+    "id": 21,
+    "frame_id": 7,
+    "ts": "2026-12-01T08:05:03",
+    "zone": "driveway",
+    "object_type": "person",
+    "colour": null,
+    "action": null,
+    "message": "Person spotted at driveway, 08:05.",
+    "entity_id": 21
+   },
+   {
+    "id": 22,
+    "frame_id": 8,
+    "ts": "2026-12-01T08:05:03",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 22
+   },
+   {
+    "id": 23,
+    "frame_id": 13,
+    "ts": "2026-12-01T08:05:06",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 08:05.",
+    "entity_id": 23
+   },
+   {
+    "id": 24,
+    "frame_id": 17,
+    "ts": "2026-12-01T08:05:08",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 08:05.",
+    "entity_id": 24
+   },
+   {
+    "id": 25,
+    "frame_id": 20,
+    "ts": "2026-12-01T08:20:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue car spotted at driveway, 08:20.",
+    "entity_id": 25
+   },
+   {
+    "id": 26,
+    "frame_id": 20,
+    "ts": "2026-12-01T08:20:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "red",
+    "action": null,
+    "message": "Red truck spotted at driveway, 08:20.",
+    "entity_id": 26
+   },
+   {
+    "id": 27,
+    "frame_id": 35,
+    "ts": "2026-12-01T08:20:08",
+    "zone": "driveway",
+    "object_type": "person",
+    "colour": null,
+    "action": null,
+    "message": "Person spotted at driveway, 08:20.",
+    "entity_id": 27
+   },
+   {
+    "id": 28,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 28
+   },
+   {
+    "id": 29,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "red",
+    "action": null,
+    "message": "Red car spotted at driveway, 12:00.",
+    "entity_id": 29
+   },
+   {
+    "id": 30,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 12:00.",
+    "entity_id": 30
+   },
+   {
+    "id": 31,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 31
+   },
+   {
+    "id": 32,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 12:00.",
+    "entity_id": 32
+   },
+   {
+    "id": 33,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 33
+   },
+   {
+    "id": 34,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 34
+   },
+   {
+    "id": 35,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 35
+   },
+   {
+    "id": 36,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 12:00.",
+    "entity_id": 36
+   },
+   {
+    "id": 37,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 37
+   },
+   {
+    "id": 38,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 38
+   },
+   {
+    "id": 39,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 12:00.",
+    "entity_id": 39
+   },
+   {
+    "id": 40,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 12:00.",
+    "entity_id": 40
+   },
+   {
+    "id": 41,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue car spotted at driveway, 12:00.",
+    "entity_id": 41
+   },
+   {
+    "id": 42,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 42
+   },
+   {
+    "id": 43,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 43
+   },
+   {
+    "id": 44,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 44
+   },
+   {
+    "id": 45,
+    "frame_id": 44,
+    "ts": "2026-12-01T12:00:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 12:00.",
+    "entity_id": 45
+   },
+   {
+    "id": 46,
+    "frame_id": 45,
+    "ts": "2026-12-01T12:00:01",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue car spotted at driveway, 12:00.",
+    "entity_id": 46
+   },
+   {
+    "id": 47,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 17:30.",
+    "entity_id": 47
+   },
+   {
+    "id": 48,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 17:30.",
+    "entity_id": 48
+   },
+   {
+    "id": 49,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 17:30.",
+    "entity_id": 49
+   },
+   {
+    "id": 50,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "red",
+    "action": null,
+    "message": "Red car spotted at driveway, 17:30.",
+    "entity_id": 50
+   },
+   {
+    "id": 51,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "red",
+    "action": null,
+    "message": "Red car spotted at driveway, 17:30.",
+    "entity_id": 51
+   },
+   {
+    "id": 52,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "person",
+    "colour": null,
+    "action": null,
+    "message": "Person spotted at driveway, 17:30.",
+    "entity_id": 52
+   },
+   {
+    "id": 53,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 17:30.",
+    "entity_id": 53
+   },
+   {
+    "id": 54,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 17:30.",
+    "entity_id": 54
+   },
+   {
+    "id": 55,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 17:30.",
+    "entity_id": 55
+   },
+   {
+    "id": 56,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 17:30.",
+    "entity_id": 56
+   },
+   {
+    "id": 57,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 17:30.",
+    "entity_id": 57
+   },
+   {
+    "id": 58,
+    "frame_id": 60,
+    "ts": "2026-12-01T17:30:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "silver",
+    "action": null,
+    "message": "Silver car spotted at driveway, 17:30.",
+    "entity_id": 58
+   },
+   {
+    "id": 59,
+    "frame_id": 77,
+    "ts": "2026-12-01T17:45:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue car spotted at driveway, 17:45.",
+    "entity_id": 59
+   },
+   {
+    "id": 60,
+    "frame_id": 77,
+    "ts": "2026-12-01T17:45:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 17:45.",
+    "entity_id": 60
+   },
+   {
+    "id": 61,
+    "frame_id": 77,
+    "ts": "2026-12-01T17:45:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 17:45.",
+    "entity_id": 61
+   },
+   {
+    "id": 62,
+    "frame_id": 115,
+    "ts": "2026-12-01T22:30:03",
+    "zone": "main_gate",
+    "object_type": "person",
+    "colour": null,
+    "action": null,
+    "message": "Person spotted at main gate, 22:30.",
+    "entity_id": 62
+   },
+   {
+    "id": 63,
+    "frame_id": 125,
+    "ts": "2026-12-01T22:50:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 22:50.",
+    "entity_id": 63
+   },
+   {
+    "id": 64,
+    "frame_id": 165,
+    "ts": "2026-12-01T22:50:20",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 22:50.",
+    "entity_id": 63
+   },
+   {
+    "id": 65,
+    "frame_id": 175,
+    "ts": "2026-12-01T23:05:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 23:05.",
+    "entity_id": 64
+   },
+   {
+    "id": 66,
+    "frame_id": 178,
+    "ts": "2026-12-01T23:05:02",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 23:05.",
+    "entity_id": 65
+   },
+   {
+    "id": 67,
+    "frame_id": 212,
+    "ts": "2026-12-01T23:20:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue truck spotted at driveway, 23:20.",
+    "entity_id": 66
+   },
+   {
+    "id": 68,
+    "frame_id": 212,
+    "ts": "2026-12-01T23:20:00",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 23:20.",
+    "entity_id": 67
+   },
+   {
+    "id": 69,
+    "frame_id": 252,
+    "ts": "2026-12-01T23:20:20",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue truck spotted at driveway, 23:20.",
+    "entity_id": 66
+   },
+   {
+    "id": 70,
+    "frame_id": 252,
+    "ts": "2026-12-01T23:20:20",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 23:20.",
+    "entity_id": 67
+   },
+   {
+    "id": 71,
+    "frame_id": 265,
+    "ts": "2026-12-01T23:35:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 23:35.",
+    "entity_id": 68
+   },
+   {
+    "id": 72,
+    "frame_id": 303,
+    "ts": "2026-12-01T23:35:19",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "black",
+    "action": null,
+    "message": "Black car spotted at driveway, 23:35.",
+    "entity_id": 69
+   },
+   {
+    "id": 73,
+    "frame_id": 305,
+    "ts": "2026-12-01T23:35:20",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "black",
+    "action": null,
+    "message": "Black truck spotted at driveway, 23:35.",
+    "entity_id": 68
+   },
+   {
+    "id": 74,
+    "frame_id": 323,
+    "ts": "2026-12-01T23:50:00",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue truck spotted at driveway, 23:50.",
+    "entity_id": 70
+   },
+   {
+    "id": 75,
+    "frame_id": 357,
+    "ts": "2026-12-01T23:50:17",
+    "zone": "driveway",
+    "object_type": "car",
+    "colour": "grey",
+    "action": null,
+    "message": "Grey car spotted at driveway, 23:50.",
+    "entity_id": 71
+   },
+   {
+    "id": 76,
+    "frame_id": 363,
+    "ts": "2026-12-01T23:50:20",
+    "zone": "driveway",
+    "object_type": "truck",
+    "colour": "blue",
+    "action": null,
+    "message": "Blue truck spotted at driveway, 23:50.",
+    "entity_id": 70
+   }
+  ],
+  "alerts": [
+   {
+    "id": 1,
+    "rule": "R1",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T22:30:03",
+    "zone": "main_gate",
+    "message": "Person detected at main gate during quiet hours, 22:30.",
+    "playbook": "Hold the drone over the zone and check the live view.",
+    "frame_id": 115,
+    "advice": {
+     "assessment": "A person matching the description from a previous alert is currently walking through the property's main gate into the hallway.",
+     "actions": [
+      "hover_and_observe",
+      "capture_closer_view"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 2,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T22:50:00",
+    "zone": "driveway",
+    "message": "Unknown black truck at driveway during quiet hours, 22:50.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 125,
+    "advice": {
+     "assessment": "A gray pickup truck with an orange cargo rack is currently parked on the driveway in daylight, which contradicts the alert about a black truck appearing during quiet hours at 22:50; the history log also references this same vehicle from that time. This matters because the sensor data and historical record do not match the alert's description of an unknown black truck.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 3,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:05:00",
+    "zone": "driveway",
+    "message": "Unknown black truck at driveway during quiet hours, 23:05.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 175,
+    "advice": {
+     "assessment": "A gray truck with an orange cargo rack is currently parked on the driveway, which contradicts the alert about a black truck that was previously detected there; this matters because the current vehicle does not match the description of the suspicious object that triggered the rule.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 4,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:05:02",
+    "zone": "driveway",
+    "message": "Unknown black truck at driveway during quiet hours, 23:05.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 178,
+    "advice": {
+     "assessment": "A gray truck with an orange cargo rack is currently parked on the driveway, which contradicts the alert about an unknown black truck from earlier.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 5,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:20:00",
+    "zone": "driveway",
+    "message": "Unknown blue truck at driveway during quiet hours, 23:20.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 212,
+    "advice": {
+     "assessment": "A dark-colored truck with an orange roof rack is currently parked on the driveway, matching a recent alert for an unknown vehicle during quiet hours.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 6,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:20:00",
+    "zone": "driveway",
+    "message": "Unknown grey car at driveway during quiet hours, 23:20.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 212,
+    "advice": {
+     "assessment": "A grey car is currently parked on the driveway of a property that has previously seen multiple alerts for unknown vehicles during quiet hours.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 7,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:35:00",
+    "zone": "driveway",
+    "message": "Unknown black truck at driveway during quiet hours, 23:35.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 265,
+    "advice": {
+     "assessment": "A previously unrecorded black truck with an orange lattice roof is currently parked on the property's driveway during quiet hours, following two other unknown vehicles detected in the last 15 minutes. This matters because multiple distinct vehicles have been present at this location recently without prior authorization.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 8,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:35:19",
+    "zone": "driveway",
+    "message": "Unknown black car at driveway during quiet hours, 23:35.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 303,
+    "advice": {
+     "assessment": "A previously unregistered dark vehicle with an orange ladder rack is currently parked on the property's driveway during quiet hours, matching a recent alert for an unknown truck at the same location.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 9,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:50:00",
+    "zone": "driveway",
+    "message": "Unknown blue truck at driveway during quiet hours, 23:50.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 323,
+    "advice": {
+     "assessment": "A gray truck with an orange cargo rack is currently parked on the driveway, which matches the alert for an unknown blue truck; this matters because multiple unidentified vehicles have been detected in the last 15 minutes during quiet hours.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   },
+   {
+    "id": 10,
+    "rule": "R3",
+    "severity": "MEDIUM",
+    "ts": "2026-12-01T23:50:17",
+    "zone": "driveway",
+    "message": "Unknown grey car at driveway during quiet hours, 23:50.",
+    "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+    "frame_id": 357,
+    "advice": {
+     "assessment": "A grey truck is currently parked on the driveway during daylight conditions, which contradicts the alert's claim of 'quiet hours' and a 'grey car'. This matters because multiple different vehicles have been flagged at this location within minutes, indicating potential unauthorized access or surveillance activity.",
+     "actions": [
+      "capture_closer_view",
+      "notify_owner"
+     ],
+     "source": "agent",
+     "adjustments": []
+    }
+   }
+  ],
+  "entities": [
+   {
+    "id": 1,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 2,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 3,
+    "object_type": "car",
+    "colour": "blue",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 4,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 5,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 6,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 7,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 8,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 9,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 10,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 11,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 12,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 13,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 14,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 15,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 16,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 17,
+    "object_type": "truck",
+    "colour": "grey",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 18,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:00",
+    "last_seen": "2026-12-01T08:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 19,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:01",
+    "last_seen": "2026-12-01T08:05:01",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 20,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:02",
+    "last_seen": "2026-12-01T08:05:02",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 21,
+    "object_type": "person",
+    "colour": null,
+    "first_seen": "2026-12-01T08:05:03",
+    "last_seen": "2026-12-01T08:05:03",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 22,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:03",
+    "last_seen": "2026-12-01T08:05:03",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 23,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:06",
+    "last_seen": "2026-12-01T08:05:06",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 24,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T08:05:08",
+    "last_seen": "2026-12-01T08:05:08",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 25,
+    "object_type": "car",
+    "colour": "blue",
+    "first_seen": "2026-12-01T08:20:00",
+    "last_seen": "2026-12-01T08:20:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 26,
+    "object_type": "truck",
+    "colour": "red",
+    "first_seen": "2026-12-01T08:20:00",
+    "last_seen": "2026-12-01T08:20:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 27,
+    "object_type": "person",
+    "colour": null,
+    "first_seen": "2026-12-01T08:20:08",
+    "last_seen": "2026-12-01T08:20:08",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 28,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 29,
+    "object_type": "car",
+    "colour": "red",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 30,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 31,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 32,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 33,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 34,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 35,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 36,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 37,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 38,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 39,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 40,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 41,
+    "object_type": "car",
+    "colour": "blue",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 42,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 43,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 44,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 45,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T12:00:00",
+    "last_seen": "2026-12-01T12:00:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 46,
+    "object_type": "car",
+    "colour": "blue",
+    "first_seen": "2026-12-01T12:00:01",
+    "last_seen": "2026-12-01T12:00:01",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 47,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 48,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 49,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 50,
+    "object_type": "car",
+    "colour": "red",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 51,
+    "object_type": "car",
+    "colour": "red",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 52,
+    "object_type": "person",
+    "colour": null,
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 53,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 54,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 55,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 56,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 57,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 58,
+    "object_type": "car",
+    "colour": "silver",
+    "first_seen": "2026-12-01T17:30:00",
+    "last_seen": "2026-12-01T17:30:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 59,
+    "object_type": "car",
+    "colour": "blue",
+    "first_seen": "2026-12-01T17:45:00",
+    "last_seen": "2026-12-01T17:45:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 60,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T17:45:00",
+    "last_seen": "2026-12-01T17:45:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 61,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T17:45:00",
+    "last_seen": "2026-12-01T17:45:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 62,
+    "object_type": "person",
+    "colour": null,
+    "first_seen": "2026-12-01T22:30:03",
+    "last_seen": "2026-12-01T22:30:03",
+    "last_zone": "main_gate"
+   },
+   {
+    "id": 63,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T22:50:00",
+    "last_seen": "2026-12-01T22:50:20",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 64,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T23:05:00",
+    "last_seen": "2026-12-01T23:05:00",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 65,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T23:05:02",
+    "last_seen": "2026-12-01T23:05:02",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 66,
+    "object_type": "truck",
+    "colour": "blue",
+    "first_seen": "2026-12-01T23:20:00",
+    "last_seen": "2026-12-01T23:20:20",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 67,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T23:20:00",
+    "last_seen": "2026-12-01T23:20:20",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 68,
+    "object_type": "truck",
+    "colour": "black",
+    "first_seen": "2026-12-01T23:35:00",
+    "last_seen": "2026-12-01T23:35:20",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 69,
+    "object_type": "car",
+    "colour": "black",
+    "first_seen": "2026-12-01T23:35:19",
+    "last_seen": "2026-12-01T23:35:19",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 70,
+    "object_type": "truck",
+    "colour": "blue",
+    "first_seen": "2026-12-01T23:50:00",
+    "last_seen": "2026-12-01T23:50:20",
+    "last_zone": "driveway"
+   },
+   {
+    "id": 71,
+    "object_type": "car",
+    "colour": "grey",
+    "first_seen": "2026-12-01T23:50:17",
+    "last_seen": "2026-12-01T23:50:17",
+    "last_zone": "driveway"
+   }
+  ],
+  "summary": {
+   "headline": "At 22:30 a person was detected; unknown black trucks appeared at 22:50, 23:05, and 23:35; blue and grey vehicles were spotted at 23:20 and 23:50.",
+   "sections": [
+    {
+     "title": "morning",
+     "text": "At 08:05, vehicles E1 through E24 appeared; at 08:20, vehicles E25 and E26 arrived."
+    },
+    {
+     "title": "afternoon",
+     "text": "At 12:00, thirteen vehicles appeared; at 17:30, ten vehicles and one person were detected; at 17:45, three vehicles were seen."
+    },
+    {
+     "title": "evening",
+     "text": "At 22:30 a person was detected; unknown black trucks appeared at 22:50, 23:05, and 23:35; blue and grey vehicles were spotted at 23:20 and 23:50."
+    }
+   ]
+  }
+ },
+ "scenarios": [
+  {
+   "name": "daily_patrol",
+   "frames": [
+    {
+     "id": 1,
+     "frame_no": 1,
+     "ts": "2026-11-30T23:58:00",
+     "description": "Main gate closed, no activity",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 2,
+     "frame_no": 2,
+     "ts": "2026-11-30T23:59:00",
+     "description": "Person standing at main gate",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 3,
+     "frame_no": 3,
+     "ts": "2026-12-01T00:01:00",
+     "description": "Person loitering at main gate",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 4,
+     "frame_no": 4,
+     "ts": "2026-12-01T00:05:00",
+     "description": "Empty driveway, no vehicles",
+     "zone": "driveway",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 5,
+     "frame_no": 5,
+     "ts": "2026-12-01T02:10:00",
+     "description": "White van parked on the driveway",
+     "zone": "driveway",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 6,
+     "frame_no": 6,
+     "ts": "2026-12-01T07:30:00",
+     "description": "Silver Toyota Camry parked in the garage",
+     "zone": "garage",
+     "battery_pct": 90.0,
+     "altitude_m": 25.0
+    },
+    {
+     "id": 7,
+     "frame_no": 7,
+     "ts": "2026-12-01T08:15:00",
+     "description": "Blue Ford F150 entering through the main gate",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 8,
+     "frame_no": 8,
+     "ts": "2026-12-01T09:00:00",
+     "description": "Gardener walking in the backyard",
+     "zone": "backyard",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 9,
+     "frame_no": 9,
+     "ts": "2026-12-01T12:00:00",
+     "description": "Blue Ford F150 at garage",
+     "zone": "garage",
+     "battery_pct": 90.0,
+     "altitude_m": 25.0
+    },
+    {
+     "id": 10,
+     "frame_no": 10,
+     "ts": "2026-12-01T12:30:00",
+     "description": "Red sedan and a courier walking on the driveway",
+     "zone": "driveway",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 11,
+     "frame_no": 11,
+     "ts": "2026-12-01T13:05:00",
+     "description": "Blue Ford F150 leaving through the main gate",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 12,
+     "frame_no": 12,
+     "ts": "2026-12-01T17:40:00",
+     "description": "Blue Ford F150 entering through the main gate",
+     "zone": "main_gate",
+     "battery_pct": 90.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 13,
+     "frame_no": 13,
+     "ts": "2026-12-01T22:30:00",
+     "description": "Person climbing the perimeter fence",
+     "zone": "perimeter_fence",
+     "battery_pct": 90.0,
+     "altitude_m": 35.0
+    }
+   ],
+   "events": [
+    {
+     "id": 1,
+     "frame_id": 2,
+     "ts": "2026-11-30T23:59:00",
+     "zone": "main_gate",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "standing",
+     "message": "Person standing at main gate, 23:59.",
+     "entity_id": 1
+    },
+    {
+     "id": 2,
+     "frame_id": 3,
+     "ts": "2026-12-01T00:01:00",
+     "zone": "main_gate",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "loitering",
+     "message": "Person loitering at main gate, 00:01.",
+     "entity_id": 1
+    },
+    {
+     "id": 3,
+     "frame_id": 5,
+     "ts": "2026-12-01T02:10:00",
+     "zone": "driveway",
+     "object_type": "van",
+     "colour": "white",
+     "make_model": null,
+     "action": "parked",
+     "message": "White van parked at driveway, 02:10.",
+     "entity_id": 2
+    },
+    {
+     "id": 4,
+     "frame_id": 6,
+     "ts": "2026-12-01T07:30:00",
+     "zone": "garage",
+     "object_type": "car",
+     "colour": "silver",
+     "make_model": "Toyota Camry",
+     "action": "parked",
+     "message": "Silver Toyota Camry parked at garage, 07:30.",
+     "entity_id": 3
+    },
+    {
+     "id": 5,
+     "frame_id": 7,
+     "ts": "2026-12-01T08:15:00",
+     "zone": "main_gate",
+     "object_type": "truck",
+     "colour": "blue",
+     "make_model": "Ford F150",
+     "action": "entering",
+     "message": "Blue Ford F150 entering at main gate, 08:15.",
+     "entity_id": 4
+    },
+    {
+     "id": 6,
+     "frame_id": 8,
+     "ts": "2026-12-01T09:00:00",
+     "zone": "backyard",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "walking",
+     "message": "Person walking at backyard, 09:00.",
+     "entity_id": 5
+    },
+    {
+     "id": 7,
+     "frame_id": 9,
+     "ts": "2026-12-01T12:00:00",
+     "zone": "garage",
+     "object_type": "truck",
+     "colour": "blue",
+     "make_model": "Ford F150",
+     "action": null,
+     "message": "Blue Ford F150 spotted at garage, 12:00.",
+     "entity_id": 4
+    },
+    {
+     "id": 8,
+     "frame_id": 10,
+     "ts": "2026-12-01T12:30:00",
+     "zone": "driveway",
+     "object_type": "car",
+     "colour": "red",
+     "make_model": null,
+     "action": null,
+     "message": "Red car spotted at driveway, 12:30.",
+     "entity_id": 6
+    },
+    {
+     "id": 9,
+     "frame_id": 10,
+     "ts": "2026-12-01T12:30:00",
+     "zone": "driveway",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "walking",
+     "message": "Person walking at driveway, 12:30.",
+     "entity_id": 7
+    },
+    {
+     "id": 10,
+     "frame_id": 11,
+     "ts": "2026-12-01T13:05:00",
+     "zone": "main_gate",
+     "object_type": "truck",
+     "colour": "blue",
+     "make_model": "Ford F150",
+     "action": "leaving",
+     "message": "Blue Ford F150 leaving at main gate, 13:05.",
+     "entity_id": 4
+    },
+    {
+     "id": 11,
+     "frame_id": 12,
+     "ts": "2026-12-01T17:40:00",
+     "zone": "main_gate",
+     "object_type": "truck",
+     "colour": "blue",
+     "make_model": "Ford F150",
+     "action": "entering",
+     "message": "Blue Ford F150 entering at main gate, 17:40.",
+     "entity_id": 4
+    },
+    {
+     "id": 12,
+     "frame_id": 13,
+     "ts": "2026-12-01T22:30:00",
+     "zone": "perimeter_fence",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "climbing",
+     "message": "Person climbing at perimeter fence, 22:30.",
+     "entity_id": 8
+    }
+   ],
+   "alerts": [
+    {
+     "id": 1,
+     "rule": "R1",
+     "severity": "MEDIUM",
+     "ts": "2026-11-30T23:59:00",
+     "zone": "main_gate",
+     "message": "Person detected at main gate during quiet hours, 23:59.",
+     "playbook": "Hold the drone over the zone and check the live view.",
+     "frame_id": 2,
+     "advice": {
+      "assessment": "A person is currently standing at the main gate during quiet hours, which matches the alert criteria for potential unauthorized presence.",
+      "actions": [
+       "hover_and_observe",
+       "capture_closer_view"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 2,
+     "rule": "R2",
+     "severity": "HIGH",
+     "ts": "2026-12-01T00:01:00",
+     "zone": "main_gate",
+     "message": "Person loitering at main gate, 00:01.",
+     "playbook": "Keep tracking the person, switch on lights and notify the owner now.",
+     "frame_id": 3,
+     "advice": {
+      "assessment": "A person is currently loitering at the main gate, having been detected there again just two minutes after a previous alert.",
+      "actions": [
+       "notify_owner",
+       "switch_on_spotlight",
+       "hover_and_observe"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 3,
+     "rule": "R3",
+     "severity": "MEDIUM",
+     "ts": "2026-12-01T02:10:00",
+     "zone": "driveway",
+     "message": "Unknown white van at driveway during quiet hours, 02:10.",
+     "playbook": "Capture a closer view of the vehicle and ask the owner to confirm it.",
+     "frame_id": 5,
+     "advice": {
+      "assessment": "A previously unknown white van is currently parked on the driveway at 02:10 during quiet hours, which matches the alert criteria for Rule R3.",
+      "actions": [
+       "capture_closer_view",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 4,
+     "rule": "R4",
+     "severity": "INFO",
+     "ts": "2026-12-01T17:40:00",
+     "zone": "main_gate",
+     "message": "Blue Ford F150 entered twice today, 17:40.",
+     "playbook": "Add to the daily report; ask the owner whether the vehicle is expected.",
+     "frame_id": 12,
+     "advice": {
+      "assessment": "A blue Ford F150 entered the property twice today, with the most recent entry occurring at 17:40 after a previous exit at 13:05. This matters because the vehicle is not in the owner's known list and its repeated presence requires verification.",
+      "actions": [
+       "notify_owner",
+       "capture_closer_view",
+       "log_only"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "added log_only: required by this rule"
+      ]
+     }
+    },
+    {
+     "id": 5,
+     "rule": "R1",
+     "severity": "MEDIUM",
+     "ts": "2026-12-01T22:30:00",
+     "zone": "perimeter_fence",
+     "message": "Person detected at perimeter fence during quiet hours, 22:30.",
+     "playbook": "Hold the drone over the zone and check the live view.",
+     "frame_id": 13,
+     "advice": {
+      "assessment": "A person is currently climbing the perimeter fence at 22:30, which constitutes a direct breach of the property's security boundary.",
+      "actions": [
+       "capture_closer_view",
+       "switch_on_spotlight",
+       "notify_owner",
+       "hover_and_observe"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "added hover_and_observe: required by this rule"
+      ]
+     }
+    }
+   ],
+   "entities": [
+    {
+     "id": 1,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-11-30T23:59:00",
+     "last_seen": "2026-12-01T00:01:00",
+     "last_zone": "main_gate",
+     "on_property": 1
+    },
+    {
+     "id": 2,
+     "object_type": "van",
+     "colour": "white",
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-01T02:10:00",
+     "last_seen": "2026-12-01T02:10:00",
+     "last_zone": "driveway",
+     "on_property": 1
+    },
+    {
+     "id": 3,
+     "object_type": "car",
+     "colour": "silver",
+     "make_model": "Toyota Camry",
+     "known_as": "Resident car",
+     "first_seen": "2026-12-01T07:30:00",
+     "last_seen": "2026-12-01T07:30:00",
+     "last_zone": "garage",
+     "on_property": 1
+    },
+    {
+     "id": 4,
+     "object_type": "truck",
+     "colour": "blue",
+     "make_model": "Ford F150",
+     "known_as": null,
+     "first_seen": "2026-12-01T08:15:00",
+     "last_seen": "2026-12-01T17:40:00",
+     "last_zone": "main_gate",
+     "on_property": 1
+    },
+    {
+     "id": 5,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-01T09:00:00",
+     "last_seen": "2026-12-01T09:00:00",
+     "last_zone": "backyard",
+     "on_property": 1
+    },
+    {
+     "id": 6,
+     "object_type": "car",
+     "colour": "red",
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-01T12:30:00",
+     "last_seen": "2026-12-01T12:30:00",
+     "last_zone": "driveway",
+     "on_property": 1
+    },
+    {
+     "id": 7,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-01T12:30:00",
+     "last_seen": "2026-12-01T12:30:00",
+     "last_zone": "driveway",
+     "on_property": 1
+    },
+    {
+     "id": 8,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-01T22:30:00",
+     "last_seen": "2026-12-01T22:30:00",
+     "last_zone": "perimeter_fence",
+     "on_property": 1
+    }
+   ],
+   "summaries": [
+    {
+     "day": "2026-11-30",
+     "headline": "At 23:59 on 2026-11-30, a medium alert recorded one person at the main gate; no notable vehicles were observed.",
+     "sections": [
+      {
+       "title": "evening",
+       "text": "At 23:59 on 2026-11-30, a medium alert recorded one person at the main gate; no notable vehicles were observed."
+      }
+     ]
+    },
+    {
+     "day": "2026-12-01",
+     "headline": "At 00:01 a person loitered; at 02:10 an unknown white van appeared; at 07:30 the silver Toyota Camry arrived; at 08:15 the blue Ford F150 appeared; at 12:30 a red car and person were seen; at 17:40 the blue Ford F150 entered; at 22:30 a person was detected.",
+     "sections": [
+      {
+       "title": "night",
+       "text": "At 00:01 a person loitered; at 02:10 an unknown white van appeared."
+      },
+      {
+       "title": "morning",
+       "text": "At 07:30 the silver Toyota Camry arrived; at 08:15 the blue Ford F150 appeared; at 09:00 a person was observed; no alerts occurred."
+      },
+      {
+       "title": "afternoon",
+       "text": "Blue Ford F150 entered at 17:40; red car and person seen at 12:30."
+      },
+      {
+       "title": "evening",
+       "text": "At 22:30 on 2026-12-01, a medium alert recorded one person at the perimeter fence; no notable vehicles were observed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "emergency",
+   "frames": [
+    {
+     "id": 1,
+     "frame_no": 1,
+     "ts": "2026-12-02T01:00:00",
+     "description": "Person climbing into the backyard",
+     "zone": "backyard",
+     "battery_pct": 22.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 2,
+     "frame_no": 2,
+     "ts": "2026-12-02T01:01:00",
+     "description": "Person loitering in the backyard",
+     "zone": "backyard",
+     "battery_pct": 9.0,
+     "altitude_m": 30.0
+    },
+    {
+     "id": 3,
+     "frame_no": 3,
+     "ts": "2026-12-02T01:02:00",
+     "description": "Smoke rising from the garage",
+     "zone": "garage",
+     "battery_pct": 8.0,
+     "altitude_m": 25.0
+    },
+    {
+     "id": 4,
+     "frame_no": 4,
+     "ts": "2026-12-02T01:03:00",
+     "description": "Fire and smoke at the garage",
+     "zone": "garage",
+     "battery_pct": 7.0,
+     "altitude_m": 25.0
+    },
+    {
+     "id": 5,
+     "frame_no": 5,
+     "ts": "2026-12-02T01:04:00",
+     "description": "No people or vehicles visible",
+     "zone": "perimeter_fence",
+     "battery_pct": 6.0,
+     "altitude_m": 135.0
+    },
+    {
+     "id": 6,
+     "frame_no": 6,
+     "ts": "2026-12-02T01:05:00",
+     "description": "Person running near the main gate",
+     "zone": null,
+     "battery_pct": null,
+     "altitude_m": null
+    }
+   ],
+   "events": [
+    {
+     "id": 1,
+     "frame_id": 1,
+     "ts": "2026-12-02T01:00:00",
+     "zone": "backyard",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "climbing",
+     "message": "Person climbing at backyard, 01:00.",
+     "entity_id": 1
+    },
+    {
+     "id": 2,
+     "frame_id": 2,
+     "ts": "2026-12-02T01:01:00",
+     "zone": "backyard",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "loitering",
+     "message": "Person loitering at backyard, 01:01.",
+     "entity_id": 1
+    },
+    {
+     "id": 3,
+     "frame_id": 3,
+     "ts": "2026-12-02T01:02:00",
+     "zone": "garage",
+     "object_type": "smoke",
+     "colour": null,
+     "make_model": null,
+     "action": null,
+     "message": "Smoke spotted at garage, 01:02.",
+     "entity_id": null
+    },
+    {
+     "id": 4,
+     "frame_id": 4,
+     "ts": "2026-12-02T01:03:00",
+     "zone": "garage",
+     "object_type": "fire",
+     "colour": null,
+     "make_model": null,
+     "action": null,
+     "message": "Fire spotted at garage, 01:03.",
+     "entity_id": null
+    },
+    {
+     "id": 5,
+     "frame_id": 4,
+     "ts": "2026-12-02T01:03:00",
+     "zone": "garage",
+     "object_type": "smoke",
+     "colour": null,
+     "make_model": null,
+     "action": null,
+     "message": "Smoke spotted at garage, 01:03.",
+     "entity_id": null
+    },
+    {
+     "id": 6,
+     "frame_id": 6,
+     "ts": "2026-12-02T01:05:00",
+     "zone": "main_gate",
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "action": "running",
+     "message": "Person running at main gate, 01:05.",
+     "entity_id": 2
+    }
+   ],
+   "alerts": [
+    {
+     "id": 2,
+     "rule": "R5-battery",
+     "severity": "HIGH",
+     "ts": "2026-12-02T01:00:00",
+     "zone": "backyard",
+     "message": "Drone battery low (22%), 01:00.",
+     "playbook": "Finish the current observation and return to the dock.",
+     "frame_id": 1,
+     "advice": {
+      "assessment": "A person is currently climbing into the backyard while the drone's battery is critically low at 22%, triggering a high-priority alert.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 1,
+     "rule": "R1",
+     "severity": "MEDIUM",
+     "ts": "2026-12-02T01:00:00",
+     "zone": "backyard",
+     "message": "Person detected at backyard during quiet hours, 01:00.",
+     "playbook": "Hold the drone over the zone and check the live view.",
+     "frame_id": 1,
+     "advice": {
+      "assessment": "A person is detected climbing into the property's backyard during quiet hours, which matters because unauthorized entry poses a security risk to the owner.",
+      "actions": [
+       "hover_and_observe",
+       "capture_closer_view"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 4,
+     "rule": "R5-battery-critical",
+     "severity": "CRITICAL",
+     "ts": "2026-12-02T01:01:00",
+     "zone": "backyard",
+     "message": "Drone battery critical (9%), 01:01.",
+     "playbook": "Return to the dock immediately and warn the owner that coverage will pause.",
+     "frame_id": 2,
+     "advice": {
+      "assessment": "The drone's battery is critically low at 9%, and a person is currently loitering in the backyard.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 3,
+     "rule": "R2",
+     "severity": "HIGH",
+     "ts": "2026-12-02T01:01:00",
+     "zone": "backyard",
+     "message": "Person loitering at backyard, 01:01.",
+     "playbook": "Keep tracking the person, switch on lights and notify the owner now.",
+     "frame_id": 2,
+     "advice": {
+      "assessment": "A person is currently loitering in the backyard after previously being observed climbing there, and the drone's battery is critically low.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "removed hover_and_observe: battery critical",
+       "added return_to_dock: battery critical"
+      ]
+     }
+    },
+    {
+     "id": 5,
+     "rule": "R6",
+     "severity": "CRITICAL",
+     "ts": "2026-12-02T01:02:00",
+     "zone": "garage",
+     "message": "Smoke reported at garage, 01:02.",
+     "playbook": "Alert the owner and emergency services, and keep a safe distance.",
+     "frame_id": 3,
+     "advice": {
+      "assessment": "Smoke is currently rising from the garage while the drone's battery is critically low at 8%, and there are prior alerts of loitering in the backyard.",
+      "actions": [
+       "return_to_dock",
+       "contact_emergency_services",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "added return_to_dock: battery critical"
+      ]
+     }
+    },
+    {
+     "id": 6,
+     "rule": "R6",
+     "severity": "CRITICAL",
+     "ts": "2026-12-02T01:03:00",
+     "zone": "garage",
+     "message": "Fire reported at garage, 01:03.",
+     "playbook": "Alert the owner and emergency services, and keep a safe distance.",
+     "frame_id": 4,
+     "advice": {
+      "assessment": "A fire and smoke are currently present in the garage, which poses an immediate safety risk requiring professional intervention.",
+      "actions": [
+       "return_to_dock",
+       "contact_emergency_services",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "added return_to_dock: battery critical"
+      ]
+     }
+    },
+    {
+     "id": 7,
+     "rule": "R5-altitude",
+     "severity": "HIGH",
+     "ts": "2026-12-02T01:04:00",
+     "zone": "perimeter_fence",
+     "message": "Drone altitude out of range (135 m), 01:04.",
+     "playbook": "Bring the drone back inside the permitted altitude range.",
+     "frame_id": 5,
+     "advice": {
+      "assessment": "The drone is critically low on battery while flying above the permitted altitude near a garage where smoke and fire have been reported; this matters because the drone may crash or fail to return before its power depletes completely.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 8,
+     "rule": "R5-geofence",
+     "severity": "HIGH",
+     "ts": "2026-12-02T01:04:00",
+     "zone": "perimeter_fence",
+     "message": "Drone outside geofence (223 m from dock), 01:04.",
+     "playbook": "Return inside the property geofence.",
+     "frame_id": 5,
+     "advice": {
+      "assessment": "The drone is outside the property geofence with critically low battery while multiple alerts indicate a fire and smoke at the garage alongside unexplained loitering.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "removed correct_flight_path: battery critical",
+       "added return_to_dock: battery critical"
+      ]
+     }
+    },
+    {
+     "id": 10,
+     "rule": "R5-telemetry",
+     "severity": "HIGH",
+     "ts": "2026-12-02T01:05:00",
+     "zone": null,
+     "message": "No current drone telemetry for frame 6, 01:05.",
+     "playbook": "Check the drone link; treat drone position as unknown until telemetry returns.",
+     "frame_id": 6,
+     "advice": {
+      "assessment": "The drone has lost telemetry and is critically low on battery while outside its geofence, yet sensors still detect a person running near the main gate. This matters because the loss of real-time tracking combined with the drone's inability to return safely creates an unmonitored security gap during active movement.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": []
+     }
+    },
+    {
+     "id": 9,
+     "rule": "R1",
+     "severity": "MEDIUM",
+     "ts": "2026-12-02T01:05:00",
+     "zone": "main_gate",
+     "message": "Person detected at main gate during quiet hours, 01:05.",
+     "playbook": "Hold the drone over the zone and check the live view.",
+     "frame_id": 6,
+     "advice": {
+      "assessment": "A person is running near the main gate while the drone has lost telemetry and is critically low on battery amidst reports of smoke and fire at the garage.",
+      "actions": [
+       "return_to_dock",
+       "notify_owner"
+      ],
+      "source": "agent",
+      "adjustments": [
+       "removed hover_and_observe: battery critical",
+       "added return_to_dock: battery critical"
+      ]
+     }
+    }
+   ],
+   "entities": [
+    {
+     "id": 1,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-02T01:00:00",
+     "last_seen": "2026-12-02T01:01:00",
+     "last_zone": "backyard",
+     "on_property": 1
+    },
+    {
+     "id": 2,
+     "object_type": "person",
+     "colour": null,
+     "make_model": null,
+     "known_as": null,
+     "first_seen": "2026-12-02T01:05:00",
+     "last_seen": "2026-12-02T01:05:00",
+     "last_zone": "main_gate",
+     "on_property": 1
+    }
+   ],
+   "summaries": [
+    {
+     "day": "2026-12-02",
+     "headline": "Critical alerts occurred at 01:01 and 01:03; smoke was seen from 01:02 to 01:03; fire was reported at 01:03; persons were detected at the backyard and main gate.",
+     "sections": [
+      {
+       "title": "night",
+       "text": "Critical alerts occurred at 01:01 and 01:03; smoke was seen from 01:02 to 01:03; fire was reported at 01:03; persons were detected at the backyard and main gate."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "set": "Text scenario: daily patrol (set A)",
+   "passed": 13,
+   "total": 13,
+   "cases": [
+    {
+     "question": "What objects were in the video?",
+     "answer": "The video recorded four vehicles and four people. The objects were a white van (E2), a silver Toyota Camry (E3), a blue Ford F150 (E4), a red car (E6), and four individuals (E1, E5, E7, E8).",
+     "passed": true,
+     "seconds": 2.7,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Show all truck events.",
+     "answer": "Four truck events were recorded on 2026-12-01 involving a single vehicle: a blue Ford F150. The truck entered the main gate at 08:15, was spotted in the garage at 12:00, left the main gate at 13:05, and entered the main gate again at 17:40.",
+     "passed": true,
+     "seconds": 3.0,
+     "tools": [
+      "search_events"
+     ],
+     "cited": []
+    },
+    {
+     "question": "How many times did the blue Ford F150 enter today?",
+     "answer": "The blue Ford F150 entered today 2 times.",
+     "passed": true,
+     "seconds": 2.2,
+     "tools": [
+      "vehicle_visits"
+     ],
+     "cited": []
+    },
+    {
+     "question": "When did it leave?",
+     "answer": "The blue Ford F150 left during its first visit at 13:05. During its second visit, no departure was observed.",
+     "passed": true,
+     "seconds": 2.3,
+     "tools": [
+      "vehicle_visits"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Was anyone loitering? Where and when?",
+     "answer": "Yes, there was loitering at the main gate on 2026-12-01 at 00:01 [F3]. A person was also detected at the main gate during quiet hours on 2026-11-30 at 23:59 [F2], and another person was detected at the perimeter fence during quiet hours on 2026-12-01 at 22:30 [F13].",
+     "passed": true,
+     "seconds": 3.5,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": [
+      3,
+      2,
+      13
+     ]
+    },
+    {
+     "question": "What happened at the garage?",
+     "answer": "At the garage, a silver Toyota Camry visited on 2026-12-01 at 07:30 and a blue Ford F150 was seen at 12:00.",
+     "passed": true,
+     "seconds": 2.2,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Is the silver car there a known vehicle?",
+     "answer": "The silver Toyota Camry is a known vehicle, identified as a resident car.",
+     "passed": true,
+     "seconds": 2.0,
+     "tools": [
+      "vehicle_visits"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Which unknown vehicle showed up during the night?",
+     "answer": "The unknown vehicle that appeared during the night was a white van at the driveway, recorded at 02:10 on 2026-12-01 [F5].",
+     "passed": true,
+     "seconds": 3.3,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": [
+      5
+     ]
+    },
+    {
+     "question": "Was a motorcycle seen?",
+     "answer": "No motorcycle was seen in the records.",
+     "passed": true,
+     "seconds": 1.3,
+     "tools": [
+      "search_events"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Was there any fire?",
+     "answer": "No fire was recorded in the frames.",
+     "passed": true,
+     "seconds": 1.3,
+     "tools": [
+      "search_events"
+     ],
+     "cited": []
+    },
+    {
+     "question": "What was the most serious alert?",
+     "answer": "The most serious alert was a high severity alert for person loitering at the main gate at 00:01 on 2026-12-01 [F3].",
+     "passed": true,
+     "seconds": 3.2,
+     "tools": [
+      "list_alerts",
+      "list_alerts"
+     ],
+     "cited": [
+      3
+     ]
+    },
+    {
+     "question": "Did anything happen at the perimeter fence?",
+     "answer": "At the perimeter fence, a person was seen climbing it at 22:30 on 2026-12-01 [F13].",
+     "passed": true,
+     "seconds": 1.9,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      13
+     ]
+    },
+    {
+     "question": "What did the drone see between 12:00 and 13:30?",
+     "answer": "Between 12:00 and 13:30 on 2026-12-01, the drone recorded a blue Ford F150 at the garage at 12:00 [F9], a red car at the driveway at 12:30 [F10], a person walking at the driveway at 12:30 [F10], and the blue Ford F150 leaving at the main gate at 13:05 [F11].",
+     "passed": true,
+     "seconds": 4.1,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      9,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "set": "Text scenario: daily patrol (set B)",
+   "passed": 8,
+   "total": 9,
+   "cases": [
+    {
+     "question": "Did any vehicle arrive after 17:00?",
+     "answer": "No vehicles arrived after 17:00 on 2026-11-30. Only one person was recorded at 23:59 [F2].",
+     "passed": false,
+     "seconds": 3.2,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": [
+      2
+     ]
+    },
+    {
+     "question": "Who was in the backyard?",
+     "answer": "One person was in the backyard at 09:00 on 2026-12-01 [F8].",
+     "passed": true,
+     "seconds": 1.8,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": [
+      8
+     ]
+    },
+    {
+     "question": "Did that raise an alert?",
+     "answer": "No, that did not raise an alert.",
+     "passed": true,
+     "seconds": 1.5,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": []
+    },
+    {
+     "question": "How many vehicles were seen on 2026-12-01?",
+     "answer": "On 2026-12-01, 4 vehicles were seen.",
+     "passed": true,
+     "seconds": 1.9,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    },
+    {
+     "question": "What happened overnight?",
+     "answer": "Overnight, a white van (E2) was seen at 02:10 on 2026-12-01 [F5], and one person (E1) was present from 23:59 to 00:01 on 2026-11-30 [F2][F3].",
+     "passed": true,
+     "seconds": 3.8,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": [
+      5,
+      2,
+      3
+     ]
+    },
+    {
+     "question": "Was a dog seen on the property?",
+     "answer": "No, a dog was not seen on the property.",
+     "passed": true,
+     "seconds": 1.4,
+     "tools": [
+      "search_events"
+     ],
+     "cited": []
+    },
+    {
+     "question": "When was the red car there?",
+     "answer": "The red car was there on 2026-12-01 at 12:30 [F10].",
+     "passed": true,
+     "seconds": 2.0,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      10
+     ]
+    },
+    {
+     "question": "Did the drone ever run low on battery?",
+     "answer": "No, the drone did not run low on battery. The lowest battery level recorded was 90% at 2026-11-30 23:58 [F1].",
+     "passed": true,
+     "seconds": 1.9,
+     "tools": [
+      "drone_status"
+     ],
+     "cited": [
+      1
+     ]
+    },
+    {
+     "question": "Which frames show the white van?",
+     "answer": "Frame F5 shows the white van.",
+     "passed": true,
+     "seconds": 1.6,
+     "tools": [
+      "search_events"
+     ],
+     "cited": []
+    }
+   ]
+  },
+  {
+   "set": "Text scenario: emergency",
+   "passed": 8,
+   "total": 8,
+   "cases": [
+    {
+     "question": "Was there a fire?",
+     "answer": "Yes, a fire was recorded on 2026-12-02 at 01:03 in the garage [F4].",
+     "passed": true,
+     "seconds": 2.1,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      4
+     ]
+    },
+    {
+     "question": "How low did the drone battery get?",
+     "answer": "The drone battery reached its lowest level at 6% on 2026-12-02 at 01:04 [F5].",
+     "passed": true,
+     "seconds": 1.8,
+     "tools": [
+      "drone_status"
+     ],
+     "cited": [
+      5
+     ]
+    },
+    {
+     "question": "Did the drone lose telemetry at any point?",
+     "answer": "Yes, the drone lost telemetry at 2026-12-02 01:05 [F6].",
+     "passed": true,
+     "seconds": 1.6,
+     "tools": [
+      "drone_status"
+     ],
+     "cited": [
+      6
+     ]
+    },
+    {
+     "question": "Which critical alerts were raised?",
+     "answer": "The critical alerts raised were:\n- Drone battery critical (9%) at 01:01 [F2]\n- Smoke reported at garage at 01:02 [F3]\n- Fire reported at garage at 01:03 [F4]",
+     "passed": true,
+     "seconds": 2.5,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "question": "Did the drone leave the geofence?",
+     "answer": "Yes, the drone left the geofence at 2026-12-02 01:04 [F5].",
+     "passed": true,
+     "seconds": 1.7,
+     "tools": [
+      "drone_status"
+     ],
+     "cited": [
+      5
+     ]
+    },
+    {
+     "question": "What happened in the backyard?",
+     "answer": "In the backyard, one person was seen from 01:00 to 01:01 on 2026-12-02.",
+     "passed": true,
+     "seconds": 1.9,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Was an alert raised for it?",
+     "answer": "Yes, an alert was raised for the person loitering in the backyard at 01:01 on 2026-12-02.",
+     "passed": true,
+     "seconds": 2.1,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Was any vehicle seen?",
+     "answer": "No vehicles were recorded. The drone captured two people and hazards (fire and smoke) on 2026-12-02, but no trucks, cars, vans, or other vehicles.",
+     "passed": true,
+     "seconds": 1.8,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    }
+   ]
+  },
+  {
+   "set": "Real video",
+   "passed": 7,
+   "total": 10,
+   "cases": [
+    {
+     "question": "Was anyone at the main gate during the night, and when?",
+     "answer": "Yes, a person was spotted at the main gate during the night at 22:30 [F115].",
+     "passed": true,
+     "seconds": 4.4,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      115
+     ]
+    },
+    {
+     "question": "Is there a frame showing a person in a red jacket?",
+     "answer": "Yes, there is one frame showing a person in a red jacket. Frame [F60] from 2026-12-01 at 17:30:00 shows a person in a red jacket walking near parked cars on the driveway.",
+     "passed": true,
+     "seconds": 2.6,
+     "tools": [
+      "search_captions"
+     ],
+     "cited": [
+      60
+     ]
+    },
+    {
+     "question": "Did anyone step out of a car? When?",
+     "answer": "No, the records do not show anyone stepping out of a car. The frames that mention a person and a car are [F6], [F34], [F59], [F81], [F90], [F100], [F114], and [F189], but none describe the action of someone exiting a vehicle.",
+     "passed": false,
+     "seconds": 5.8,
+     "tools": [
+      "search_events",
+      "search_captions",
+      "search_captions",
+      "search_captions"
+     ],
+     "cited": [
+      6,
+      34,
+      59,
+      81,
+      90,
+      100,
+      114,
+      189
+     ]
+    },
+    {
+     "question": "Was there a red pickup truck, and when?",
+     "answer": "Yes, there was a red pickup truck on 2026-12-01 at 08:20 [F20].",
+     "passed": true,
+     "seconds": 2.2,
+     "tools": [
+      "search_events"
+     ],
+     "cited": [
+      20
+     ]
+    },
+    {
+     "question": "Was a white pickup truck seen, and when?",
+     "answer": "A white pickup truck was seen at 17:30 on 2026-12-01 [F60].",
+     "passed": true,
+     "seconds": 3.0,
+     "tools": [
+      "search_events",
+      "search_captions"
+     ],
+     "cited": [
+      60
+     ]
+    },
+    {
+     "question": "Was there a person on the driveway in the evening?",
+     "answer": "There was no person on the driveway in the evening, from 18:00 to 23:59 on 2026-12-01.",
+     "passed": false,
+     "seconds": 8.0,
+     "tools": [
+      "search_events",
+      "search_events",
+      "search_events"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Show me a frame with a truck that has an orange roof rack.",
+     "answer": "Frame [F155] from 2026-12-01 at 22:50:15 shows a gray off-road truck with an orange roof rack parked on the driveway. Frames [F165], [F212], [F242], and [F252] also show trucks with orange roof racks in similar settings.",
+     "passed": true,
+     "seconds": 5.5,
+     "tools": [
+      "search_by_appearance",
+      "search_captions"
+     ],
+     "cited": [
+      155,
+      165,
+      212,
+      242,
+      252
+     ]
+    },
+    {
+     "question": "How many different vehicles were on the driveway between 22:30 and 23:59?",
+     "answer": "There were 9 different vehicles on the driveway between 22:30 and 23:59.",
+     "passed": false,
+     "seconds": 3.2,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": []
+    },
+    {
+     "question": "Was there an unknown vehicle on the driveway at night?",
+     "answer": "Yes, there were unknown vehicles on the driveway at night. An unknown black truck was seen at 22:50 and again at 23:05 and 23:35. An unknown blue truck was seen at 23:20 and 23:50. An unknown grey car was seen at 23:20 and 23:50. An unknown black car was seen at 23:35.",
+     "passed": true,
+     "seconds": 3.9,
+     "tools": [
+      "list_alerts"
+     ],
+     "cited": []
+    },
+    {
+     "question": "What was seen at the main gate?",
+     "answer": "At the main gate, one person was seen at 22:30 [F115].",
+     "passed": true,
+     "seconds": 1.8,
+     "tools": [
+      "objects_overview"
+     ],
+     "cited": [
+      115
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": {
+  "scale": [
+   {
+    "frames": 1000,
+    "ingest_seconds": 6.7,
+    "frames_per_second": 149.4,
+    "video_hours_covered": 1.4,
+    "events": 1014,
+    "alerts": 34,
+    "database_mb": 4.6,
+    "bytes_per_frame": 4596,
+    "storing_vectors_seconds": 0.1,
+    "queries": {
+     "events_by_object_and_zone": {
+      "median_ms": 0.76,
+      "worst_ms": 0.94,
+      "result_size": 93
+     },
+     "events_by_day_and_hour": {
+      "median_ms": 2.83,
+      "worst_ms": 17.03,
+      "result_size": 500
+     },
+     "events_by_caption_words": {
+      "median_ms": 0.99,
+      "worst_ms": 2.43,
+      "result_size": 82
+     },
+     "agent_search_events_tool": {
+      "median_ms": 2.96,
+      "worst_ms": 4.6,
+      "result_size": 189
+     },
+     "agent_objects_overview_tool": {
+      "median_ms": 3.03,
+      "worst_ms": 3.13,
+      "result_size": 17
+     },
+     "agent_alerts_tool": {
+      "median_ms": 0.35,
+      "worst_ms": 0.54,
+      "result_size": 34
+     },
+     "agent_vehicle_visits_tool": {
+      "median_ms": 0.85,
+      "worst_ms": 1.07,
+      "result_size": 4
+     },
+     "agent_drone_status_tool": {
+      "median_ms": 1.87,
+      "worst_ms": 2.1,
+      "result_size": 6
+     },
+     "caption_search": {
+      "median_ms": 0.42,
+      "worst_ms": 0.55,
+      "result_size": 8
+     },
+     "visual_search_each_time": {
+      "median_ms": 1.21,
+      "worst_ms": 8.91,
+      "result_size": 5
+     }
+    }
+   },
+   {
+    "frames": 10000,
+    "ingest_seconds": 64.6,
+    "frames_per_second": 154.7,
+    "video_hours_covered": 13.9,
+    "events": 10093,
+    "alerts": 120,
+    "database_mb": 44.8,
+    "bytes_per_frame": 4480,
+    "storing_vectors_seconds": 0.2,
+    "queries": {
+     "events_by_object_and_zone": {
+      "median_ms": 3.18,
+      "worst_ms": 3.77,
+      "result_size": 500
+     },
+     "events_by_day_and_hour": {
+      "median_ms": 1.74,
+      "worst_ms": 2.01,
+      "result_size": 500
+     },
+     "events_by_caption_words": {
+      "median_ms": 4.73,
+      "worst_ms": 5.94,
+      "result_size": 500
+     },
+     "agent_search_events_tool": {
+      "median_ms": 3.23,
+      "worst_ms": 4.86,
+      "result_size": 501
+     },
+     "agent_objects_overview_tool": {
+      "median_ms": 21.48,
+      "worst_ms": 23.02,
+      "result_size": 35
+     },
+     "agent_alerts_tool": {
+      "median_ms": 0.72,
+      "worst_ms": 0.89,
+      "result_size": 120
+     },
+     "agent_vehicle_visits_tool": {
+      "median_ms": 0.71,
+      "worst_ms": 1.03,
+      "result_size": 4
+     },
+     "agent_drone_status_tool": {
+      "median_ms": 18.82,
+      "worst_ms": 22.79,
+      "result_size": 6
+     },
+     "caption_search": {
+      "median_ms": 1.53,
+      "worst_ms": 2.01,
+      "result_size": 8
+     },
+     "visual_search_each_time": {
+      "median_ms": 1.84,
+      "worst_ms": 91.51,
+      "result_size": 5
+     }
+    }
+   },
+   {
+    "frames": 100000,
+    "ingest_seconds": 701.6,
+    "frames_per_second": 142.5,
+    "video_hours_covered": 138.9,
+    "events": 100087,
+    "alerts": 900,
+    "database_mb": 448.0,
+    "bytes_per_frame": 4480,
+    "storing_vectors_seconds": 2.1,
+    "queries": {
+     "events_by_object_and_zone": {
+      "median_ms": 2.5,
+      "worst_ms": 4.17,
+      "result_size": 500
+     },
+     "events_by_day_and_hour": {
+      "median_ms": 1.99,
+      "worst_ms": 3.09,
+      "result_size": 500
+     },
+     "events_by_caption_words": {
+      "median_ms": 33.01,
+      "worst_ms": 37.46,
+      "result_size": 500
+     },
+     "agent_search_events_tool": {
+      "median_ms": 3.57,
+      "worst_ms": 3.97,
+      "result_size": 501
+     },
+     "agent_objects_overview_tool": {
+      "median_ms": 50.63,
+      "worst_ms": 60.4,
+      "result_size": 55
+     },
+     "agent_alerts_tool": {
+      "median_ms": 0.91,
+      "worst_ms": 1.65,
+      "result_size": 162
+     },
+     "agent_vehicle_visits_tool": {
+      "median_ms": 1.82,
+      "worst_ms": 2.43,
+      "result_size": 4
+     },
+     "agent_drone_status_tool": {
+      "median_ms": 51.43,
+      "worst_ms": 71.23,
+      "result_size": 6
+     },
+     "caption_search": {
+      "median_ms": 32.0,
+      "worst_ms": 50.32,
+      "result_size": 8
+     },
+     "visual_search_each_time": {
+      "median_ms": 12.41,
+      "worst_ms": 1249.1,
+      "result_size": 5
+     }
+    }
+   }
+  ],
+  "scale_visual": [
+   {
+    "frames": 1000,
+    "vector_megabytes_in_memory": 2.0,
+    "first_search_fills_the_cache": {
+     "median_ms": 9.4,
+     "worst_ms": 9.4
+    },
+    "later_searches": {
+     "median_ms": 0.7,
+     "worst_ms": 1.0
+    },
+    "later_search_limited_to_one_day": {
+     "median_ms": 1.7,
+     "worst_ms": 2.1
+    }
+   },
+   {
+    "frames": 10000,
+    "vector_megabytes_in_memory": 20.5,
+    "first_search_fills_the_cache": {
+     "median_ms": 80.8,
+     "worst_ms": 80.8
+    },
+    "later_searches": {
+     "median_ms": 1.6,
+     "worst_ms": 2.0
+    },
+    "later_search_limited_to_one_day": {
+     "median_ms": 6.9,
+     "worst_ms": 7.5
+    }
+   },
+   {
+    "frames": 100000,
+    "vector_megabytes_in_memory": 204.8,
+    "first_search_fills_the_cache": {
+     "median_ms": 863.4,
+     "worst_ms": 863.4
+    },
+    "later_searches": {
+     "median_ms": 8.7,
+     "worst_ms": 9.0
+    },
+    "later_search_limited_to_one_day": {
+     "median_ms": 25.4,
+     "worst_ms": 27.0
+    }
+   }
+  ],
+  "gating": {
+   "gated": {
+    "mode": "gated",
+    "frames": 369,
+    "events": 76,
+    "alerts": 10,
+    "video_seconds": 179,
+    "wall_seconds": 79.4,
+    "seconds_of_video_per_second_of_work": 2.26,
+    "captions": 25,
+    "caption_failures": 0,
+    "caption_seconds": 46.4,
+    "detector_seconds": 13.0,
+    "share_of_frames_captioned": 0.068
+   },
+   "every": {
+    "mode": "every",
+    "frames": 369,
+    "events": 76,
+    "alerts": 10,
+    "video_seconds": 179,
+    "wall_seconds": 637.3,
+    "seconds_of_video_per_second_of_work": 0.28,
+    "captions": 337,
+    "caption_failures": 0,
+    "caption_seconds": 598.4,
+    "detector_seconds": 15.3,
+    "share_of_frames_captioned": 0.913
+   }
+  },
+  "retrieval": {
+   "clip": {
+    "hit_at_1": 0.571,
+    "precision_at_5": 0.59,
+    "average_precision": 0.548
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.643,
+    "precision_at_5": 0.604,
+    "average_precision": 0.61
+   },
+   "gated_text": {
+    "hit_at_1": 0.429,
+    "precision_at_5": 0.355,
+    "average_precision": 0.389
+   },
+   "blip_captions": {
+    "hit_at_1": 0.357,
+    "precision_at_5": 0.393,
+    "average_precision": 0.449
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.571,
+    "precision_at_5": 0.71,
+    "average_precision": 0.673
+   },
+   "share_of_labelled_frames_with_a_caption_when_gated": 0.051
+  },
+  "memory_alerts": {
+   "daily_patrol": {
+    "with_memory": {
+     "alerts": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 1,
+      "R4": 1
+     },
+     "total_alerts": 5,
+     "entities": 8,
+     "visits": 5
+    },
+    "without_memory": {
+     "alerts": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 1
+     },
+     "total_alerts": 4,
+     "entities": 12,
+     "visits": 7
+    }
+   },
+   "emergency": {
+    "with_memory": {
+     "alerts": {
+      "R1": 2,
+      "R2": 1,
+      "R5-altitude": 1,
+      "R5-battery": 1,
+      "R5-battery-critical": 1,
+      "R5-geofence": 1,
+      "R5-telemetry": 1,
+      "R6": 2
+     },
+     "total_alerts": 10,
+     "entities": 2,
+     "visits": 0
+    },
+    "without_memory": {
+     "alerts": {
+      "R1": 2,
+      "R2": 1,
+      "R5-altitude": 1,
+      "R5-battery": 1,
+      "R5-battery-critical": 1,
+      "R5-geofence": 1,
+      "R5-telemetry": 1,
+      "R6": 2
+     },
+     "total_alerts": 10,
+     "entities": 3,
+     "visits": 0
+    }
+   }
+  },
+  "reid": {
+   "pickup_crops": 18,
+   "carpark_vehicle_crops": 261,
+   "same_vehicle_same_clip": {
+    "pairs": 32,
+    "min": 0.83,
+    "p10": 0.87,
+    "median": 0.936,
+    "p90": 0.969,
+    "max": 0.982
+   },
+   "same_vehicle_other_clip": {
+    "pairs": 121,
+    "min": 0.71,
+    "p10": 0.773,
+    "median": 0.828,
+    "p90": 0.906,
+    "max": 0.962
+   },
+   "different_vehicles_same_frame": {
+    "pairs": 937,
+    "min": 0.448,
+    "p10": 0.652,
+    "median": 0.764,
+    "p90": 0.864,
+    "max": 0.984
+   },
+   "different_vehicles_villa_vs_carpark": {
+    "pairs": 4698,
+    "min": 0.468,
+    "p10": 0.583,
+    "median": 0.685,
+    "p90": 0.773,
+    "max": 0.852
+   },
+   "auc_other_clip_vs_all_different": 0.928,
+   "thresholds": [
+    {
+     "threshold": 0.7,
+     "same_vehicle_other_clip_joined": 1.0,
+     "same_vehicle_same_clip_joined": 1.0,
+     "different_vehicles_wrongly_joined": 0.4832
+    },
+    {
+     "threshold": 0.75,
+     "same_vehicle_other_clip_joined": 0.959,
+     "same_vehicle_same_clip_joined": 1.0,
+     "different_vehicles_wrongly_joined": 0.2399
+    },
+    {
+     "threshold": 0.8,
+     "same_vehicle_other_clip_joined": 0.694,
+     "same_vehicle_same_clip_joined": 1.0,
+     "different_vehicles_wrongly_joined": 0.0825
+    },
+    {
+     "threshold": 0.85,
+     "same_vehicle_other_clip_joined": 0.372,
+     "same_vehicle_same_clip_joined": 0.906,
+     "different_vehicles_wrongly_joined": 0.0243
+    },
+    {
+     "threshold": 0.88,
+     "same_vehicle_other_clip_joined": 0.19,
+     "same_vehicle_same_clip_joined": 0.875,
+     "different_vehicles_wrongly_joined": 0.0112
+    },
+    {
+     "threshold": 0.9,
+     "same_vehicle_other_clip_joined": 0.116,
+     "same_vehicle_same_clip_joined": 0.812,
+     "different_vehicles_wrongly_joined": 0.0057
+    },
+    {
+     "threshold": 0.92,
+     "same_vehicle_other_clip_joined": 0.05,
+     "same_vehicle_same_clip_joined": 0.656,
+     "different_vehicles_wrongly_joined": 0.0035
+    },
+    {
+     "threshold": 0.94,
+     "same_vehicle_other_clip_joined": 0.017,
+     "same_vehicle_same_clip_joined": 0.438,
+     "different_vehicles_wrongly_joined": 0.002
+    },
+    {
+     "threshold": 0.96,
+     "same_vehicle_other_clip_joined": 0.008,
+     "same_vehicle_same_clip_joined": 0.219,
+     "different_vehicles_wrongly_joined": 0.0012
+    }
+   ]
+  },
+  "reid_compare": {
+   "baseline": {
+    "events": 76,
+    "alerts": {
+     "R1": 1,
+     "R3": 9
+    },
+    "villa_objects_logged": 9,
+    "carpark_vehicle_objects_logged": 58,
+    "objects_per_clip": {
+     "meva-0805": 24,
+     "meva-0820": 3,
+     "meva-1200": 19,
+     "meva-1730": 12,
+     "meva-1745": 3,
+     "meva-door": 1,
+     "villa-2250": 1,
+     "villa-2305": 2,
+     "villa-2320": 2,
+     "villa-2335": 2,
+     "villa-2350": 2
+    }
+   },
+   "reid_0.80": {
+    "events": 76,
+    "alerts": {
+     "R1": 1,
+     "R3": 3
+    },
+    "villa_objects_logged": 3,
+    "carpark_vehicle_objects_logged": 23,
+    "objects_per_clip": {
+     "meva-0805": 19,
+     "meva-0820": 3,
+     "meva-1200": 19,
+     "meva-1730": 12,
+     "meva-1745": 3,
+     "meva-door": 1,
+     "villa-2250": 1,
+     "villa-2305": 1,
+     "villa-2320": 2,
+     "villa-2335": 2,
+     "villa-2350": 2
+    }
+   },
+   "reid_0.88": {
+    "events": 76,
+    "alerts": {
+     "R1": 1,
+     "R3": 5,
+     "R4": 1
+    },
+    "villa_objects_logged": 5,
+    "carpark_vehicle_objects_logged": 35,
+    "objects_per_clip": {
+     "meva-0805": 21,
+     "meva-0820": 3,
+     "meva-1200": 19,
+     "meva-1730": 12,
+     "meva-1745": 3,
+     "meva-door": 1,
+     "villa-2250": 1,
+     "villa-2305": 1,
+     "villa-2320": 2,
+     "villa-2335": 2,
+     "villa-2350": 2
+    }
+   }
+  },
+  "perception": {
+   "frames": 59,
+   "exact_count_frames": 30,
+   "detector_ms_per_frame": 50.3,
+   "vlm_structured_seconds_median": 4.31,
+   "caption_seconds_median": 2.21,
+   "vlm_valid_json": 59,
+   "counts": {
+    "detector_persons": {
+     "frames": 38,
+     "exact_match": 0.974,
+     "mean_abs_error": 0.03,
+     "presence_recall": 0.9,
+     "false_presence": 0.0
+    },
+    "vlm_alone_persons": {
+     "frames": 38,
+     "exact_match": 0.974,
+     "mean_abs_error": 0.03,
+     "presence_recall": 0.9,
+     "false_presence": 0.0
+    },
+    "detector_vehicles": {
+     "frames": 30,
+     "exact_match": 0.9,
+     "mean_abs_error": 0.1,
+     "presence_recall": 0.962,
+     "false_presence": 0.0
+    },
+    "vlm_alone_vehicles": {
+     "frames": 30,
+     "exact_match": 1.0,
+     "mean_abs_error": 0,
+     "presence_recall": 1.0,
+     "false_presence": 0.0
+    }
+   },
+   "dense_scenes_vehicles_found": {
+    "labelled_rough_median": 8,
+    "detector_median": 11,
+    "vlm_alone_median": 7
+   },
+   "captions": {
+    "with_detector_counts": {
+     "person_mentioned_when_present": 1.0,
+     "person_mentioned_when_absent": 0.0,
+     "labelled_colour_mentioned": 0.939,
+     "colour_items": 33
+    },
+    "vlm_alone": {
+     "person_mentioned_when_present": 1.0,
+     "person_mentioned_when_absent": 0.0,
+     "labelled_colour_mentioned": 0.97,
+     "colour_items": 33
+    }
+   },
+   "colour": {
+    "pixels": {
+     "boxes": 34,
+     "box_correct": 0.471,
+     "labelled_vehicle_found": 0.455
+    },
+    "clip": {
+     "boxes": 34,
+     "box_correct": 0.353,
+     "labelled_vehicle_found": 0.364
+    },
+    "caption_with_detector_counts": {
+     "labelled_vehicle_found": 0.939
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1996 @@
+{
+ "summary": {
+  "frames": 59,
+  "exact_count_frames": 30,
+  "detector_ms_per_frame": 50.3,
+  "vlm_structured_seconds_median": 4.31,
+  "caption_seconds_median": 2.21,
+  "vlm_valid_json": 59,
+  "counts": {
+   "detector_persons": {
+    "frames": 38,
+    "exact_match": 0.974,
+    "mean_abs_error": 0.03,
+    "presence_recall": 0.9,
+    "false_presence": 0.0
+   },
+   "vlm_alone_persons": {
+    "frames": 38,
+    "exact_match": 0.974,
+    "mean_abs_error": 0.03,
+    "presence_recall": 0.9,
+    "false_presence": 0.0
+   },
+   "detector_vehicles": {
+    "frames": 30,
+    "exact_match": 0.9,
+    "mean_abs_error": 0.1,
+    "presence_recall": 0.962,
+    "false_presence": 0.0
+   },
+   "vlm_alone_vehicles": {
+    "frames": 30,
+    "exact_match": 1.0,
+    "mean_abs_error": 0,
+    "presence_recall": 1.0,
+    "false_presence": 0.0
+   }
+  },
+  "dense_scenes_vehicles_found": {
+   "labelled_rough_median": 8,
+   "detector_median": 11,
+   "vlm_alone_median": 7
+  },
+  "captions": {
+   "with_detector_counts": {
+    "person_mentioned_when_present": 1.0,
+    "person_mentioned_when_absent": 0.0,
+    "labelled_colour_mentioned": 0.939,
+    "colour_items": 33
+   },
+   "vlm_alone": {
+    "person_mentioned_when_present": 1.0,
+    "person_mentioned_when_absent": 0.0,
+    "labelled_colour_mentioned": 0.97,
+    "colour_items": 33
+   }
+  },
+  "colour": {
+   "pixels": {
+    "boxes": 34,
+    "box_correct": 0.471,
+    "labelled_vehicle_found": 0.455
+   },
+   "clip": {
+    "boxes": 34,
+    "box_correct": 0.353,
+    "labelled_vehicle_found": 0.364
+   },
+   "caption_with_detector_counts": {
+    "labelled_vehicle_found": 0.939
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "meva-0805:3",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 19,
+   "vlm_persons": 0,
+   "vlm_vehicles": 11,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.52,
+   "caption_with_detector_counts": "Several cars and trucks are parked along the paved roads and grassy areas surrounding the school buildings; most appear to be sedans or SUVs in neutral colors like white, silver, and red, with one black pickup truck and a white van also visible. They are stationary, suggesting they are either waiting or parked during a break or event at the school.",
+   "caption_seconds": 13.42,
+   "caption_vlm_alone": "In the foreground, five vehicles are parked along a paved area: a beige van, a dark SUV, a silver sedan, a white SUV, and a red SUV next to a black pickup truck. Further back, near a soccer goal, there’s a white van and several other cars including a white sedan and a dark SUV; one person appears to be walking near them. The scene is set in an open lot surrounded by brick buildings under a cloudy sky.",
+   "colours_pixels": [
+    "black",
+    "blue",
+    "silver",
+    "blue",
+    "black",
+    "black",
+    "grey",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "grey"
+   ],
+   "colours_clip": [
+    "red",
+    "grey",
+    "white",
+    "black",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "white",
+    "silver",
+    "black",
+    "white",
+    "white",
+    "silver",
+    "black",
+    "black",
+    "black",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-0805:6",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 2,
+   "detector_vehicles": 15,
+   "vlm_persons": 1,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.37,
+   "caption_with_detector_counts": "Two people are walking near a white van and a red car in the middle-right area of the scene, while three trucks — including a black pickup and a white box truck — are parked or moving nearby; several other cars are lined up along the road in the foreground.",
+   "caption_seconds": 2.57,
+   "caption_vlm_alone": "In the foreground, five vehicles are parked along a paved area: a beige van, a dark SUV, a white sedan, a silver SUV, and a red hatchback next to a black pickup truck. In the midground, near a building entrance, a white van is driving past two smaller cars — one white and one light-colored — which appear to be entering or exiting; a person is visible walking nearby. The scene is set in an open campus-like environment with grassy fields, trees, and brick buildings under a cloudy sky.",
+   "colours_pixels": [
+    "black",
+    "blue",
+    "silver",
+    "blue",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "silver",
+    "black"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "grey",
+    "white",
+    "green",
+    "black",
+    "green",
+    "green",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-0805:8",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 16,
+   "vlm_persons": 1,
+   "vlm_vehicles": 7,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.71,
+   "caption_with_detector_counts": "A person is walking near a white van and a silver car in the middle ground, while several vehicles—including a white van, a red SUV, a black pickup truck, and multiple sedans—are parked or moving along the paved area in the foreground and midground. The scene is set on a cloudy day at what appears to be a school or institutional campus, with brick buildings and grassy fields surrounding the parking lot.",
+   "caption_seconds": 3.53,
+   "caption_vlm_alone": "In the foreground, several parked vehicles — including a white van, red SUV, black pickup truck, and silver sedan — are stationary on a paved area. In the midground, near a building entrance, a person is walking beside a white car that is partially enclosed by a green bounding box labeled “Enter_Vehicle:4,” suggesting it may be entering or exiting a vehicle. The scene appears to be an outdoor campus or institutional property under overcast skies.",
+   "colours_pixels": [
+    "black",
+    "blue",
+    "silver",
+    "blue",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "silver",
+    "black",
+    "grey"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "silver",
+    "white",
+    "white",
+    "white",
+    "green",
+    "black",
+    "green",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-0805:11",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 14,
+   "vlm_persons": 0,
+   "vlm_vehicles": 9,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.59,
+   "caption_with_detector_counts": "A person is visible near the center-right of the scene, standing beside a white van that is labeled \"Enter_Vehicle:4\" and appears to be either entering or exiting the vehicle. Several cars are parked along the road in the foreground, including a red SUV and a black pickup truck, while other vehicles are scattered across the parking lot and driveway areas.",
+   "caption_seconds": 3.24,
+   "caption_vlm_alone": "In the foreground, five vehicles are parked along a paved area: a beige van, a dark SUV, a white sedan, a silver SUV, and a red hatchback next to a black pickup truck. In the midground, near a building entrance, a white van is labeled “Enter_Vehicle:4,” and behind it, a white car is outlined in cyan — both appear to be entering or exiting the property. No people are clearly visible in this frame.",
+   "colours_pixels": [
+    "black",
+    "silver",
+    "silver",
+    "blue",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "black"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "green",
+    "green",
+    "black",
+    "grey",
+    "white",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-0805:13",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 16,
+   "vlm_persons": 2,
+   "vlm_vehicles": 7,
+   "vlm_valid_json": true,
+   "vlm_seconds": 8.31,
+   "caption_with_detector_counts": "A person is walking near a white van and a silver car in the middle ground, while four trucks — including a black pickup and a white cargo truck — are parked or moving slowly in the foreground and midground. Several cars, including a red sedan and a silver SUV, are also visible along the paved area, with all vehicles situated on or near the property’s driveway and parking zones under an overcast sky.",
+   "caption_seconds": 3.56,
+   "caption_vlm_alone": "In the foreground, several parked vehicles are visible: a beige van, a dark SUV, a white sedan, a silver SUV, a red hatchback, and a black pickup truck. In the midground, near a building entrance, a white van is labeled “Enter_Vehicle:4” and appears to be entering or stopped at the curb; nearby, a person in dark clothing is walking toward the vehicle. A white car is also partially visible behind the van. The scene is set in an open lot adjacent to a brick school-like building under an overcast sky.",
+   "colours_pixels": [
+    "black",
+    "silver",
+    "silver",
+    "blue",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "silver",
+    "silver",
+    "black",
+    "silver"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "white",
+    "white",
+    "black",
+    "white",
+    "white",
+    "black",
+    "silver",
+    "silver",
+    "black",
+    "white",
+    "black",
+    "green",
+    "white",
+    "green"
+   ]
+  },
+  {
+   "key": "meva-0805:16",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 8,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 20,
+   "vlm_persons": 0,
+   "vlm_vehicles": 11,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.5,
+   "caption_with_detector_counts": "Several cars and trucks are parked along the paved roads and parking areas surrounding the school buildings; most are stationary, with a white van and red SUV near the center appearing to be in motion or recently stopped. The vehicles vary in color — including white, silver, red, and black — and are positioned across the foreground and midground, with some closer to the camera and others further back near the school complex.",
+   "caption_seconds": 3.16,
+   "caption_vlm_alone": "In the foreground, five vehicles are parked along a paved area: a beige van, a dark SUV, a white sedan, a silver SUV, and a red SUV next to a black pickup truck. In the midground, several cars and a white van are either parked or moving slowly near a school building; no people are clearly visible. The scene appears calm, with vehicles stationary or in slow motion, and no active movement or pedestrian activity is evident.",
+   "colours_pixels": [
+    "black",
+    "silver",
+    "silver",
+    "blue",
+    "black",
+    "black",
+    "grey",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "grey",
+    "grey"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "black",
+    "white",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "silver",
+    "silver",
+    "grey",
+    "white",
+    "black",
+    "white",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-0820:4",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.99,
+   "caption_with_detector_counts": "A red pickup truck is parked on the left side of the driveway, while a gray sedan is positioned in the middle of the paved area, appearing to be either moving slowly or stopped. Both vehicles are located on a cracked asphalt surface adjacent to a concrete driveway and a small grassy patch.",
+   "caption_seconds": 2.55,
+   "caption_vlm_alone": "A red pickup truck is parked on the left side of the driveway, while a gray sedan is driving on the paved road in front of the property. No people are visible in this frame.",
+   "colours_pixels": [
+    "blue",
+    "red"
+   ],
+   "colours_clip": [
+    "grey",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:7",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.03,
+   "caption_with_detector_counts": "A gray sedan is parked on the paved driveway, while a red pickup truck is parked nearby on the left side of the scene.",
+   "caption_seconds": 1.5,
+   "caption_vlm_alone": "A gray sedan is parked on the street, and a red pickup truck is parked in a driveway to the left; no people are visible in this frame.",
+   "colours_pixels": [
+    "blue",
+    "red"
+   ],
+   "colours_clip": [
+    "grey",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:10",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.22,
+   "caption_with_detector_counts": "A gray sedan with its driver-side door open is parked on the paved driveway, while a red pickup truck is parked nearby in the same area.",
+   "caption_seconds": 1.58,
+   "caption_vlm_alone": "A gray sedan is parked on the street with its driver-side door open, suggesting someone may have just exited or is about to enter; a red pickup truck is parked nearby in a driveway. The scene appears to be a residential area with no visible people in this frame.",
+   "colours_pixels": [
+    "blue",
+    "red"
+   ],
+   "colours_clip": [
+    "grey",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:13",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.27,
+   "caption_with_detector_counts": "A gray sedan is parked on the paved driveway with its driver-side door open, and a person is stepping out of it; nearby, a red pickup truck is parked on the adjacent concrete pad. The scene includes a grassy area in the foreground and a dark dumpster in the background.",
+   "caption_seconds": 2.3,
+   "caption_vlm_alone": "A gray sedan is parked on the street with its driver-side door open, and a person is stepping out of it; nearby, a red pickup truck is parked in a driveway.",
+   "colours_pixels": [
+    "blue",
+    "red"
+   ],
+   "colours_clip": [
+    "grey",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:16",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 1,
+   "detector_vehicles": 2,
+   "vlm_persons": 1,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 5.03,
+   "caption_with_detector_counts": "A gray sedan is parked on the paved driveway with its driver-side door open, and a person in dark clothing is stepping out of it; nearby, a red pickup truck is parked on the adjacent concrete pad.",
+   "caption_seconds": 1.93,
+   "caption_vlm_alone": "A person is exiting a gray sedan parked on the street, while a red pickup truck is parked nearby in a driveway. The scene appears to be a residential area with visible pavement and some bare trees.",
+   "colours_pixels": [
+    "blue",
+    "red"
+   ],
+   "colours_clip": [
+    "black",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:19",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 1,
+   "detector_vehicles": 2,
+   "vlm_persons": 1,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 5.21,
+   "caption_with_detector_counts": "A gray sedan is parked on the paved driveway, with a person stepping out of its rear passenger door; nearby, a red pickup truck is parked on the adjacent concrete pad. The scene is viewed from an elevated angle, showing both vehicles positioned along the property’s edge near a grassy area and a dumpster.",
+   "caption_seconds": 2.46,
+   "caption_vlm_alone": "A gray sedan is parked on a cracked asphalt driveway, with a person exiting the driver’s side door while holding a child; nearby, a red pickup truck is parked on a concrete pad to the left. The scene appears to be in a residential area, with a small shed visible in the background and bare trees suggesting early spring.",
+   "colours_pixels": [
+    "black",
+    "red"
+   ],
+   "colours_clip": [
+    "black",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-0820:22",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.02,
+   "caption_with_detector_counts": "A red pickup truck is parked on the left side of the driveway, while a gray sedan is positioned in the center of the scene, appearing to be either dropping off or picking up someone near the curb. Both vehicles are stationary and located on a paved residential area with visible cracks and sparse vegetation around.",
+   "caption_seconds": 2.39,
+   "caption_vlm_alone": "A red pickup truck is parked on the left side of the driveway, while a gray sedan is positioned in the center of the paved area, possibly preparing to exit or having just arrived. No people are visibly present in this frame.",
+   "colours_pixels": [
+    "black",
+    "red"
+   ],
+   "colours_clip": [
+    "grey",
+    "red"
+   ]
+  },
+  {
+   "key": "meva-1200:4",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 14,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 21,
+   "vlm_persons": 0,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.36,
+   "caption_with_detector_counts": "In the foreground, seven cars and two trucks are parked in a row along the left side of the paved area, while additional vehicles are scattered across the parking lot in the midground. The scene is set in an open outdoor environment with grassy areas and buildings in the background under a partly cloudy sky.",
+   "caption_seconds": 2.41,
+   "caption_vlm_alone": "In the foreground, seven vehicles — including SUVs and sedans in red, silver, black, and dark gray — are parked along a paved road. In the background, additional cars are visible in a parking lot near brick buildings; some appear to be moving or parked near a covered walkway. No people are clearly visible in this frame.",
+   "colours_pixels": [
+    "black",
+    "red",
+    "grey",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "blue",
+    "black",
+    "grey",
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "black",
+    "purple",
+    "purple",
+    "white",
+    "purple",
+    "black",
+    "black",
+    "grey",
+    "white",
+    "black",
+    "black",
+    "white",
+    "blue",
+    "black",
+    "black",
+    "white",
+    "grey",
+    "white",
+    "grey",
+    "white",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-1200:7",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 14,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 20,
+   "vlm_persons": 0,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.36,
+   "caption_with_detector_counts": "In the foreground, seven cars and two trucks are parked in a row along the bottom edge of the frame; they appear to be sedans and SUVs in various colors including red, silver, and black, mostly stationary. Further back in the midground, another group of vehicles is visible near a building entrance — some are parked while others seem to be moving or exiting, with at least one white car appearing to be driving away. The scene is set in an open outdoor area with grassy fields and brick buildings under a partly cloudy sky.",
+   "caption_seconds": 3.81,
+   "caption_vlm_alone": "In the foreground, seven vehicles — including SUVs and sedans in red, silver, black, and white — are parked along a paved road. In the background, several more cars are visible near buildings and parking areas; some appear to be moving or parked near an entrance labeled “Open_Facility_Door:1.” No people are clearly visible in this frame.",
+   "colours_pixels": [
+    "black",
+    "red",
+    "purple",
+    "black",
+    "black",
+    "blue",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "blue",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "blue"
+   ],
+   "colours_clip": [
+    "black",
+    "white",
+    "purple",
+    "black",
+    "purple",
+    "white",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "white",
+    "black",
+    "white",
+    "white",
+    "white",
+    "white",
+    "black",
+    "white",
+    "grey"
+   ]
+  },
+  {
+   "key": "meva-1200:10",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 14,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 20,
+   "vlm_persons": 0,
+   "vlm_vehicles": 10,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.34,
+   "caption_with_detector_counts": "In the foreground, seven cars and two trucks are parked in a row along the left side of the road, while another group of vehicles is visible further back near the building. The scene appears calm with no visible movement or activity from the vehicles.",
+   "caption_seconds": 2.29,
+   "caption_vlm_alone": "In the foreground, seven vehicles — including SUVs and sedans in red, silver, black, and gray — are parked along a paved road. In the background, additional cars are visible near buildings and parking areas; no people are clearly discernible in this frame. The scene appears to be a school or institutional campus on a partly cloudy day.",
+   "colours_pixels": [
+    "black",
+    "red",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "blue",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "blue",
+    "blue",
+    "grey",
+    "black"
+   ],
+   "colours_clip": [
+    "black",
+    "red",
+    "purple",
+    "black",
+    "white",
+    "purple",
+    "white",
+    "black",
+    "grey",
+    "silver",
+    "black",
+    "white",
+    "white",
+    "white",
+    "white",
+    "black",
+    "black",
+    "purple",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1200:13",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 14,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 20,
+   "vlm_persons": 0,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.55,
+   "caption_with_detector_counts": "Several cars and trucks are parked in an outdoor lot near a school building; most are sedans or SUVs in red, silver, or black, while two appear to be larger trucks, all stationary.",
+   "caption_seconds": 2.13,
+   "caption_vlm_alone": "In the foreground, seven vehicles — including SUVs and sedans in red, silver, black, and dark gray — are parked along a paved road. In the midground, additional cars are parked near buildings and on grassy areas; some appear to be moving or positioned near driveways. No people are clearly visible in this frame. The scene is set in a school or institutional campus with brick buildings, open lawns, and scattered trees under a partly cloudy sky.",
+   "colours_pixels": [
+    "black",
+    "red",
+    "grey",
+    "black",
+    "blue",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "black",
+    "black",
+    "black",
+    "blue",
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "black",
+    "red",
+    "purple",
+    "grey",
+    "purple",
+    "purple",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "black",
+    "grey",
+    "white"
+   ]
+  },
+  {
+   "key": "meva-1730:3",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": 1,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 11,
+   "vlm_persons": 1,
+   "vlm_vehicles": 7,
+   "vlm_valid_json": true,
+   "vlm_seconds": 7.25,
+   "caption_with_detector_counts": "In the foreground, a silver car and a white sedan are parked on the left side of the paved area, while a red SUV and a white pickup truck are parked nearby with a person in red clothing walking between them. Further back, several dark-colored cars are parked near a building, and another vehicle is visible in the distance under an overcast sky.",
+   "caption_seconds": 3.04,
+   "caption_vlm_alone": "In the foreground, a silver SUV and a white sedan are parked on the left side of a paved area; nearby, a red minivan and a white pickup truck are parked with a person in red walking between them. Further back, several dark-colored cars are parked near a building, and another vehicle is visible in the distance on the right. The scene appears to be a school or institutional campus under overcast skies.",
+   "colours_pixels": [
+    "silver",
+    "silver",
+    "red",
+    "silver",
+    "red",
+    "black",
+    "black",
+    "black",
+    "grey",
+    "silver",
+    "silver"
+   ],
+   "colours_clip": [
+    "white",
+    "white",
+    "red",
+    "white",
+    "brown",
+    "black",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1730:5",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": 1,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 11,
+   "vlm_persons": 1,
+   "vlm_vehicles": 7,
+   "vlm_valid_json": true,
+   "vlm_seconds": 7.24,
+   "caption_with_detector_counts": "A person in red clothing is walking near a cluster of parked cars on the right side of the scene, while several vehicles—including a white pickup truck, a red SUV, and a silver sedan—are positioned along the paved area in the foreground and midground. The setting appears to be a school or institutional campus with brick buildings, open grassy fields, and overcast skies.",
+   "caption_seconds": 2.85,
+   "caption_vlm_alone": "A person in red is walking near a group of parked cars — including a white pickup truck, a red sedan, and a dark SUV — on a paved area near school buildings. Other vehicles, such as a silver car and a maroon SUV, are parked nearby on the road, while additional cars are visible further back near the school grounds under an overcast sky.",
+   "colours_pixels": [
+    "silver",
+    "red",
+    "silver",
+    "black",
+    "silver",
+    "black",
+    "black",
+    "silver",
+    "grey",
+    "black",
+    "silver"
+   ],
+   "colours_clip": [
+    "white",
+    "red",
+    "white",
+    "brown",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1730:8",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 11,
+   "vlm_persons": 0,
+   "vlm_vehicles": 9,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.33,
+   "caption_with_detector_counts": "In the foreground, three vehicles — a red SUV, a white pickup truck, and a red sedan — are parked side by side on a paved area near a grassy patch; the red sedan is labeled “Vehicle Stopping:1” and appears to be in motion or just stopped. Further back, several other cars are parked along a road or driveway, including dark sedans and SUVs, while two more vehicles (a silver SUV and a white sedan) are positioned separately on the left side of the frame. The scene is set in an open outdoor area adjacent to school-like buildings under an",
+   "caption_seconds": 4.14,
+   "caption_vlm_alone": "In the foreground, three vehicles are parked along a paved area: a silver SUV on the left, a white sedan in the center, and a red sedan on the right — all stationary. Behind them, further back near a grassy field, several dark-colored cars are also parked or moving slowly; one appears to be stopping or maneuvering. No people are clearly visible in this frame. The scene is set in an open outdoor area adjacent to school-like buildings under an overcast sky.",
+   "colours_pixels": [
+    "silver",
+    "silver",
+    "red",
+    "red",
+    "silver",
+    "black",
+    "black",
+    "grey",
+    "silver",
+    "black",
+    "silver"
+   ],
+   "colours_clip": [
+    "white",
+    "white",
+    "red",
+    "red",
+    "white",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1730:10",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": null,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 11,
+   "vlm_persons": 0,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 9.36,
+   "caption_with_detector_counts": "In the foreground, three vehicles — a red SUV, a white pickup truck, and a red sedan — are parked side-by-side on the paved area near the right edge of the frame. Further back, several other cars are visible in parking lots or along roads, including dark sedans and SUVs, some appearing to be moving or recently stopped. The scene is set in an open outdoor area with grassy fields, trees, and school-like buildings in the background under an overcast sky.",
+   "caption_seconds": 3.47,
+   "caption_vlm_alone": "In the foreground, three vehicles are parked along a paved area: a silver SUV on the left, a white sedan in the center, and a red sedan on the right — all stationary. Behind them, near a grassy field and school buildings, several other cars (including dark sedans and SUVs) are also parked or moving slowly; no people are clearly visible in this frame. The scene appears to be a school campus under an overcast sky.",
+   "colours_pixels": [
+    "silver",
+    "red",
+    "black",
+    "silver",
+    "silver",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "grey",
+    "silver"
+   ],
+   "colours_clip": [
+    "white",
+    "red",
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1730:13",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": 1,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 11,
+   "vlm_persons": 1,
+   "vlm_vehicles": 7,
+   "vlm_valid_json": true,
+   "vlm_seconds": 7.26,
+   "caption_with_detector_counts": "In the foreground, four cars — two red SUVs, one white pickup truck, and one red sedan — are parked along a paved driveway; nearby, a person in dark clothing walks across the pavement toward the right side of the frame. Further back, additional vehicles are parked near buildings under an overcast sky, with no other people visible.",
+   "caption_seconds": 2.87,
+   "caption_vlm_alone": "In the foreground, three vehicles — a silver SUV, a white sedan, and a red sedan — are parked along a paved road; a person in dark clothing walks nearby on the grass. Further back, a maroon SUV and white pickup truck are parked near a soccer goal, while another person in red walks toward them. A black SUV and silver sedan are also visible further down the road, with additional cars parked near buildings in the background under an overcast sky.",
+   "colours_pixels": [
+    "red",
+    "silver",
+    "black",
+    "silver",
+    "silver",
+    "black",
+    "black",
+    "silver",
+    "grey",
+    "black",
+    "silver"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "brown",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "white",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1730:15",
+   "count_quality": "dense",
+   "exact": false,
+   "persons": 1,
+   "vehicles": 9,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 11,
+   "vlm_persons": 1,
+   "vlm_vehicles": 8,
+   "vlm_valid_json": true,
+   "vlm_seconds": 8.58,
+   "caption_with_detector_counts": "A person in dark clothing is walking on the paved area near parked cars, while several vehicles—including a red SUV, white pickup, and red sedan—are stationary along the road; other cars are parked further back near buildings under an overcast sky.",
+   "caption_seconds": 2.21,
+   "caption_vlm_alone": "In the foreground, three vehicles — a silver SUV, a white sedan, and a red sedan — are parked along a paved road; nearby, a person in dark clothing walks across the pavement. Further back, a maroon SUV and white pickup truck are parked on grass, while another group of cars (including a black SUV) is parked near a soccer goal. A person in red clothing stands near the black SUV. In the background, additional vehicles are visible near buildings under an overcast sky.",
+   "colours_pixels": [
+    "red",
+    "silver",
+    "black",
+    "silver",
+    "silver",
+    "black",
+    "black",
+    "silver",
+    "black",
+    "grey",
+    "silver"
+   ],
+   "colours_clip": [
+    "red",
+    "white",
+    "red",
+    "white",
+    "white",
+    "black",
+    "black",
+    "white",
+    "black",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1745:5",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 4,
+   "vlm_persons": 0,
+   "vlm_vehicles": 3,
+   "vlm_valid_json": true,
+   "vlm_seconds": 5.55,
+   "caption_with_detector_counts": "A silver sedan is driving on the road in the upper left, while a dark SUV is parked near the building on the right; both are visible in the background of the scene.",
+   "caption_seconds": 2.0,
+   "caption_vlm_alone": "A silver sedan is driving on a road in the background, while a red vehicle is parked near a building on the right side of the frame. No people are clearly visible in this image.",
+   "colours_pixels": [
+    "blue",
+    "black",
+    "black",
+    "blue"
+   ],
+   "colours_clip": [
+    "grey",
+    "black",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1745:9",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.53,
+   "caption_with_detector_counts": "A silver sedan is driving on the road in the upper left, while a red car is parked near the building on the right side of the scene.",
+   "caption_seconds": 1.75,
+   "caption_vlm_alone": "A silver car is parked on the left side of the road, and a red vehicle is partially visible on the right near a tree; no people are clearly visible in this frame.",
+   "colours_pixels": [
+    "blue",
+    "black"
+   ],
+   "colours_clip": [
+    "grey",
+    "purple"
+   ]
+  },
+  {
+   "key": "meva-1745:13",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.56,
+   "caption_with_detector_counts": "A silver sedan is parked on the grassy area in the upper left, while a red vehicle is partially visible near the building entrance on the right; both appear stationary.",
+   "caption_seconds": 1.84,
+   "caption_vlm_alone": "A silver car is parked on the left side of the road, and a red vehicle is partially visible on the right near a tree; no people are clearly visible in this frame.",
+   "colours_pixels": [
+    "blue",
+    "black"
+   ],
+   "colours_clip": [
+    "white",
+    "purple"
+   ]
+  },
+  {
+   "key": "meva-1745:17",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.53,
+   "caption_with_detector_counts": "A blue car is parked on the grass near the center of the scene, while a red vehicle is partially visible on the right side near the building entrance; both appear stationary.",
+   "caption_seconds": 1.87,
+   "caption_vlm_alone": "A blue car is parked on a grassy area near the center of the image, and a red vehicle is partially visible on the right side near a building entrance labeled “Exit Vehicle:1.” No people are clearly visible in this frame.",
+   "colours_pixels": [
+    "blue",
+    "black"
+   ],
+   "colours_clip": [
+    "blue",
+    "purple"
+   ]
+  },
+  {
+   "key": "meva-1745:21",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.64,
+   "caption_with_detector_counts": "A white car is driving on the road in the middle distance, while a red vehicle is parked near the building on the right side of the scene.",
+   "caption_seconds": 1.75,
+   "caption_vlm_alone": "A white car is driving on the road in the middle distance, while a red vehicle is parked near the building on the right side of the frame. No people are clearly visible in this image.",
+   "colours_pixels": [
+    "blue",
+    "black"
+   ],
+   "colours_clip": [
+    "white",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-1745:25",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.58,
+   "caption_with_detector_counts": "A white sedan is parked near the building entrance in the background, while a red vehicle is partially visible on the right side of the frame; both appear stationary. The scene includes paved roads, grassy areas, and a stop sign in the foreground, with no people clearly visible.",
+   "caption_seconds": 2.46,
+   "caption_vlm_alone": "A white car is parked near the exit of a building labeled “Exit Vehicle:1,” while a red vehicle is partially visible on the right side of the frame, possibly moving or parked. No people are clearly visible in this frame.",
+   "colours_pixels": [
+    "white"
+   ],
+   "colours_clip": [
+    "white"
+   ]
+  },
+  {
+   "key": "meva-1745:29",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": null,
+   "vehicles": 2,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 3,
+   "vlm_persons": 0,
+   "vlm_vehicles": 3,
+   "vlm_valid_json": true,
+   "vlm_seconds": 5.57,
+   "caption_with_detector_counts": "Two cars are visible in the background near the building: one is a white sedan parked on the driveway, and the other is a dark-colored SUV or van further back; both appear stationary. A third vehicle, partially obscured by a tree on the right, seems to be a red or maroon car, also parked or moving slowly near the edge of the frame.",
+   "caption_seconds": 2.89,
+   "caption_vlm_alone": "A white car is parked near the building in the background, and a red vehicle is partially visible on the right side of the frame; no people are clearly visible in this static shot.",
+   "colours_pixels": [
+    "white",
+    "blue",
+    "black"
+   ],
+   "colours_clip": [
+    "white",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "meva-door:4",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": null,
+   "vehicles": 0,
+   "vehicle_colours": [],
+   "detector_persons": 0,
+   "detector_vehicles": 0,
+   "vlm_persons": 0,
+   "vlm_vehicles": 0,
+   "vlm_valid_json": true,
+   "vlm_seconds": 10.88,
+   "caption_with_detector_counts": "No people or vehicles are visible in this frame; the scene shows an empty hallway with a door, tiled walls, and a staircase railing.",
+   "caption_seconds": 1.67,
+   "caption_vlm_alone": "No people or vehicles are visible in this frame; it shows an empty interior hallway with a door, tiled walls, and a staircase.",
+   "colours_pixels": [],
+   "colours_clip": []
+  },
+  {
+   "key": "meva-door:7",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 0,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 0,
+   "vlm_persons": 1,
+   "vlm_vehicles": 0,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.2,
+   "caption_with_detector_counts": "A person wearing a black jacket with neon green accents and white shoes is entering through an orange-framed door into a tiled hallway, holding the door handle.",
+   "caption_seconds": 1.77,
+   "caption_vlm_alone": "A person wearing a black jacket with neon green accents and white shoes is entering through an orange-framed door into a tiled hallway, holding the door handle; no vehicles are visible in this frame.",
+   "colours_pixels": [],
+   "colours_clip": []
+  },
+  {
+   "key": "meva-door:10",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 0,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 0,
+   "vlm_persons": 1,
+   "vlm_vehicles": 0,
+   "vlm_valid_json": true,
+   "vlm_seconds": 2.97,
+   "caption_with_detector_counts": "A person wearing a black jacket with a neon green hood and dark pants is running through an open doorway into a tiled hallway, positioned near the center of the frame.",
+   "caption_seconds": 1.83,
+   "caption_vlm_alone": "A person wearing a black jacket with a neon green hood and dark pants is running through an orange-framed doorway into a tiled hallway; no vehicles are visible in this frame.",
+   "colours_pixels": [],
+   "colours_clip": []
+  },
+  {
+   "key": "meva-door:13",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 1,
+   "vehicles": 0,
+   "vehicle_colours": [],
+   "detector_persons": 1,
+   "detector_vehicles": 0,
+   "vlm_persons": 1,
+   "vlm_vehicles": 0,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.4,
+   "caption_with_detector_counts": "A person wearing a black jacket with a bright yellow hood is walking down a staircase on the right side of the frame, near an orange metal railing. The scene appears to be an indoor or semi-indoor corridor with white tiled walls and a red door at the top of the stairs.",
+   "caption_seconds": 2.5,
+   "caption_vlm_alone": "A person wearing a black jacket with a neon yellow hood is walking down a staircase on the right side of the frame; no vehicles are visible.",
+   "colours_pixels": [],
+   "colours_clip": []
+  },
+  {
+   "key": "villa-2250:9",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.72,
+   "caption_with_detector_counts": "A gray pickup truck with an orange roof rack is parked on a circular cobblestone driveway, surrounded by green grass and a small central tree.",
+   "caption_seconds": 1.73,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on a circular cobblestone driveway, surrounded by green grass; no people are visible in this frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2250:17",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.37,
+   "caption_with_detector_counts": "A grey off-road truck with an orange roof rack is parked on a circular cobblestone driveway in a grassy yard, positioned near a small tree and casting a long shadow across the scene.",
+   "caption_seconds": 2.0,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on a circular cobblestone driveway in a grassy yard; no people are visible.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2250:26",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.45,
+   "caption_with_detector_counts": "A grey off-road truck with an orange roof rack is parked on a circular cobblestone driveway in front of a house with blue doors. The vehicle appears stationary and is positioned near a small tree within the circular driveway.",
+   "caption_seconds": 2.12,
+   "caption_vlm_alone": "A gray off-road vehicle with an orange roof rack is parked on a circular cobblestone driveway in front of a house with blue doors; no people are visible in the frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2250:34",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.42,
+   "caption_with_detector_counts": "A grey off-road truck with an orange roof rack is parked on a circular cobblestone driveway in front of a single-story house with blue shutters. The vehicle appears stationary and is positioned near the center of the frame, surrounded by green lawn and small trees.",
+   "caption_seconds": 2.39,
+   "caption_vlm_alone": "A gray off-road vehicle with an orange roof rack is parked on a cobblestone driveway in front of a single-story house with blue doors and a tiled roof; no people are visible in the frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2250:42",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.27,
+   "caption_with_detector_counts": "A gray off-road truck with an orange roof rack is parked on a cobblestone driveway in front of a large two-story house with blue doors and terracotta roof tiles. The vehicle appears stationary, positioned near the center of the circular driveway, surrounded by green lawn and small trees.",
+   "caption_seconds": 2.74,
+   "caption_vlm_alone": "A gray off-road vehicle with an orange roof rack is parked on a cobblestone driveway in front of a large two-story house with beige walls and blue doors; no people are visible in the frame.",
+   "colours_pixels": [
+    "grey"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2305:7",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.29,
+   "caption_with_detector_counts": "A gray pickup truck with an orange cargo rack is parked on a circular cobblestone driveway, surrounded by green grass and casting a long shadow from the left side of the frame.",
+   "caption_seconds": 1.88,
+   "caption_vlm_alone": "A single gray pickup truck with an orange cargo rack is parked on a circular cobblestone driveway, surrounded by green grass; no people are visible in this frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2305:13",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 0,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.24,
+   "caption_with_detector_counts": "A gray pickup truck with an orange cargo rack is parked on a circular cobblestone driveway, surrounded by green grass and trees casting long shadows across the scene.",
+   "caption_seconds": 1.77,
+   "caption_vlm_alone": "A single gray pickup truck with an orange cargo rack is parked on a circular cobblestone driveway, surrounded by green grass and trees; no people are visible in this frame.",
+   "colours_pixels": [],
+   "colours_clip": []
+  },
+  {
+   "key": "villa-2305:19",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.3,
+   "caption_with_detector_counts": "A silver pickup truck with an orange ladder rack is parked on a circular cobblestone driveway, surrounded by green grass and trees.",
+   "caption_seconds": 1.62,
+   "caption_vlm_alone": "A single gray truck with an orange lattice structure on its bed is parked on a circular cobblestone driveway; no people are visible. The vehicle appears stationary, positioned near the edge of the driveway adjacent to green grass and trees casting long shadows across the scene.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2305:25",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.24,
+   "caption_with_detector_counts": "A white truck with an orange lattice structure on its flatbed is parked on a circular cobblestone driveway, surrounded by green grass and trees. The truck appears stationary, positioned near the center of the paved area, with no visible people nearby.",
+   "caption_seconds": 2.24,
+   "caption_vlm_alone": "A single orange and gray utility vehicle, likely a maintenance or landscaping truck, is parked on a circular paved driveway; no people are visible in this frame.",
+   "colours_pixels": [
+    "black",
+    "black"
+   ],
+   "colours_clip": [
+    "orange",
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2305:31",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.17,
+   "caption_with_detector_counts": "A silver car with an orange cargo bed is parked on a circular cobblestone driveway, surrounded by green grass and trees.",
+   "caption_seconds": 1.6,
+   "caption_vlm_alone": "A single orange and gray utility vehicle is parked on a circular cobblestone driveway, surrounded by green grass and trees; no people are visible in this frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2320:9",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.27,
+   "caption_with_detector_counts": "A dark-colored truck with an orange roof rack is parked on the circular cobblestone driveway in front of the house, while a silver car is visible further back on the road to the left.",
+   "caption_seconds": 1.99,
+   "caption_vlm_alone": "A single dark-colored SUV with an orange roof rack is parked on the circular cobblestone driveway in front of a large beige house with blue-trimmed windows; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "grey"
+   ]
+  },
+  {
+   "key": "villa-2320:18",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.41,
+   "caption_with_detector_counts": "A dark-colored truck with a roof rack is parked on the circular cobblestone driveway in front of the house, while a small car is visible further back on the road to the left.",
+   "caption_seconds": 1.9,
+   "caption_vlm_alone": "A single dark-colored off-road vehicle with a roof rack is parked on a circular cobblestone driveway in front of a large two-story house with beige walls and brown tiled roofs; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "grey"
+   ]
+  },
+  {
+   "key": "villa-2320:27",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 3,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.45,
+   "caption_with_detector_counts": "A dark-colored SUV is parked on the cobblestone driveway in front of the house, while two other vehicles are visible in the background near the road — one appears to be a white van or small truck and the other a darker vehicle further away. All vehicles are stationary, with no people clearly visible nearby.",
+   "caption_seconds": 2.56,
+   "caption_vlm_alone": "A dark-colored SUV with a roof rack is parked on the cobblestone driveway in front of a large, beige house with blue shutters and brown tiled roofs; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue",
+    "grey",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "black",
+    "black"
+   ]
+  },
+  {
+   "key": "villa-2320:36",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.19,
+   "caption_with_detector_counts": "A dark-colored truck with an orange roof rack is parked on the cobblestone driveway in the foreground, while another truck is visible further back on the road to the left.",
+   "caption_seconds": 1.82,
+   "caption_vlm_alone": "A dark-colored off-road vehicle with an orange roof rack is parked on a cobblestone driveway in front of a large beige house with blue doors and terracotta roofs; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "black"
+   ]
+  },
+  {
+   "key": "villa-2320:45",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 2,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.31,
+   "caption_with_detector_counts": "A dark-colored truck with an orange roof rack is parked on the cobblestone driveway in the foreground, while a smaller car is visible further back near the road behind the house.",
+   "caption_seconds": 1.79,
+   "caption_vlm_alone": "A dark-colored SUV with an orange roof rack is parked on the cobblestone driveway in front of a large two-story house with beige walls and terracotta-tiled roofs; no people are visible. The vehicle appears stationary, and the scene shows no other moving objects or individuals.",
+   "colours_pixels": [
+    "blue",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "white"
+   ]
+  },
+  {
+   "key": "villa-2335:10",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.11,
+   "caption_with_detector_counts": "A black truck with an orange cargo rack is parked on a circular cobblestone driveway, surrounded by green grass and trees.",
+   "caption_seconds": 1.5,
+   "caption_vlm_alone": "A single dark-colored pickup truck with an orange ladder rack is parked on a circular cobblestone driveway, surrounded by green grass and trees; no people are visible in this frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2335:20",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.09,
+   "caption_with_detector_counts": "A black truck with an orange crane is parked on a circular cobblestone driveway, positioned near the center of the frame and facing away from the camera. The vehicle appears stationary, with no visible people around it, and is located just beyond the roofline of a large house with terracotta-tiled roofs.",
+   "caption_seconds": 2.52,
+   "caption_vlm_alone": "A single dark-colored vehicle with an orange ladder or equipment rack on its roof is parked on a circular paved driveway near the center of the frame. No people are visible in this image.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2335:30",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.33,
+   "caption_with_detector_counts": "A single orange and black truck is parked on a circular gravel driveway, positioned near a small landscaped island with a tree. The vehicle appears stationary and is viewed from directly above, with no visible people or activity around it.",
+   "caption_seconds": 2.04,
+   "caption_vlm_alone": "A single dark-colored vehicle with an orange roof rack is parked on a circular gravel driveway near the center of the frame, surrounded by green grass and trees. No people are visible in this aerial view.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2335:39",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.23,
+   "caption_with_detector_counts": "A red truck with an orange lattice structure on its bed is parked on a circular gravel driveway, while a dark-colored car is positioned nearby; both are stationary and surrounded by green grass and trees under clear daylight.",
+   "caption_seconds": 1.95,
+   "caption_vlm_alone": "A single red and black vehicle, possibly a utility or maintenance truck, is parked on a circular gravel driveway near the property’s entrance. No people are visible in this frame.",
+   "colours_pixels": [
+    "black",
+    "black"
+   ],
+   "colours_clip": [
+    "orange",
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2335:49",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.31,
+   "caption_with_detector_counts": "A red truck with an orange cross on its bed is parked on a circular gravel driveway at the top of the image, surrounded by green grass and trees.",
+   "caption_seconds": 1.66,
+   "caption_vlm_alone": "A single red car with an orange roof rack is parked on a circular gravel driveway at the top of the frame, facing away from the house. No people are visible in this aerial view.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2350:9",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.48,
+   "caption_with_detector_counts": "A gray off-road truck with an orange roof rack is parked on the curved cobblestone driveway in the foreground, facing away from the camera. The vehicle appears stationary and is positioned near the lower left corner of the frame, adjacent to a small olive tree.",
+   "caption_seconds": 2.28,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on a curved cobblestone driveway in front of a large two-story house with beige walls and brown tiled roofs; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2350:17",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.0,
+   "caption_with_detector_counts": "A gray off-road truck with an orange roof rack is parked on a circular cobblestone driveway in front of a large two-story house with a brown tiled roof and blue window frames. The vehicle appears stationary, facing slightly toward the camera, surrounded by green lawn and trees under daylight conditions.",
+   "caption_seconds": 2.43,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on a circular cobblestone driveway in front of a large two-story house with a brown tiled roof and blue-framed windows; no people are visible in the frame.",
+   "colours_pixels": [
+    "blue"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2350:25",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.42,
+   "caption_with_detector_counts": "A gray vintage-style truck with an orange roof rack is parked on the circular cobblestone driveway in front of the house, facing slightly left. The scene shows no people, and the truck appears stationary, likely parked for display or storage.",
+   "caption_seconds": 2.18,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on the circular cobblestone driveway in front of a large two-story house with beige walls and brown tiled roofs; no people are visible in the frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2350:33",
+   "count_quality": "sparse",
+   "exact": true,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 1,
+   "vlm_persons": 0,
+   "vlm_vehicles": 1,
+   "vlm_valid_json": true,
+   "vlm_seconds": 3.55,
+   "caption_with_detector_counts": "A single gray truck with a red cargo bed is parked on the circular cobblestone driveway in front of the house, appearing stationary and unattended. The vehicle is positioned near the center of the driveway, surrounded by green lawn and trees, with no visible people nearby.",
+   "caption_seconds": 2.43,
+   "caption_vlm_alone": "A single gray off-road vehicle with an orange roof rack is parked on a circular cobblestone driveway in front of a large two-story house with a brown tiled roof and blue-framed windows. No people are visible in the frame.",
+   "colours_pixels": [
+    "black"
+   ],
+   "colours_clip": [
+    "orange"
+   ]
+  },
+  {
+   "key": "villa-2350:41",
+   "count_quality": "uncertain",
+   "exact": false,
+   "persons": 0,
+   "vehicles": 1,
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "detector_persons": 0,
+   "detector_vehicles": 2,
+   "vlm_persons": 0,
+   "vlm_vehicles": 2,
+   "vlm_valid_json": true,
+   "vlm_seconds": 4.67,
+   "caption_with_detector_counts": "A red truck is parked on the circular gravel driveway in front of the house, while a dark-colored car is visible further back near the road on the left side of the scene.",
+   "caption_seconds": 2.01,
+   "caption_vlm_alone": "A single orange construction vehicle is parked on the circular gravel driveway in front of the house, with no people visible nearby. The surrounding area includes green lawns, trees, and a white fence, but no other vehicles or individuals are clearly seen in this frame.",
+   "colours_pixels": [
+    "black",
+    "grey"
+   ],
+   "colours_clip": [
+    "orange",
+    "white"
+   ]
+  }
+ ]
+}

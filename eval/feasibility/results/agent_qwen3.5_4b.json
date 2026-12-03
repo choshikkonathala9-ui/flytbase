@@ -1,0 +1,44 @@
+{
+  "model": "qwen3.5:4b",
+  "cases": [
+    {
+      "question": "Show all truck events.",
+      "seconds": 3.19,
+      "tool_calls": [
+        {
+          "object_type": "truck",
+          "zone": ""
+        }
+      ],
+      "correct_filter": true,
+      "answer_has_facts": true,
+      "answer": "Here are all the truck events:\n\n*   **Frame 1** at **08:15**: A blue truck was detected in the **main_gate**.\n*   **Frame 7** at **12:00**: A blue truck was detected in the **garage**."
+    },
+    {
+      "question": "What happened at the main gate?",
+      "seconds": 2.3,
+      "tool_calls": [
+        {
+          "object_type": "",
+          "zone": "main_gate"
+        }
+      ],
+      "correct_filter": true,
+      "answer_has_facts": true,
+      "answer": "At the main gate, a blue truck was seen at frame 1 (08:15), and a person in dark clothing was seen at frame 15 (00:01)."
+    },
+    {
+      "question": "Was any person seen, and at what time?",
+      "seconds": 1.69,
+      "tool_calls": [
+        {
+          "object_type": "person",
+          "zone": ""
+        }
+      ],
+      "correct_filter": true,
+      "answer_has_facts": true,
+      "answer": "Yes, a person was seen at **00:01** in the **main_gate**."
+    }
+  ]
+}

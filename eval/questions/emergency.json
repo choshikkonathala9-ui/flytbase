@@ -1,0 +1,9 @@
+[
+  [["Was there a fire?", ["\\byes\\b|fire", "garage", "01:03"], ["no fire"], [3, 4]]],
+  [["How low did the drone battery get?", ["6%|6 percent|\\b6\\b"], [], [5]]],
+  [["Did the drone lose telemetry at any point?", ["01:05"], ["\\bno,"], [6]]],
+  [["Which critical alerts were raised?", ["battery", "[Ss]moke", "[Ff]ire"], [], [2, 3, 4]]],
+  [["Did the drone leave the geofence?", ["\\byes\\b|outside|left", "01:04|223"], ["^no\\b"], [5]]],
+  [["What happened in the backyard?", ["01:00", "01:01"], [], [1, 2]], ["Was an alert raised for it?", ["\\byes\\b|alert", "loiter|R2|high"], ["^no\\b"], [1, 2]]],
+  [["Was any vehicle seen?", ["\\bno\\b|\\bnot\\b|\\bnone\\b"], ["\\byes\\b"], []]]
+]

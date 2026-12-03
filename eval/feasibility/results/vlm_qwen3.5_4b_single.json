@@ -1,0 +1,25 @@
+{
+  "model": "qwen3.5:4b",
+  "num_ctx": 8192,
+  "gpu_used_mib_before": 979,
+  "gpu_used_mib_after": 5008,
+  "loaded_models": [
+    {
+      "model": "qwen3.5:4b",
+      "size_mib": 3209,
+      "size_vram_mib": 3209
+    }
+  ],
+  "frames": [
+    {
+      "image": "0000330_02001_d_0000810.jpg",
+      "seconds": 179.75,
+      "load_seconds": 61.33,
+      "prompt_tokens": 1077,
+      "output_tokens": 700,
+      "valid_json": false,
+      "description": null,
+      "raw_if_invalid": "{\"caption\": \"Aerial view of an urban intersection with multiple vehicles and pedestrians.\", \"objects\": [{\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"taxi\", \"colour\": \"blue and white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"red\", \"action\": \"parked\", \"confidence\": 0.8}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"white\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type\": \"car\", \"colour\": \"black\", \"action\": \"driving\", \"confidence\": 0.9}, {\"type"
+    }
+  ]
+}

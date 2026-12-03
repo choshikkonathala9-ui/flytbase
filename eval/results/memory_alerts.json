@@ -1,0 +1,57 @@
+{
+ "daily_patrol": {
+  "with_memory": {
+   "alerts": {
+    "R1": 2,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "total_alerts": 5,
+   "entities": 8,
+   "visits": 5
+  },
+  "without_memory": {
+   "alerts": {
+    "R1": 2,
+    "R2": 1,
+    "R3": 1
+   },
+   "total_alerts": 4,
+   "entities": 12,
+   "visits": 7
+  }
+ },
+ "emergency": {
+  "with_memory": {
+   "alerts": {
+    "R1": 2,
+    "R2": 1,
+    "R5-altitude": 1,
+    "R5-battery": 1,
+    "R5-battery-critical": 1,
+    "R5-geofence": 1,
+    "R5-telemetry": 1,
+    "R6": 2
+   },
+   "total_alerts": 10,
+   "entities": 2,
+   "visits": 0
+  },
+  "without_memory": {
+   "alerts": {
+    "R1": 2,
+    "R2": 1,
+    "R5-altitude": 1,
+    "R5-battery": 1,
+    "R5-battery-critical": 1,
+    "R5-geofence": 1,
+    "R5-telemetry": 1,
+    "R6": 2
+   },
+   "total_alerts": 10,
+   "entities": 3,
+   "visits": 0
+  }
+ }
+}

@@ -1,0 +1,797 @@
+{
+ "about": "Labels for 59 frames sampled evenly from the 11 clips of data/scenarios/video_demo.yaml at 2 frames per second. Written by Claude Code from contact sheets of the frames, not by an independent human annotator: spot-check before relying on them. persons is null where a person could not be judged. vehicle_colours lists the body colour of each vehicle for sparse frames; 'grey/black' means a dark grey vehicle that is in shadow and either name is accepted.",
+ "frames": [
+  {
+   "source": "meva-0805",
+   "frame_no": 3,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0805",
+   "frame_no": 6,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0805",
+   "frame_no": 8,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0805",
+   "frame_no": 11,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0805",
+   "frame_no": 13,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0805",
+   "frame_no": 16,
+   "persons": null,
+   "vehicles": 8,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 4,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 7,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 10,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan",
+    "car_door_open"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 13,
+   "persons": 1,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan",
+    "person",
+    "car_door_open"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 16,
+   "persons": 1,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan",
+    "person",
+    "person_by_car"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 19,
+   "persons": 1,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan",
+    "person",
+    "person_by_car"
+   ]
+  },
+  {
+   "source": "meva-0820",
+   "frame_no": 22,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "red",
+    "grey"
+   ],
+   "tags": [
+    "red_pickup",
+    "grey_sedan"
+   ]
+  },
+  {
+   "source": "meva-1200",
+   "frame_no": 4,
+   "persons": null,
+   "vehicles": 14,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-1200",
+   "frame_no": 7,
+   "persons": null,
+   "vehicles": 14,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-1200",
+   "frame_no": 10,
+   "persons": null,
+   "vehicles": 14,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-1200",
+   "frame_no": 13,
+   "persons": null,
+   "vehicles": 14,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_day"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 3,
+   "persons": 1,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_jacket_person",
+    "person"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 5,
+   "persons": 1,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_jacket_person",
+    "person"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 8,
+   "persons": null,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_car_stopping"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 10,
+   "persons": null,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_car_stopping"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 13,
+   "persons": 1,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_jacket_person",
+    "person"
+   ]
+  },
+  {
+   "source": "meva-1730",
+   "frame_no": 15,
+   "persons": 1,
+   "vehicles": 9,
+   "count_quality": "dense",
+   "vehicle_colours": [],
+   "tags": [
+    "lot_evening",
+    "red_jacket_person",
+    "person"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 5,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 9,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 13,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 17,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 21,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 25,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-1745",
+   "frame_no": 29,
+   "persons": null,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [],
+   "tags": [
+    "far_road"
+   ]
+  },
+  {
+   "source": "meva-door",
+   "frame_no": 4,
+   "persons": null,
+   "vehicles": 0,
+   "count_quality": "sparse",
+   "vehicle_colours": [],
+   "tags": [
+    "door"
+   ]
+  },
+  {
+   "source": "meva-door",
+   "frame_no": 7,
+   "persons": 1,
+   "vehicles": 0,
+   "count_quality": "sparse",
+   "vehicle_colours": [],
+   "tags": [
+    "door",
+    "person",
+    "person_at_door"
+   ]
+  },
+  {
+   "source": "meva-door",
+   "frame_no": 10,
+   "persons": 1,
+   "vehicles": 0,
+   "count_quality": "sparse",
+   "vehicle_colours": [],
+   "tags": [
+    "door",
+    "person",
+    "person_at_door"
+   ]
+  },
+  {
+   "source": "meva-door",
+   "frame_no": 13,
+   "persons": 1,
+   "vehicles": 0,
+   "count_quality": "sparse",
+   "vehicle_colours": [],
+   "tags": [
+    "door",
+    "person",
+    "person_at_door"
+   ]
+  },
+  {
+   "source": "villa-2250",
+   "frame_no": 9,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2250",
+   "frame_no": 17,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2250",
+   "frame_no": 26,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2250",
+   "frame_no": 34,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2250",
+   "frame_no": 42,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2305",
+   "frame_no": 7,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2305",
+   "frame_no": 13,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2305",
+   "frame_no": 19,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2305",
+   "frame_no": 25,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2305",
+   "frame_no": 31,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2320",
+   "frame_no": 9,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2320",
+   "frame_no": 18,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2320",
+   "frame_no": 27,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2320",
+   "frame_no": 36,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2320",
+   "frame_no": 45,
+   "persons": 0,
+   "vehicles": 2,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2335",
+   "frame_no": 10,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial"
+   ]
+  },
+  {
+   "source": "villa-2335",
+   "frame_no": 20,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2335",
+   "frame_no": 30,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2335",
+   "frame_no": 39,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2335",
+   "frame_no": 49,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2350",
+   "frame_no": 9,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2350",
+   "frame_no": 17,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2350",
+   "frame_no": 25,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2350",
+   "frame_no": 33,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "sparse",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  },
+  {
+   "source": "villa-2350",
+   "frame_no": 41,
+   "persons": 0,
+   "vehicles": 1,
+   "count_quality": "uncertain",
+   "vehicle_colours": [
+    "grey/black"
+   ],
+   "tags": [
+    "grey_truck_orange_rack",
+    "aerial",
+    "villa_house"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "pool_frames": 59,
+ "summary": {
+  "clip": {
+   "hit_at_1": 0.571,
+   "precision_at_5": 0.59,
+   "average_precision": 0.548
+  },
+  "vlm_captions": {
+   "hit_at_1": 0.643,
+   "precision_at_5": 0.604,
+   "average_precision": 0.61
+  },
+  "gated_text": {
+   "hit_at_1": 0.429,
+   "precision_at_5": 0.355,
+   "average_precision": 0.389
+  },
+  "blip_captions": {
+   "hit_at_1": 0.357,
+   "precision_at_5": 0.393,
+   "average_precision": 0.449
+  },
+  "clip+vlm": {
+   "hit_at_1": 0.571,
+   "precision_at_5": 0.71,
+   "average_precision": 0.673
+  },
+  "share_of_labelled_frames_with_a_caption_when_gated": 0.051
+ },
+ "queries": [
+  {
+   "query": "a person walking",
+   "relevant_frames": 10,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.237
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.824
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.712
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.241
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.638
+   }
+  },
+  {
+   "query": "a person in a red jacket",
+   "relevant_frames": 4,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.083
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.25,
+    "average_precision": 0.278
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.5,
+    "average_precision": 0.28
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.118
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.148
+   }
+  },
+  {
+   "query": "a person stepping out of a car",
+   "relevant_frames": 2,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.325
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.833
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.5,
+    "average_precision": 0.208
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   }
+  },
+  {
+   "query": "a person at a door",
+   "relevant_frames": 3,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.667,
+    "average_precision": 0.625
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.667,
+    "average_precision": 0.696
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.333,
+    "average_precision": 0.216
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   }
+  },
+  {
+   "query": "a man wearing a black hoodie",
+   "relevant_frames": 3,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.333,
+    "average_precision": 0.507
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.06
+   },
+   "blip_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   }
+  },
+  {
+   "query": "a red pickup truck",
+   "relevant_frames": 7,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.2,
+    "average_precision": 0.351
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.4,
+    "average_precision": 0.469
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.183
+   },
+   "blip_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.667
+   }
+  },
+  {
+   "query": "a grey sedan",
+   "relevant_frames": 7,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.2,
+    "average_precision": 0.334
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.374
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.374
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.6,
+    "average_precision": 0.759
+   }
+  },
+  {
+   "query": "a grey off-road truck with an orange roof rack",
+   "relevant_frames": 25,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.825
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.891
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.746
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.2,
+    "average_precision": 0.293
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.923
+   }
+  },
+  {
+   "query": "a house with blue doors",
+   "relevant_frames": 17,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.966
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.731
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.2,
+    "average_precision": 0.228
+   },
+   "blip_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.8,
+    "average_precision": 0.867
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.893
+   }
+  },
+  {
+   "query": "a parking lot full of cars",
+   "relevant_frames": 16,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.4,
+    "average_precision": 0.458
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.988
+   },
+   "gated_text": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.776
+   },
+   "blip_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.97
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.78
+   }
+  },
+  {
+   "query": "an empty road with grass",
+   "relevant_frames": 7,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 1.0
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.161
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.138
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.138
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.4,
+    "average_precision": 0.384
+   }
+  },
+  {
+   "query": "a red car stopping in a parking lot",
+   "relevant_frames": 2,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.062
+   },
+   "vlm_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.208
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.047
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.039
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.148
+   }
+  },
+  {
+   "query": "a car with its door open",
+   "relevant_frames": 2,
+   "clip": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.325
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.833
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.174
+   },
+   "blip_captions": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.061
+   },
+   "clip+vlm": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 1.0,
+    "average_precision": 0.833
+   }
+  },
+  {
+   "query": "a view of a roof from above",
+   "relevant_frames": 3,
+   "clip": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.333,
+    "average_precision": 0.529
+   },
+   "vlm_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.333,
+    "average_precision": 0.363
+   },
+   "gated_text": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.0,
+    "average_precision": 0.038
+   },
+   "blip_captions": {
+    "hit_at_1": 1.0,
+    "precision_at_5": 0.667,
+    "average_precision": 0.758
+   },
+   "clip+vlm": {
+    "hit_at_1": 0.0,
+    "precision_at_5": 0.333,
+    "average_precision": 0.245
+   }
+  }
+ ]
+}

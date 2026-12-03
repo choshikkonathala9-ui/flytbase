@@ -1,0 +1,20 @@
+# Real clips played on the property's simulated clock (2026-12-01).
+# The footage has no clock and no telemetry: times and zones below are assumptions made
+# for the demo, not facts about the clips. docs/DATA_SOURCES.md has sources and licences.
+clips:
+  # Daytime: activity in a car park (MEVA, CC BY 4.0). These clips have annotation
+  # overlays burned in; see docs/DATA_SOURCES.md.
+  - {file: ../footage/meva/ex014-enter-vehicle.mp4, source: meva-0805, start: "2026-12-01T08:05:00", zone: driveway}
+  - {file: ../footage/meva/ex089-vehicle-dropsoff-person.mp4, source: meva-0820, start: "2026-12-01T08:20:00", zone: driveway}
+  - {file: ../footage/meva/ex039-open-facility-door.mp4, source: meva-1200, start: "2026-12-01T12:00:00", zone: driveway}
+  - {file: ../footage/meva/ex105-vehicle-stopping.mp4, source: meva-1730, start: "2026-12-01T17:30:00", zone: driveway}
+  - {file: ../footage/meva/ex020-exit-vehicle.mp4, source: meva-1745, start: "2026-12-01T17:45:00", zone: driveway}
+
+  # Night (quiet hours begin at 22:00): a person at the main gate, then an unknown
+  # vehicle on the driveway (aerial clips of one villa, Pexels).
+  - {file: ../footage/meva/ex010-enter-through-structure.mp4, source: meva-door, start: "2026-12-01T22:30:00", zone: main gate}
+  - {file: ../footage/pexels_villa/19120251-hd_1920_1080_50fps.mp4, source: villa-2250, start: "2026-12-01T22:50:00", zone: driveway}
+  - {file: ../footage/pexels_villa/19120255-hd_1920_1080_50fps.mp4, source: villa-2305, start: "2026-12-01T23:05:00", zone: driveway}
+  - {file: ../footage/pexels_villa/19120563-hd_1920_1080_50fps.mp4, source: villa-2320, start: "2026-12-01T23:20:00", zone: driveway}
+  - {file: ../footage/pexels_villa/19120564-hd_1920_1080_50fps.mp4, source: villa-2335, start: "2026-12-01T23:35:00", zone: driveway}
+  - {file: ../footage/pexels_villa/19120570-hd_1920_1080_50fps.mp4, source: villa-2350, start: "2026-12-01T23:50:00", zone: driveway}

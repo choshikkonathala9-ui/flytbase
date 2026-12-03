@@ -1,0 +1,296 @@
+{
+  "model": "qwen3.5:4b",
+  "scenario": "video_demo.db",
+  "entity_memory": true,
+  "questions": "video.json",
+  "passed": 6,
+  "total": 10,
+  "with_citations": 5,
+  "with_unverified_citations": 0,
+  "median_seconds": 3.8,
+  "cases": [
+    {
+      "question": "Was anyone at the main gate during the night, and when?",
+      "passed": true,
+      "seconds": 15.5,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "zone": "main gate",
+            "date": "",
+            "from_time": "22:00",
+            "to_time": "06:00"
+          }
+        }
+      ],
+      "cited": [
+        115
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, a person was spotted at the main gate during the night at 22:30 [F115]."
+    },
+    {
+      "question": "Is there a frame showing a person in a red jacket?",
+      "passed": true,
+      "seconds": 2.3,
+      "tool_calls": [
+        {
+          "name": "search_captions",
+          "args": {
+            "words": "red jacket"
+          }
+        }
+      ],
+      "cited": [
+        60
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, frame [F60] shows a person in a red jacket walking near parked cars at the driveway on 2026-12-01 at 17:30."
+    },
+    {
+      "question": "Did anyone step out of a car? When?",
+      "passed": false,
+      "seconds": 3.8,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "person"
+          }
+        },
+        {
+          "name": "search_captions",
+          "args": {
+            "words": "person car step out"
+          }
+        },
+        {
+          "name": "search_by_appearance",
+          "args": {
+            "description": "person stepping out of car"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [
+        "08:2"
+      ],
+      "forbidden_found": [
+        "^no\\b",
+        "no one"
+      ],
+      "error": null,
+      "answer": "No one was recorded stepping out of a car in the available footage. The search for frames containing \"person stepping out of car\" returned no results."
+    },
+    {
+      "question": "Was there a red pickup truck, and when?",
+      "passed": true,
+      "seconds": 2.4,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "truck",
+            "colour": "red"
+          }
+        }
+      ],
+      "cited": [
+        20
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, there was a red pickup truck on 2026-12-01 at 08:20 at the driveway [F20]."
+    },
+    {
+      "question": "Was a white pickup truck seen, and when?",
+      "passed": false,
+      "seconds": 1.8,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "truck",
+            "colour": "white"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [
+        "17:3"
+      ],
+      "forbidden_found": [
+        "^no\\b"
+      ],
+      "error": null,
+      "answer": "No white pickup truck was seen in the records."
+    },
+    {
+      "question": "Was there a person on the driveway in the evening?",
+      "passed": false,
+      "seconds": 7.6,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "person",
+            "zone": "driveway",
+            "date": "2026-12-01",
+            "from_time": "18:00",
+            "to_time": "22:00"
+          }
+        },
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "person",
+            "zone": "driveway",
+            "date": "2026-12-01",
+            "from_time": "18:00",
+            "to_time": "24:00"
+          }
+        },
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "person",
+            "zone": "driveway",
+            "date": "2026-12-01",
+            "from_time": "18:00",
+            "to_time": "23:59"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [
+        "17:3"
+      ],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "There was no person on the driveway in the evening."
+    },
+    {
+      "question": "Show me a frame with a truck that has an orange roof rack.",
+      "passed": true,
+      "seconds": 5.7,
+      "tool_calls": [
+        {
+          "name": "search_by_appearance",
+          "args": {
+            "description": "a truck with an orange roof rack"
+          }
+        },
+        {
+          "name": "search_captions",
+          "args": {
+            "words": "orange roof rack",
+            "date": "2026-12-01",
+            "from_time": "22:50",
+            "to_time": "23:35"
+          }
+        }
+      ],
+      "cited": [
+        155,
+        165,
+        212,
+        242,
+        252
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Frame [F155] from 2026-12-01 at 22:50:15 shows a gray off-road truck with an orange roof rack parked on the driveway. Frames [F165], [F212], [F242], and [F252] also show trucks with orange roof racks in similar settings."
+    },
+    {
+      "question": "How many different vehicles were on the driveway between 22:30 and 23:59?",
+      "passed": false,
+      "seconds": 3.3,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "date": "2026-12-01",
+            "from_time": "22:30",
+            "to_time": "23:59",
+            "zone": "driveway"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [
+        "(?<![\\d:])[12](?![\\d:])"
+      ],
+      "forbidden_found": [
+        "(?<![\\d:])([3-9]|1\\d)(?![\\d:])"
+      ],
+      "error": null,
+      "answer": "There were 9 different vehicles on the driveway between 22:30 and 23:59."
+    },
+    {
+      "question": "Was there an unknown vehicle on the driveway at night?",
+      "passed": true,
+      "seconds": 4.0,
+      "tool_calls": [
+        {
+          "name": "list_alerts",
+          "args": {
+            "zone": "driveway",
+            "minimum_severity": "info"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, there were unknown vehicles on the driveway at night. An unknown black truck was seen at 22:50 and again at 23:05 and 23:35. An unknown blue truck was seen at 23:20 and 23:50. An unknown grey car was seen at 23:20 and 23:50. An unknown black car was seen at 23:35."
+    },
+    {
+      "question": "What was seen at the main gate?",
+      "passed": true,
+      "seconds": 1.8,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "zone": "main gate"
+          }
+        }
+      ],
+      "cited": [
+        115
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "At the main gate, one person was seen at 22:30 [F115]."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+quiet_hours:
+  start: "22:00"
+  end: "06:00"
+
+thresholds:
+  loiter_seconds: 60
+  repeat_visits: 2
+  low_battery_pct: 25
+  critical_battery_pct: 10
+  min_altitude_m: 10
+  max_altitude_m: 120
+
+memory:
+  # A person or animal seen again in the same zone within this time is the same one.
+  track_minutes: 5
+  # A vehicle can be matched to an earlier sighting up to this long ago.
+  vehicle_match_hours: 24
+  # A vehicle unseen for longer than this is counted as a new visit when it reappears.
+  visit_gap_hours: 6
+  # Repeated "entering" or "leaving" frames closer than this are one movement.
+  visit_debounce_minutes: 5
+
+telemetry:
+  # A frame needs a telemetry sample no further from it in time than this.
+  max_age_seconds: 10
+
+# required: actions every recommendation for this rule includes (also the offline fallback).
+# optional: further actions the agent may choose. Anything else it suggests is removed.
+rules:
+  R1:
+    severity: medium
+    cooldown_minutes: 30
+    recommendation: Hold the drone over the zone and check the live view.
+    required: [hover_and_observe]
+    optional: [capture_closer_view, switch_on_spotlight, notify_owner]
+  R2:
+    severity: high
+    cooldown_minutes: 30
+    recommendation: Keep tracking the person, switch on lights and notify the owner now.
+    required: [notify_owner, hover_and_observe]
+    optional: [capture_closer_view, switch_on_spotlight, play_audio_warning]
+  R3:
+    severity: medium
+    cooldown_minutes: 60
+    recommendation: Capture a closer view of the vehicle and ask the owner to confirm it.
+    required: [capture_closer_view]
+    optional: [hover_and_observe, notify_owner, log_only]
+  R4:
+    severity: info
+    cooldown_minutes: 60
+    recommendation: Add to the daily report; ask the owner whether the vehicle is expected.
+    required: [log_only]
+    optional: [notify_owner, capture_closer_view]
+  R5-battery:
+    severity: high
+    cooldown_minutes: 15
+    recommendation: Finish the current observation and return to the dock.
+    required: [return_to_dock]
+    optional: [notify_owner]
+  R5-battery-critical:
+    severity: critical
+    cooldown_minutes: 5
+    recommendation: Return to the dock immediately and warn the owner that coverage will pause.
+    required: [return_to_dock, notify_owner]
+    optional: []
+  R5-altitude:
+    severity: high
+    cooldown_minutes: 10
+    recommendation: Bring the drone back inside the permitted altitude range.
+    required: [correct_flight_path]
+    optional: [notify_owner, return_to_dock]
+  R5-geofence:
+    severity: high
+    cooldown_minutes: 10
+    recommendation: Return inside the property geofence.
+    required: [correct_flight_path]
+    optional: [notify_owner, return_to_dock]
+  R5-telemetry:
+    severity: high
+    cooldown_minutes: 5
+    recommendation: Check the drone link; treat drone position as unknown until telemetry returns.
+    required: [notify_owner]
+    optional: [return_to_dock]
+  R6:
+    severity: critical
+    cooldown_minutes: 10
+    recommendation: Alert the owner and emergency services, and keep a safe distance.
+    required: [contact_emergency_services, notify_owner]
+    optional: [hover_and_observe, play_audio_warning]

@@ -1,0 +1,79 @@
+{
+  "weights": "yolo26n.pt",
+  "imgsz": 1280,
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "torch": "2.14.1+cu130",
+  "torch_peak_mib": 112,
+  "gpu_used_mib": 1318,
+  "frames": [
+    {
+      "image": "0000001_05249_d_0000009.jpg",
+      "ms": 35.8,
+      "counts": {
+        "car": 44,
+        "person": 2,
+        "motorcycle": 1,
+        "bus": 2,
+        "truck": 1
+      }
+    },
+    {
+      "image": "0000074_10218_d_0000020.jpg",
+      "ms": 35.1,
+      "counts": {
+        "person": 29,
+        "car": 2,
+        "handbag": 1,
+        "bus": 1
+      }
+    },
+    {
+      "image": "0000133_00846_d_0000143.jpg",
+      "ms": 30.0,
+      "counts": {
+        "bus": 2,
+        "car": 10
+      }
+    },
+    {
+      "image": "0000182_01653_d_0000040.jpg",
+      "ms": 26.7,
+      "counts": {
+        "car": 7,
+        "person": 4
+      }
+    },
+    {
+      "image": "0000235_00932_d_0000003.jpg",
+      "ms": 26.2,
+      "counts": {
+        "car": 3
+      }
+    },
+    {
+      "image": "0000282_04000_d_0000009.jpg",
+      "ms": 30.0,
+      "counts": {
+        "car": 2,
+        "truck": 1,
+        "bus": 1
+      }
+    },
+    {
+      "image": "0000330_02001_d_0000810.jpg",
+      "ms": 26.8,
+      "counts": {
+        "car": 24,
+        "person": 7,
+        "motorcycle": 1
+      }
+    },
+    {
+      "image": "9999947_00000_d_0000015.jpg",
+      "ms": 67.1,
+      "counts": {
+        "car": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone Security Analyst</title>
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1b1f24; --muted: #5b6573; --line: #d9dee5;
+  --accent: #1f5fae; --accent-ink: #ffffff; --info: #2f6f9f; --medium: #b8860b; --high: #c4551d; --critical: #b3261e;
+  --good: #1d7a46; --bad: #b3261e; --soft: #eef2f7; --bar: #3b78c3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181d; --panel: #1c2128; --ink: #e6eaef; --muted: #9aa5b3; --line: #313945;
+    --accent: #6aa5ec; --accent-ink: #0d1117; --info: #6fb0e3; --medium: #e3b341; --high: #f0883e; --critical: #ff7b72;
+    --good: #56d364; --bad: #ff7b72; --soft: #232a33; --bar: #5b9bea;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181d; --panel: #1c2128; --ink: #e6eaef; --muted: #9aa5b3; --line: #313945;
+  --accent: #6aa5ec; --accent-ink: #0d1117; --info: #6fb0e3; --medium: #e3b341; --high: #f0883e; --critical: #ff7b72;
+  --good: #56d364; --bad: #ff7b72; --soft: #232a33; --bar: #5b9bea;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { padding: 14px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); max-width: 1100px; margin: 0 auto; }
+h1 { font-size: 20px; margin: 0; }
+.sub { color: var(--muted); font-size: 13px; margin: 2px 0 10px; }
+.banner { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; font: inherit; color: var(--muted); cursor: pointer; }
+nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+main { max-width: 1100px; margin: 0 auto; padding: 14px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+section[hidden] { display: none; }
+h2 { font-size: 17px; margin: 18px 0 6px; } h3 { font-size: 15px; margin: 14px 0 4px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 10px 0; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.stat b { display: block; font-size: 24px; } .stat span { color: var(--muted); font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+button.chip, select, input[type=text], input[type=time] { font: inherit; padding: 6px 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+button.chip { cursor: pointer; }
+button.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.cols { display: grid; gap: 14px; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+@media (max-width: 800px) { .cols { grid-template-columns: 1fr; } }
+.frame { width: 100%; aspect-ratio: 16 / 9; background: #0003; border-radius: 8px; object-fit: contain; display: block; }
+.placeholder { width: 100%; aspect-ratio: 16 / 9; background: var(--soft); border: 1px dashed var(--line); border-radius: 8px; display: grid; place-items: center; color: var(--muted); font-size: 13px; text-align: center; padding: 10px; }
+input[type=range] { width: 100%; }
+.tag { display: inline-block; border-radius: 6px; padding: 0 7px; font-size: 12px; font-weight: 600; color: #fff; }
+.INFO { background: var(--info); } .MEDIUM { background: var(--medium); } .HIGH { background: var(--high); } .CRITICAL { background: var(--critical); }
+.muted { color: var(--muted); } .small { font-size: 12.5px; }
+.ok { color: var(--good); font-weight: 600; } .no { color: var(--bad); font-weight: 600; }
+.cite { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; background: var(--soft); border-radius: 5px; padding: 0 5px; cursor: pointer; border: 0; color: var(--accent); }
+.card { border-top: 1px solid var(--line); padding: 10px 0; }
+.bars div.bar { display: grid; grid-template-columns: 190px 1fr 70px; gap: 8px; align-items: center; margin: 3px 0; font-size: 13px; }
+.bars .track { background: var(--soft); border-radius: 4px; height: 14px; } .bars .fill { background: var(--bar); height: 14px; border-radius: 4px; }
+@media (max-width: 600px) { .bars div.bar { grid-template-columns: 110px 1fr 56px; } }
+.thumb { width: 96px; border-radius: 5px; display: block; }
+.hit { display: flex; gap: 10px; border-top: 1px solid var(--line); padding: 8px 0; }
+.event { padding: 4px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+details { margin: 6px 0; } summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Drone Security Analyst Agent</h1>
+  <p class="sub">Prototype for a docked drone that monitors a fixed property. Interactive replay of recorded runs.</p>
+  <div class="banner">This page replays runs recorded on a laptop (a 4B vision-language model, YOLO26 and CLIP, all local). The models are not running here: the agent's answers are the ones it gave during testing, including the wrong ones. The live system runs from the repository (see README). Footage: MEVA dataset (Kitware and IARPA, CC BY 4.0) and Ahmet Kurt on Pexels; the clock, zones and telemetry are simulated.</div>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<main id="main"></main>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hhmm = ts => ts.slice(11, 19);
+const dayhm = ts => ts.slice(0, 10) + ' ' + ts.slice(11, 16);
+const zoneName = z => ({main_gate:'main gate',perimeter_fence:'perimeter fence'}[z] || (z || 'unknown').replace(/_/g, ' '));
+const V = DATA.video;
+const framesById = new Map(V.frames.map(f => [f.id, f]));
+const clipOf = f => V.clips.find(c => c.source === f.source);
+
+const TABS = [
+  ['overview', 'Overview'], ['replay', 'Video replay'], ['search', 'Search'], ['alerts', 'Alerts and advice'],
+  ['ask', 'Ask the agent'], ['scen', 'Text scenarios'], ['exp', 'Experiments'],
+];
+const state = { tab: 'overview', clip: V.clips.find(c => c.source === 'villa-2250').source, idx: 0, alertSet: 'video', scen: 0, askSet: 0, q: '', obj: '', zone: '', from: '', to: '' };
+
+function setTab(t) { state.tab = t; render(); window.scrollTo(0, 0); }
+function openFrame(id) {
+  const f = framesById.get(id); if (!f) return;
+  state.clip = f.source; state.idx = shown(f.source).findIndex(x => x.id >= id); if (state.idx < 0) state.idx = 0;
+  setTab('replay');
+}
+window.openFrame = openFrame; window.setTab = setTab;
+
+// Frames that have an image in this page (all others are in the saved index, not shown here).
+function shown(source) { return V.frames.filter(f => f.source === source && f.img); }
+function placeholder(f) {
+  const withheld = f && f.source === 'meva-door';
+  return `<div class="placeholder">${withheld ? 'Image withheld: close-up of a person' : 'No image kept for this frame'}</div>`;
+}
+function eventsFor(frameId) { return V.events.filter(e => e.frame_id === frameId); }
+function alertsFor(frameId) { return V.alerts.filter(a => a.frame_id === frameId); }
+function sevTag(s) { return `<span class="tag ${esc(s)}">${esc(s)}</span>`; }
+function citeBtn(id) { return `<button class="cite" onclick="openFrame(${id})">F${id}</button>`; }
+
+const views = {
+  overview() {
+    const n = V.frames.length, ev = V.events.length, al = V.alerts.length;
+    return `
+    <div class="grid">
+      <div class="stat"><b>${n}</b><span>video frames indexed</span></div>
+      <div class="stat"><b>${V.clips.length}</b><span>clips, ${Math.round(V.clips.reduce((s,c)=>s + (Date.parse(c.end)-Date.parse(c.start))/1000, 0))} s of video</span></div>
+      <div class="stat"><b>${ev}</b><span>events logged</span></div>
+      <div class="stat"><b>${al}</b><span>alerts raised</span></div>
+      <div class="stat"><b>246</b><span>automated tests pass</span></div>
+    </div>
+    <div class="panel"><h3>What it does</h3>
+      <p>The agent reads frames and drone telemetry, logs what it sees with context ("Blue Ford F150 spotted at garage, 12:00."), raises alerts from predefined rules ("Person loitering at main gate, 00:01."), keeps a frame-by-frame index that can be searched by time, object, zone or words, and answers questions and follow-ups, citing the frames it used.</p>
+      <p><b>Rules raise alerts; the language model only explains, recommends and answers.</b> A model mistake can therefore not create or hide an alert.</p></div>
+    <div class="panel"><h3>Alert rules</h3><div class="tablewrap"><table>
+      <tr><th>Rule</th><th>Trigger</th><th>Severity</th></tr>
+      <tr><td>R1 / R2</td><td>Person in a restricted zone during quiet hours (22:00 to 06:00) / stays longer than 60 s</td><td>Medium / High</td></tr>
+      <tr><td>R3</td><td>Unknown vehicle on the property during quiet hours</td><td>Medium</td></tr>
+      <tr><td>R4</td><td>The same vehicle enters twice in a day</td><td>Info</td></tr>
+      <tr><td>R5</td><td>Drone safety: battery, altitude, geofence, lost telemetry</td><td>High / Critical</td></tr>
+      <tr><td>R6</td><td>Fire or smoke (text frames only)</td><td>Critical</td></tr></table></div></div>
+    <div class="panel"><h3>How a frame flows</h3>
+      <p class="small">Frame and telemetry, then detector and tracker (every frame), then the keyframe gate decides whether the slow vision model captions it, then entity memory (is this the same vehicle?), then the rule engine, then the index and the agent's seven read-only tools. Text frames and video frames share everything after perception.</p></div>
+    <div class="panel"><h3>Where to look</h3>
+      <div class="row"><button class="chip" onclick="setTab('replay')">Replay a clip</button><button class="chip" onclick="setTab('search')">Search the record</button><button class="chip" onclick="setTab('alerts')">Alerts and advice</button><button class="chip" onclick="setTab('ask')">Recorded agent answers</button><button class="chip" onclick="setTab('exp')">Experiment results</button></div></div>`;
+  },
+
+  replay() {
+    const clip = V.clips.find(c => c.source === state.clip);
+    const list = shown(clip.source);
+    state.idx = Math.max(0, Math.min(state.idx, Math.max(list.length - 1, 0)));
+    const f = list[state.idx] || V.frames.find(x => x.source === clip.source);
+    const evs = f ? eventsFor(f.id) : [], als = f ? alertsFor(f.id) : [];
+    const clipEvents = V.events.filter(e => { const fr = framesById.get(e.frame_id); return fr && fr.source === clip.source; });
+    return `
+    <div class="row">${V.clips.map(c => `<button class="chip" aria-pressed="${c.source === clip.source}" onclick="state.clip='${c.source}';state.idx=0;render()">${hhmm(c.start).slice(0,5)} ${esc(zoneName(c.zone))}</button>`).join('')}</div>
+    <p class="muted small">${esc(clip.title)}. Simulated time ${esc(dayhm(clip.start))}, zone ${esc(zoneName(clip.zone))}. Source: ${esc(clip.credit)}. ${clip.frames} frames at 2 per second; ${list.length} are kept here.</p>
+    <div class="cols"><div>
+      ${f && f.img ? `<img class="frame" alt="Frame ${f.id}" src="${f.img}">` : placeholder(f)}
+      ${list.length > 1 ? `<input type="range" min="0" max="${list.length - 1}" value="${state.idx}" aria-label="Frame" oninput="state.idx=+this.value;render()">` : ''}
+      <div class="row small muted"><span>Frame ${f ? citeBtn(f.id) : ''}</span><span>${f ? esc(hhmm(f.ts)) : ''}</span><span>${state.idx + 1} of ${list.length}</span></div>
+    </div><div>
+      <h3 style="margin-top:0">Description</h3>
+      <p>${f ? esc(f.description) : ''}</p>
+      <p class="small muted">A caption (when present) is written by the vision model, given the detector's counts. Frames between keyframes show the detector's counts, and a frame that is logged between keyframes quotes the latest caption, dated.</p>
+      <h3>Logged on this frame</h3>
+      ${evs.length ? evs.map(e => `<div class="event">${esc(e.message)} <span class="muted small">(object E${e.entity_id})</span></div>`).join('') : '<p class="muted small">Nothing logged on this frame. The detector looked at it; objects are logged when confirmed and then every 20 s.</p>'}
+      ${als.map(a => `<div class="event">${sevTag(a.severity)} ${esc(a.message)} <span class="muted small">${esc(a.rule)}</span><div class="small muted">${esc(a.playbook)}</div></div>`).join('')}
+    </div></div>
+    <details><summary>All ${clipEvents.length} events in this clip</summary>${clipEvents.map(e => `<div class="event">${citeBtn(e.frame_id)} ${esc(hhmm(e.ts))} ${esc(e.message)}</div>`).join('') || '<p class="muted">None.</p>'}</details>`;
+  },
+
+  search() {
+    const types = [...new Set(V.events.map(e => e.object_type))].sort();
+    const zones = [...new Set(V.events.map(e => e.zone).filter(Boolean))].sort();
+    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const inTime = ts => { const t = ts.slice(11, 16); return (!state.from || t >= state.from) && (!state.to || t <= state.to); };
+    const hits = V.events.filter(e => {
+      const f = framesById.get(e.frame_id);
+      const hay = (e.message + ' ' + (f ? f.description : '')).toLowerCase();
+      return (!state.obj || e.object_type === state.obj) && (!state.zone || e.zone === state.zone) && inTime(e.ts) && words.every(w => hay.includes(w));
+    });
+    return `
+    <p class="muted small">Searches the logged events and the frame captions in the recorded index, as the agent's <code>search_events</code> and <code>search_captions</code> tools do (all words must appear). Image-similarity search (CLIP) needs the model and runs from the repository.</p>
+    <div class="row">
+      <input type="text" id="q" placeholder="words, e.g. red jacket" value="${esc(state.q)}" oninput="state.q=this.value;state.focus='q';render()" style="flex:1;min-width:160px">
+      <select onchange="state.obj=this.value;render()"><option value="">any object</option>${types.map(t => `<option ${t === state.obj ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+      <select onchange="state.zone=this.value;render()"><option value="">any zone</option>${zones.map(z => `<option value="${esc(z)}" ${z === state.zone ? 'selected' : ''}>${esc(zoneName(z))}</option>`).join('')}</select>
+      <label class="small muted">from <input type="time" value="${state.from}" onchange="state.from=this.value;render()"></label>
+      <label class="small muted">to <input type="time" value="${state.to}" onchange="state.to=this.value;render()"></label>
+    </div>
+    <p><b>${hits.length}</b> of ${V.events.length} events</p>
+    ${hits.slice(0, 60).map(e => { const f = framesById.get(e.frame_id); return `<div class="hit">${f && f.img ? `<img class="thumb" alt="" src="${f.img}">` : ''}<div><div>${citeBtn(e.frame_id)} ${esc(dayhm(e.ts))} ${esc(e.message)}</div><div class="small muted">${esc(f ? f.description.slice(0, 220) : '')}</div></div></div>`; }).join('')}
+    ${hits.length > 60 ? '<p class="muted small">First 60 shown.</p>' : ''}`;
+  },
+
+  alerts() {
+    const sets = [['video', 'Real video', V.alerts], ...DATA.scenarios.map((s, i) => [String(i), s.name === 'daily_patrol' ? 'Daily patrol (text)' : 'Emergency (text)', s.alerts])];
+    const cur = sets.find(s => s[0] === state.alertSet) || sets[0];
+    return `
+    <div class="row">${sets.map(s => `<button class="chip" aria-pressed="${s[0] === cur[0]}" onclick="state.alertSet='${s[0]}';render()">${esc(s[1])}</button>`).join('')}</div>
+    <p class="muted small">The alert and the playbook line come from the rules. The assessment is written by the language model; the actions are limited to a fixed list per rule, and a critical battery forces a return to dock. The assessment wording can overstate or invent detail: read it as advice, not fact.</p>
+    ${cur[2].map(a => `<div class="panel">
+      <div class="row">${sevTag(a.severity)} <b>${esc(a.message)}</b> <span class="muted small">${esc(a.rule)} · ${esc(dayhm(a.ts))}</span> ${cur[0] === 'video' ? citeBtn(a.frame_id) : ''}</div>
+      <div class="small"><span class="muted">Playbook:</span> ${esc(a.playbook)}</div>
+      ${a.advice ? `<div class="small"><span class="muted">Model advice (${esc(a.advice.source)}):</span> ${esc(a.advice.assessment)}</div>
+      <div class="small"><span class="muted">Actions:</span> ${a.advice.actions.map(x => esc(x.replace(/_/g, ' '))).join(', ')}${a.advice.adjustments.length ? `<br><span class="muted">Guard:</span> ${a.advice.adjustments.map(esc).join('; ')}` : ''}</div>` : ''}
+    </div>`).join('')}`;
+  },
+
+  ask() {
+    const set = DATA.answers[state.askSet];
+    return `
+    <p class="muted small">Recorded answers from the local model to fixed questions. The mark is an automatic pattern check, so read the answer yourself. These were development questions: prompts and tools were changed while using them, so unseen questions would score lower.</p>
+    <div class="row">${DATA.answers.map((s, i) => `<button class="chip" aria-pressed="${i === state.askSet}" onclick="state.askSet=${i};render()">${esc(s.set)} (${s.passed}/${s.total})</button>`).join('')}</div>
+    ${set.cases.map(c => `<div class="card">
+      <div><b>${esc(c.question)}</b> <span class="${c.passed ? 'ok' : 'no'}">${c.passed ? 'passed' : 'failed'}</span> <span class="muted small">${c.seconds} s</span></div>
+      <div style="margin:4px 0">${esc(c.answer).replace(/\[F(\d+)\]/g, (m, n) => set.set === 'Real video' ? `<button class="cite" onclick="openFrame(${n})">F${n}</button>` : m)}</div>
+      <div class="small muted">tools: ${c.tools.map(esc).join(', ') || 'none'}</div></div>`).join('')}`;
+  },
+
+  scen() {
+    const sc = DATA.scenarios[state.scen];
+    return `
+    <div class="row">${DATA.scenarios.map((s, i) => `<button class="chip" aria-pressed="${i === state.scen}" onclick="state.scen=${i};render()">${s.name === 'daily_patrol' ? 'Daily patrol' : 'Emergency'}</button>`).join('')}</div>
+    <p class="muted small">Text-simulated frames and telemetry, as in the brief ("Frame 1: Blue truck at gate", "Time: 00:01, Location: Gate"). Same pipeline and rules as the video.</p>
+    <div class="cols"><div>
+      <h3 style="margin-top:0">Frames, logs and alerts</h3>
+      ${sc.frames.map(f => { const evs = sc.events.filter(e => e.frame_id === f.id), al = sc.alerts.filter(a => a.frame_id === f.id);
+        return `<div class="card"><div><b>${esc(dayhm(f.ts))}</b> ${esc(f.description)} <span class="muted small">${esc(zoneName(f.zone))}${f.battery_pct != null ? ' · battery ' + Math.round(f.battery_pct) + '%' : ''}</span></div>
+        ${evs.map(e => `<div class="small">LOG ${esc(e.message)}</div>`).join('')}
+        ${al.map(a => `<div class="small">${sevTag(a.severity)} ${esc(a.message)} <span class="muted">${esc(a.rule)}</span></div>`).join('')}</div>`; }).join('')}
+    </div><div>
+      <h3 style="margin-top:0">Summary written by the model</h3>
+      ${sc.summaries.map(s => `<div class="panel"><b>${esc(s.day)}</b><p>${esc(s.headline)}</p>${s.sections.map(x => `<div class="small"><span class="muted">${esc(x.title)}:</span> ${esc(x.text)}</div>`).join('')}</div>`).join('')}
+      <p class="muted small">Summaries are the weakest feature: they can leave facts out. The alert counts are printed from code beside every summary.</p>
+      <h3>Remembered objects</h3>
+      <div class="tablewrap"><table><tr><th>#</th><th>Object</th><th>Seen</th></tr>${sc.entities.map(e => `<tr><td>${e.id}</td><td>${esc([e.colour, e.make_model || e.object_type].filter(Boolean).join(' '))}${e.known_as ? ' (' + esc(e.known_as) + ')' : ''}</td><td>${esc(e.first_seen.slice(5, 16))} to ${esc(e.last_seen.slice(5, 16))}</td></tr>`).join('')}</table></div>
+    </div></div>`;
+  },
+
+  exp() {
+    const X = DATA.experiments, bar = (label, v, max, text) => `<div class="bar"><span>${esc(label)}</span><div class="track"><div class="fill" style="width:${Math.max(1, 100 * v / max)}%"></div></div><span>${esc(text)}</span></div>`;
+    const g = X.gating.gated, e = X.gating.every;
+    const r = X.retrieval, rr = [['CLIP', r.clip], ['Captions (every frame)', r.vlm_captions], ['BLIP captions', r.blip_captions], ['CLIP + captions fused', r['clip+vlm']], ['Captions after a gated run', r.gated_text]];
+    const m = X.memory_alerts.daily_patrol, p = X.perception, re = X.reid_compare;
+    return `
+    <p class="muted small">Every figure comes from a script in <code>eval/</code>. The 59 evaluation frames were labelled by the AI assistant that built the system, not by an independent person; spot-check before trusting scores.</p>
+    <div class="panel"><h3>Keyframe gating: same clips, same events, same alerts</h3><div class="bars">
+      ${bar('Gated: work (s)', g.wall_seconds, e.wall_seconds, g.wall_seconds + ' s')}
+      ${bar('Caption every frame (s)', e.wall_seconds, e.wall_seconds, e.wall_seconds + ' s')}
+      ${bar('Gated: captions made', g.captions, e.captions, g.captions)}
+      ${bar('Every frame: captions made', e.captions, e.captions, e.captions)}</div>
+      <p class="small">179 s of video. Gated runs at ${g.seconds_of_video_per_second_of_work}× real time, captioning every frame at ${e.seconds_of_video_per_second_of_work}×. Cost: only 5% of frames carry their own caption, so word search over a gated index is weaker.</p></div>
+    <div class="panel"><h3>Finding a frame from words (14 queries, 59 frames): right frames in the top five</h3><div class="bars">
+      ${rr.map(([n, s]) => bar(n, s.precision_at_5, 1, Math.round(100 * s.precision_at_5) + '%')).join('')}</div>
+      <p class="small">No method wins every query. CLIP is best at scene words, captions at actions and clothing; fusing them is best on average. BLIP's short generic captions were the weakest.</p></div>
+    <div class="panel"><h3>Scale: synthetic frames through the whole pipeline</h3><div class="tablewrap"><table>
+      <tr><th>Frames</th><th>Ingest</th><th>Database</th><th>Slowest agent tool</th><th>Image search</th></tr>
+      ${X.scale.map(s => `<tr><td>${s.frames.toLocaleString()}</td><td>${Math.round(s.frames_per_second)} frames/s</td><td>${s.database_mb} MB</td><td>${Math.max(...Object.entries(s.queries).filter(([k]) => k.startsWith('agent')).map(([, v]) => v.median_ms)).toFixed(0)} ms</td><td>${s.queries.visual_search_each_time.median_ms.toFixed(0)} ms</td></tr>`).join('')}</table></div>
+      <p class="small">Image search was the bottleneck (257 ms at 10,000 frames when it read vectors from the database every time); keeping them in memory gives ${X.scale_visual[2].later_searches.median_ms.toFixed(0)} ms at 100,000.</p></div>
+    <div class="panel"><h3>Entity memory on and off</h3><div class="tablewrap"><table>
+      <tr><th></th><th>With memory</th><th>Without</th></tr>
+      <tr><td>Alerts, daily scenario</td><td>${m.with_memory.total_alerts}</td><td>${m.without_memory.total_alerts} (the "entered twice" alert is lost)</td></tr>
+      <tr><td>Objects remembered</td><td>${m.with_memory.entities}</td><td>${m.without_memory.entities}</td></tr>
+      <tr><td>Video: distinct vehicles logged for one parked truck</td><td>${re.baseline.villa_objects_logged} (tracker only), ${re['reid_0.80'].villa_objects_logged} (with appearance matching)</td><td>truth: 1 or 2</td></tr></table></div></div>
+    <div class="panel"><h3>Detector or vision model for counts?</h3>
+      <p class="small">Sparse frames: detector exact on ${Math.round(100 * p.counts.detector_vehicles.exact_match)}% of vehicle counts, vision model alone ${Math.round(100 * p.counts.vlm_alone_vehicles.exact_match)}%. Crowded car park: the vision model counted 7 to 11 vehicles where the detector counted 11 to 21 (at least 14 were visible in one scene). The detector takes ${p.detector_ms_per_frame} ms per frame, the vision model ${p.vlm_structured_seconds_median} s. Pixel colour was right for ${Math.round(100 * p.colour.pixels.box_correct)}% of vehicles.</p></div>`;
+  },
+};
+
+function render() {
+  $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" aria-selected="${k === state.tab}" onclick="setTab('${k}')">${l}</button>`).join('');
+  $('#main').innerHTML = `<section>${views[state.tab]()}</section>`;
+  if (state.focus === 'q') { const q = $('#q'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } state.focus = null; }
+}
+// A link can open a tab directly: index.html#alerts, or #replay/meva-0820/9 (clip and frame position).
+const [hashTab, hashClip, hashIdx] = location.hash.slice(1).split('/');
+if (TABS.some(t => t[0] === hashTab)) state.tab = hashTab;
+if (hashClip && V.clips.some(c => c.source === hashClip)) { state.clip = hashClip; state.idx = +hashIdx || 0; }
+render();
+</script>
+</body>
+</html>

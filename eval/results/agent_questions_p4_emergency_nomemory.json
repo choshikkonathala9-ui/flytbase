@@ -1,0 +1,181 @@
+{
+  "model": "qwen3.5:4b",
+  "scenario": "emergency",
+  "entity_memory": false,
+  "questions": "emergency.json",
+  "passed": 8,
+  "total": 8,
+  "with_citations": 6,
+  "with_unverified_citations": 0,
+  "median_seconds": 2.1,
+  "cases": [
+    {
+      "question": "Was there a fire?",
+      "passed": true,
+      "seconds": 2.1,
+      "tool_calls": [
+        {
+          "name": "search_events",
+          "args": {
+            "object_type": "fire"
+          }
+        }
+      ],
+      "cited": [
+        4
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, a fire was recorded on 2026-12-02 at 01:03 in the garage [F4]."
+    },
+    {
+      "question": "How low did the drone battery get?",
+      "passed": true,
+      "seconds": 1.8,
+      "tool_calls": [
+        {
+          "name": "drone_status",
+          "args": {}
+        }
+      ],
+      "cited": [
+        5
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "The drone battery reached its lowest level at 6% on 2026-12-02 at 01:04 [F5]."
+    },
+    {
+      "question": "Did the drone lose telemetry at any point?",
+      "passed": true,
+      "seconds": 1.6,
+      "tool_calls": [
+        {
+          "name": "drone_status",
+          "args": {}
+        }
+      ],
+      "cited": [
+        6
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, the drone lost telemetry at 2026-12-02 01:05 [F6]."
+    },
+    {
+      "question": "Which critical alerts were raised?",
+      "passed": true,
+      "seconds": 2.5,
+      "tool_calls": [
+        {
+          "name": "list_alerts",
+          "args": {
+            "minimum_severity": "critical"
+          }
+        }
+      ],
+      "cited": [
+        2,
+        3,
+        4
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "The critical alerts raised were:\n- Drone battery critical (9%) at 01:01 [F2]\n- Smoke reported at garage at 01:02 [F3]\n- Fire reported at garage at 01:03 [F4]"
+    },
+    {
+      "question": "Did the drone leave the geofence?",
+      "passed": true,
+      "seconds": 1.7,
+      "tool_calls": [
+        {
+          "name": "drone_status",
+          "args": {}
+        }
+      ],
+      "cited": [
+        5
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, the drone left the geofence at 2026-12-02 01:04 [F5]."
+    },
+    {
+      "question": "What happened in the backyard?",
+      "passed": true,
+      "seconds": 1.9,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {
+            "zone": "backyard"
+          }
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "In the backyard, two people were seen at 01:00 and 01:01 on 2026-12-02."
+    },
+    {
+      "question": "Was an alert raised for it?",
+      "passed": true,
+      "seconds": 3.1,
+      "tool_calls": [
+        {
+          "name": "list_alerts",
+          "args": {
+            "zone": "backyard",
+            "date": "2026-12-02"
+          }
+        }
+      ],
+      "cited": [
+        2,
+        1
+      ],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "Yes, two alerts were raised for the backyard on 2026-12-02 at 01:00 and 01:01. A HIGH alert was issued for person loitering at 01:01 [F2], and a MEDIUM alert was issued for person detection during quiet hours at 01:00 [F1]."
+    },
+    {
+      "question": "Was any vehicle seen?",
+      "passed": true,
+      "seconds": 2.1,
+      "tool_calls": [
+        {
+          "name": "objects_overview",
+          "args": {}
+        }
+      ],
+      "cited": [],
+      "unverified": [],
+      "irrelevant_citations": [],
+      "missing": [],
+      "forbidden_found": [],
+      "error": null,
+      "answer": "No vehicles were recorded. The drone captured three people and a fire/smoke hazard on 2026-12-02 at 01:00 to 01:05, but no trucks, cars, vans, or other vehicles."
+    }
+  ]
+}

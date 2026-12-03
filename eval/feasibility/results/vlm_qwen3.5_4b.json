@@ -1,0 +1,461 @@
+{
+  "model": "qwen3.5:4b",
+  "num_ctx": 8192,
+  "gpu_used_mib_before": 5008,
+  "gpu_used_mib_after": 5048,
+  "loaded_models": [
+    {
+      "model": "qwen3.5:4b",
+      "size_mib": 3209,
+      "size_vram_mib": 3209
+    }
+  ],
+  "frames": [
+    {
+      "image": "0000001_05249_d_0000009.jpg",
+      "seconds": 12.96,
+      "load_seconds": 0.03,
+      "prompt_seconds": 3.01,
+      "output_seconds": 9.7,
+      "prompt_tokens": 2116,
+      "output_tokens": 358,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a commercial plaza with a large inflatable water slide, parked cars, and a multi-story building with Chinese signage.",
+        "objects": [
+          {
+            "type": "car",
+            "colour": "black",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 12,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "silver",
+            "count": 8,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "red",
+            "count": 2,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "blue",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "yellow",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "person",
+            "colour": "red",
+            "count": 1,
+            "action": "riding scooter"
+          },
+          {
+            "type": "person",
+            "colour": "white",
+            "count": 1,
+            "action": "riding scooter"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000074_10218_d_0000020.jpg",
+      "seconds": 8.21,
+      "load_seconds": 0.02,
+      "prompt_seconds": 2.76,
+      "output_seconds": 5.31,
+      "prompt_tokens": 2116,
+      "output_tokens": 194,
+      "valid_json": true,
+      "description": {
+        "caption": "A bustling night scene on a pedestrian street lined with brightly lit shops and billboards.",
+        "objects": [
+          {
+            "type": "people",
+            "colour": "various",
+            "count": 100,
+            "action": "walking"
+          },
+          {
+            "type": "vehicle",
+            "colour": "black",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "vehicle",
+            "colour": "dark",
+            "count": 1,
+            "action": "driving"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000133_00846_d_0000143.jpg",
+      "seconds": 11.74,
+      "load_seconds": 0.02,
+      "prompt_seconds": 2.76,
+      "output_seconds": 8.82,
+      "prompt_tokens": 2116,
+      "output_tokens": 325,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a busy urban street with multiple lanes of traffic, parked cars along both sides, and surrounding buildings including a prominent red-roofed structure.",
+        "objects": [
+          {
+            "type": "cars",
+            "colour": "white",
+            "count": 15,
+            "action": "parked"
+          },
+          {
+            "type": "cars",
+            "colour": "white",
+            "count": 12,
+            "action": "driving"
+          },
+          {
+            "type": "cars",
+            "colour": "black",
+            "count": 8,
+            "action": "parked"
+          },
+          {
+            "type": "cars",
+            "colour": "black",
+            "count": 4,
+            "action": "driving"
+          },
+          {
+            "type": "cars",
+            "colour": "red",
+            "count": 6,
+            "action": "parked"
+          },
+          {
+            "type": "cars",
+            "colour": "red",
+            "count": 2,
+            "action": "driving"
+          },
+          {
+            "type": "people",
+            "colour": "dark",
+            "count": 3,
+            "action": "walking"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000182_01653_d_0000040.jpg",
+      "seconds": 8.18,
+      "load_seconds": 0.01,
+      "prompt_seconds": 0.66,
+      "output_seconds": 7.43,
+      "prompt_tokens": 586,
+      "output_tokens": 277,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a wide urban street lined with trees and buildings, showing light traffic including cars, motorcycles, and pedestrians.",
+        "objects": [
+          {
+            "type": "vehicles",
+            "colour": "white",
+            "count": 2,
+            "action": "driving"
+          },
+          {
+            "type": "vehicles",
+            "colour": "red",
+            "count": 3,
+            "action": "driving"
+          },
+          {
+            "type": "vehicles",
+            "colour": "black",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "vehicles",
+            "colour": "yellow",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "people",
+            "colour": "any",
+            "count": 8,
+            "action": "riding motorcycles"
+          },
+          {
+            "type": "people",
+            "colour": "any",
+            "count": 2,
+            "action": "walking"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000235_00932_d_0000003.jpg",
+      "seconds": 5.99,
+      "load_seconds": 0.01,
+      "prompt_seconds": 0.67,
+      "output_seconds": 5.22,
+      "prompt_tokens": 586,
+      "output_tokens": 194,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a street lined with trees and buildings, showing vehicles and a cyclist.",
+        "objects": [
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 3,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "beige",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "person",
+            "colour": "purple",
+            "count": 1,
+            "action": "cycling"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000282_04000_d_0000009.jpg",
+      "seconds": 12.54,
+      "load_seconds": 0.02,
+      "prompt_seconds": 2.77,
+      "output_seconds": 9.62,
+      "prompt_tokens": 2116,
+      "output_tokens": 355,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a multi-lane highway with vehicles traveling in both directions, bordered by greenery and concrete barriers.",
+        "objects": [
+          {
+            "type": "vehicle",
+            "colour": "red",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "black",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          },
+          {
+            "type": "vehicle",
+            "colour": "white",
+            "count": 1,
+            "action": "driving"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "0000330_02001_d_0000810.jpg",
+      "seconds": 11.08,
+      "load_seconds": 0.01,
+      "prompt_seconds": 1.33,
+      "output_seconds": 9.61,
+      "prompt_tokens": 1084,
+      "output_tokens": 346,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a busy urban intersection with multiple vehicles and pedestrians crossing.",
+        "objects": [
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 4,
+            "action": "driving"
+          },
+          {
+            "type": "car",
+            "colour": "black",
+            "count": 2,
+            "action": "driving"
+          },
+          {
+            "type": "car",
+            "colour": "blue",
+            "count": 2,
+            "action": "driving"
+          },
+          {
+            "type": "car",
+            "colour": "red",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "black",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 1,
+            "action": "parked"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    },
+    {
+      "image": "9999947_00000_d_0000015.jpg",
+      "seconds": 11.53,
+      "load_seconds": 0.01,
+      "prompt_seconds": 1.93,
+      "output_seconds": 9.5,
+      "prompt_tokens": 1528,
+      "output_tokens": 342,
+      "valid_json": true,
+      "description": {
+        "caption": "Aerial view of a busy urban intersection with cars, motorcycles, and pedestrians near a waterfront.",
+        "objects": [
+          {
+            "type": "car",
+            "colour": "blue",
+            "count": 1,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 3,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "green",
+            "count": 1,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "red",
+            "count": 1,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "white",
+            "count": 1,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "black",
+            "count": 1,
+            "action": "waiting"
+          },
+          {
+            "type": "car",
+            "colour": "yellow",
+            "count": 1,
+            "action": "moving"
+          },
+          {
+            "type": "car",
+            "colour": "blue",
+            "count": 1,
+            "action": "moving"
+          }
+        ]
+      },
+      "raw_if_invalid": null
+    }
+  ]
+}

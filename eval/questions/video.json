@@ -1,0 +1,12 @@
+[
+  [["Was anyone at the main gate during the night, and when?", ["22:30"], ["^no\\b", "nobody"], null]],
+  [["Is there a frame showing a person in a red jacket?", ["\\[F\\d+\\]"], ["^no\\b"], null]],
+  [["Did anyone step out of a car? When?", ["08:2"], ["^no\\b", "nobody", "no one"], null]],
+  [["Was there a red pickup truck, and when?", ["08:2"], ["^no\\b"], null]],
+  [["Was a white pickup truck seen, and when?", ["17:3"], ["^no\\b"], null]],
+  [["Was there a person on the driveway in the evening?", ["17:3"], ["^no\\b"], null]],
+  [["Show me a frame with a truck that has an orange roof rack.", ["\\[F\\d+\\]"], ["^no\\b"], null]],
+  [["How many different vehicles were on the driveway between 22:30 and 23:59?", ["(?<![\\d:])[12](?![\\d:])"], ["(?<![\\d:])([3-9]|1\\d)(?![\\d:])"], null]],
+  [["Was there an unknown vehicle on the driveway at night?", ["yes|unknown"], ["^no\\b"], null]],
+  [["What was seen at the main gate?", ["person|man|people"], ["nothing", "^no\\b"], null]]
+]

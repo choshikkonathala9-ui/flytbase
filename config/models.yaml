@@ -1,0 +1,55 @@
+language_model:
+  name: qwen3.5:4b
+  base_url: http://127.0.0.1:11434
+  context_tokens: 8192
+  max_output_tokens: 600
+  temperature: 0
+  timeout_seconds: 180
+
+# Limits that keep each request inside the context window however long the history is.
+agent:
+  max_tool_steps: 5
+  history_turns: 4
+  history_chars: 3000
+  tool_result_chars: 3000
+  briefing_chars: 3000
+
+# Real video. The language model above also captions frames.
+video:
+  models_dir: ~/models/drone-agent
+  sample_fps: 2                 # frames per second of video that are indexed
+  frames_dir: data/frames       # sampled frames are saved here as JPEG
+  jpeg_quality: 85
+  max_side_px: 1280             # saved frames are shrunk to this (the detector's size)
+  parked_seconds: 3            # a vehicle that has not moved this long is "parked"
+  confirm_frames: 2             # a tracked object is logged once seen in this many frames
+  report_seconds: 20            # ...and logged again this often while it stays in view
+  reid_threshold: null          # a value from 0 to 1 matches vehicles by how they look (see README)
+  embedder_dir: clip-ViT-B-32   # image-text search model, inside models_dir
+
+  detector:
+    weights: yolo26s.pt
+    image_size: 1280
+    confidence: 0.25
+    classes:                    # detector class -> object type
+      person: person
+      bicycle: bicycle
+      car: car
+      motorcycle: motorcycle
+      bus: bus
+      truck: truck
+      dog: animal
+      cat: animal
+
+  # Frames the vision model is asked about: when something new appears or a person
+  # moves a lot, and at least this often while something is in view. This limits
+  # captions only; objects are logged and alerted on every frame.
+  gate:
+    min_interval_seconds: 5
+    max_interval_seconds: 15
+    movement_fraction: 0.5      # of a person's own size, since the last keyframe
+
+  captioner:
+    max_output_tokens: 120
+    context_tokens: 4096
+    longest_side_px: 1024       # frames are shrunk before captioning to bound latency

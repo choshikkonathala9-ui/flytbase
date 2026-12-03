@@ -1,0 +1,93 @@
+{
+ "pickup_crops": 18,
+ "carpark_vehicle_crops": 261,
+ "same_vehicle_same_clip": {
+  "pairs": 32,
+  "min": 0.83,
+  "p10": 0.87,
+  "median": 0.936,
+  "p90": 0.969,
+  "max": 0.982
+ },
+ "same_vehicle_other_clip": {
+  "pairs": 121,
+  "min": 0.71,
+  "p10": 0.773,
+  "median": 0.828,
+  "p90": 0.906,
+  "max": 0.962
+ },
+ "different_vehicles_same_frame": {
+  "pairs": 937,
+  "min": 0.448,
+  "p10": 0.652,
+  "median": 0.764,
+  "p90": 0.864,
+  "max": 0.984
+ },
+ "different_vehicles_villa_vs_carpark": {
+  "pairs": 4698,
+  "min": 0.468,
+  "p10": 0.583,
+  "median": 0.685,
+  "p90": 0.773,
+  "max": 0.852
+ },
+ "auc_other_clip_vs_all_different": 0.928,
+ "thresholds": [
+  {
+   "threshold": 0.7,
+   "same_vehicle_other_clip_joined": 1.0,
+   "same_vehicle_same_clip_joined": 1.0,
+   "different_vehicles_wrongly_joined": 0.4832
+  },
+  {
+   "threshold": 0.75,
+   "same_vehicle_other_clip_joined": 0.959,
+   "same_vehicle_same_clip_joined": 1.0,
+   "different_vehicles_wrongly_joined": 0.2399
+  },
+  {
+   "threshold": 0.8,
+   "same_vehicle_other_clip_joined": 0.694,
+   "same_vehicle_same_clip_joined": 1.0,
+   "different_vehicles_wrongly_joined": 0.0825
+  },
+  {
+   "threshold": 0.85,
+   "same_vehicle_other_clip_joined": 0.372,
+   "same_vehicle_same_clip_joined": 0.906,
+   "different_vehicles_wrongly_joined": 0.0243
+  },
+  {
+   "threshold": 0.88,
+   "same_vehicle_other_clip_joined": 0.19,
+   "same_vehicle_same_clip_joined": 0.875,
+   "different_vehicles_wrongly_joined": 0.0112
+  },
+  {
+   "threshold": 0.9,
+   "same_vehicle_other_clip_joined": 0.116,
+   "same_vehicle_same_clip_joined": 0.812,
+   "different_vehicles_wrongly_joined": 0.0057
+  },
+  {
+   "threshold": 0.92,
+   "same_vehicle_other_clip_joined": 0.05,
+   "same_vehicle_same_clip_joined": 0.656,
+   "different_vehicles_wrongly_joined": 0.0035
+  },
+  {
+   "threshold": 0.94,
+   "same_vehicle_other_clip_joined": 0.017,
+   "same_vehicle_same_clip_joined": 0.438,
+   "different_vehicles_wrongly_joined": 0.002
+  },
+  {
+   "threshold": 0.96,
+   "same_vehicle_other_clip_joined": 0.008,
+   "same_vehicle_same_clip_joined": 0.219,
+   "different_vehicles_wrongly_joined": 0.0012
+  }
+ ]
+}

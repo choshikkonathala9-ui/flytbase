@@ -1,0 +1,14 @@
+{
+ "mode": "every",
+ "frames": 369,
+ "events": 76,
+ "alerts": 10,
+ "video_seconds": 179,
+ "wall_seconds": 637.3,
+ "seconds_of_video_per_second_of_work": 0.28,
+ "captions": 337,
+ "caption_failures": 0,
+ "caption_seconds": 598.4,
+ "detector_seconds": 15.3,
+ "share_of_frames_captioned": 0.913
+}

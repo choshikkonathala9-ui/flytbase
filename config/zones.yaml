@@ -1,0 +1,55 @@
+# Fictional property. Coordinates are made up and only need to be consistent.
+name: Demo property
+home_latitude: 37.00000
+home_longitude: -122.00000
+geofence_radius_m: 150
+
+# restricted: a person here during quiet hours raises an alert.
+zones:
+  - id: dock
+    name: dock
+    aliases: [dock, docking station]
+    latitude: 37.00000
+    longitude: -122.00000
+    altitude_m: 0
+  - id: main_gate
+    name: main gate
+    aliases: [main gate, front gate, gate]
+    restricted: true
+    latitude: 37.00080
+    longitude: -122.00000
+    altitude_m: 30
+  - id: driveway
+    name: driveway
+    aliases: [driveway, drive way]
+    latitude: 37.00050
+    longitude: -122.00000
+    altitude_m: 30
+  - id: garage
+    name: garage
+    aliases: [garage]
+    restricted: true
+    latitude: 37.00030
+    longitude: -122.00020
+    altitude_m: 25
+  - id: backyard
+    name: backyard
+    aliases: [backyard, back yard]
+    restricted: true
+    latitude: 36.99960
+    longitude: -122.00010
+    altitude_m: 30
+  - id: perimeter_fence
+    name: perimeter fence
+    aliases: [perimeter fence, perimeter, fence]
+    restricted: true
+    latitude: 36.99930
+    longitude: -122.00060
+    altitude_m: 35
+
+# Vehicles that belong here. All listed attributes must match.
+known_vehicles:
+  - name: Resident car
+    object_type: car
+    colour: silver
+    make_model: Toyota Camry

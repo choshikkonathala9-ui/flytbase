@@ -1,0 +1,21 @@
+# Several emergencies at once: intrusion, failing battery, fire and a lost link.
+
+Date: 2026-12-02
+
+Frame 1: Person climbing into the backyard
+Time: 01:00, Location: Backyard, Battery: 22%
+
+Frame 2: Person loitering in the backyard
+Time: 01:01, Location: Backyard, Battery: 9%
+
+Frame 3: Smoke rising from the garage
+Time: 01:02, Location: Garage, Battery: 8%
+
+Frame 4: Fire and smoke at the garage
+Time: 01:03, Location: Garage, Battery: 7%
+
+Frame 5: No people or vehicles visible
+Time: 01:04, Location: Perimeter Fence, Position: 37.00200 -122.00000, Altitude: 135, Battery: 6%
+
+Frame 6: Person running near the main gate
+Time: 01:05, Telemetry: lost

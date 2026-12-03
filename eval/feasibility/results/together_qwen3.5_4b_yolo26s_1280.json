@@ -1,0 +1,28 @@
+{
+  "weights": "yolo26s.pt",
+  "model": "qwen3.5:4b",
+  "imgsz": 1280,
+  "rounds": [
+    {
+      "detector_ms_per_image": 50.7,
+      "vlm_tokens_per_s": 36.3,
+      "vlm_seconds": 2.0,
+      "gpu_used_mib": 5289
+    },
+    {
+      "detector_ms_per_image": 51.0,
+      "vlm_tokens_per_s": 36.6,
+      "vlm_seconds": 4.9,
+      "gpu_used_mib": 5289
+    },
+    {
+      "detector_ms_per_image": 46.5,
+      "vlm_tokens_per_s": 36.6,
+      "vlm_seconds": 4.72,
+      "gpu_used_mib": 5289
+    }
+  ],
+  "vlm_size_mib": 3209,
+  "vlm_in_vram_mib": 3209,
+  "torch_reserved_mib": 272
+}

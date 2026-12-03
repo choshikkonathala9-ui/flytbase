@@ -1,0 +1,29 @@
+# Messy input: the run must warn about bad entries and carry on.
+
+Date: 2026-12-03
+
+Frame 1: Blue truck at gate
+Time: 10:00, Location: Gate
+
+# Same frame number sent twice.
+Frame 1: Blue truck at gate
+Time: 10:00, Location: Gate
+
+Frame 2: Two white cars parked on the driveway
+Time: 10:05, Location: Driveway
+
+# Arrives late: older than frame 2.
+Frame 3: Dog walking in the backyard
+Time: 09:55, Location: Backyard
+
+# No Time line.
+Frame 4: Red van at garage
+
+Frame 5: Person at the shed
+Time: 10:10, Location: Shed
+
+Frame 6: Black car at garage
+Time: 25:99, Location: Garage
+
+Frame 7: Heavy rain, nothing identifiable
+Time: 10:20, Location: Driveway

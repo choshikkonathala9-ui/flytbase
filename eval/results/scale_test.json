@@ -1,0 +1,193 @@
+{
+ "runs": [
+  {
+   "frames": 1000,
+   "ingest_seconds": 6.7,
+   "frames_per_second": 149.4,
+   "video_hours_covered": 1.4,
+   "events": 1014,
+   "alerts": 34,
+   "database_mb": 4.6,
+   "bytes_per_frame": 4596,
+   "storing_vectors_seconds": 0.1,
+   "queries": {
+    "events_by_object_and_zone": {
+     "median_ms": 0.76,
+     "worst_ms": 0.94,
+     "result_size": 93
+    },
+    "events_by_day_and_hour": {
+     "median_ms": 2.83,
+     "worst_ms": 17.03,
+     "result_size": 500
+    },
+    "events_by_caption_words": {
+     "median_ms": 0.99,
+     "worst_ms": 2.43,
+     "result_size": 82
+    },
+    "agent_search_events_tool": {
+     "median_ms": 2.96,
+     "worst_ms": 4.6,
+     "result_size": 189
+    },
+    "agent_objects_overview_tool": {
+     "median_ms": 3.03,
+     "worst_ms": 3.13,
+     "result_size": 17
+    },
+    "agent_alerts_tool": {
+     "median_ms": 0.35,
+     "worst_ms": 0.54,
+     "result_size": 34
+    },
+    "agent_vehicle_visits_tool": {
+     "median_ms": 0.85,
+     "worst_ms": 1.07,
+     "result_size": 4
+    },
+    "agent_drone_status_tool": {
+     "median_ms": 1.87,
+     "worst_ms": 2.1,
+     "result_size": 6
+    },
+    "caption_search": {
+     "median_ms": 0.42,
+     "worst_ms": 0.55,
+     "result_size": 8
+    },
+    "visual_search_each_time": {
+     "median_ms": 1.21,
+     "worst_ms": 8.91,
+     "result_size": 5
+    }
+   }
+  },
+  {
+   "frames": 10000,
+   "ingest_seconds": 64.6,
+   "frames_per_second": 154.7,
+   "video_hours_covered": 13.9,
+   "events": 10093,
+   "alerts": 120,
+   "database_mb": 44.8,
+   "bytes_per_frame": 4480,
+   "storing_vectors_seconds": 0.2,
+   "queries": {
+    "events_by_object_and_zone": {
+     "median_ms": 3.18,
+     "worst_ms": 3.77,
+     "result_size": 500
+    },
+    "events_by_day_and_hour": {
+     "median_ms": 1.74,
+     "worst_ms": 2.01,
+     "result_size": 500
+    },
+    "events_by_caption_words": {
+     "median_ms": 4.73,
+     "worst_ms": 5.94,
+     "result_size": 500
+    },
+    "agent_search_events_tool": {
+     "median_ms": 3.23,
+     "worst_ms": 4.86,
+     "result_size": 501
+    },
+    "agent_objects_overview_tool": {
+     "median_ms": 21.48,
+     "worst_ms": 23.02,
+     "result_size": 35
+    },
+    "agent_alerts_tool": {
+     "median_ms": 0.72,
+     "worst_ms": 0.89,
+     "result_size": 120
+    },
+    "agent_vehicle_visits_tool": {
+     "median_ms": 0.71,
+     "worst_ms": 1.03,
+     "result_size": 4
+    },
+    "agent_drone_status_tool": {
+     "median_ms": 18.82,
+     "worst_ms": 22.79,
+     "result_size": 6
+    },
+    "caption_search": {
+     "median_ms": 1.53,
+     "worst_ms": 2.01,
+     "result_size": 8
+    },
+    "visual_search_each_time": {
+     "median_ms": 1.84,
+     "worst_ms": 91.51,
+     "result_size": 5
+    }
+   }
+  },
+  {
+   "frames": 100000,
+   "ingest_seconds": 701.6,
+   "frames_per_second": 142.5,
+   "video_hours_covered": 138.9,
+   "events": 100087,
+   "alerts": 900,
+   "database_mb": 448.0,
+   "bytes_per_frame": 4480,
+   "storing_vectors_seconds": 2.1,
+   "queries": {
+    "events_by_object_and_zone": {
+     "median_ms": 2.5,
+     "worst_ms": 4.17,
+     "result_size": 500
+    },
+    "events_by_day_and_hour": {
+     "median_ms": 1.99,
+     "worst_ms": 3.09,
+     "result_size": 500
+    },
+    "events_by_caption_words": {
+     "median_ms": 33.01,
+     "worst_ms": 37.46,
+     "result_size": 500
+    },
+    "agent_search_events_tool": {
+     "median_ms": 3.57,
+     "worst_ms": 3.97,
+     "result_size": 501
+    },
+    "agent_objects_overview_tool": {
+     "median_ms": 50.63,
+     "worst_ms": 60.4,
+     "result_size": 55
+    },
+    "agent_alerts_tool": {
+     "median_ms": 0.91,
+     "worst_ms": 1.65,
+     "result_size": 162
+    },
+    "agent_vehicle_visits_tool": {
+     "median_ms": 1.82,
+     "worst_ms": 2.43,
+     "result_size": 4
+    },
+    "agent_drone_status_tool": {
+     "median_ms": 51.43,
+     "worst_ms": 71.23,
+     "result_size": 6
+    },
+    "caption_search": {
+     "median_ms": 32.0,
+     "worst_ms": 50.32,
+     "result_size": 8
+    },
+    "visual_search_each_time": {
+     "median_ms": 12.41,
+     "worst_ms": 1249.1,
+     "result_size": 5
+    }
+   }
+  }
+ ]
+}
